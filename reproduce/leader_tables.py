@@ -2,8 +2,8 @@
 import argparse,csv,html
 from pathlib import Path
 CONSTRUCTS=('Accuracy','Fluency','Prosody')
-RULES={'spearman':'S','damae':'D','historical_grid_damae':'H','banded_3ratio_spearman':'B-S','banded_3ratio_accuracy_mae':'B-D'}
-NOTE=('Statistics average the three two-human references; humans are compared with the other two. S: 1-grid construct-wise correlation; D: 1-grid pronunciation-accuracy error; H: 5-grid pronunciation-accuracy error; B-S/B-D: three-ratio banded ridge with Spearman/accuracy-MAE selection. Banded accuracy uses the refined scalar-ridge head. All configurations within .001 of the unrounded maximum of either metric among 35 combinations are shown. Bold marks qualifying metrics and human baselines. Leaders are descriptive external selections; marginal 95% bootstrap intervals use 2,000 draws, seed 42. Paired tests separately adjust 510 contrasts. No displayed leader requires clipping. Full results are in the supplement.')
+RULES={'spearman':'1G-S','damae':'1G-AMAE','historical_grid_damae':'5G-AMAE','banded_3ratio_spearman':'3RB-C','banded_3ratio_accuracy_mae':'3RB-A'}
+NOTE=('Statistics average the three two-human references; humans are compared with the other two. 1G-S: 1-grid construct-wise correlation; 1G-AMAE: 1-grid pronunciation-accuracy error; 5G-AMAE: 5-grid pronunciation-accuracy error; 3RB-C/3RB-A: three-ratio banded ridge with Spearman/accuracy-MAE selection. Banded accuracy uses the refined scalar-ridge head. All configurations within .001 of the unrounded maximum of either metric among 35 combinations are shown. Bold marks qualifying metrics and human baselines. Leaders are descriptive external selections; marginal 95% bootstrap intervals use 2,000 draws, seed 42. Paired tests separately adjust 510 contrasts. No displayed leader requires clipping. Full results are in the supplement.')
 
 def select(rows,tolerance=.001):
  output=[]

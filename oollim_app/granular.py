@@ -46,7 +46,7 @@ def align_ctc(logp, tokens, blank):
     return [np.flatnonzero(path == 2*i+1) for i in range(len(tokens))]
 
 
-def assess_segments(decoded, reference, bundle_path, temp, event):
+def _assess_segments(decoded, reference, bundle_path, temp, event):
     from .common import ROOT, RESOURCES, imports_path
     imports_path()
     import torch
@@ -125,3 +125,15 @@ def assess_segments(decoded, reference, bundle_path, temp, event):
                     word_score_status='Experimental phone-support scores, not calibrated human word-accuracy predictions.',
                     sentence_score_status='Utterance accuracy, fluency and prosody ridges applied to automatically aligned sentence audio; segment validation pending.')
     finally: cleanup.remove()
+
+
+def assess_segments(decoded, reference, bundle_path, temp, event):
+    import os
+    from contextlib import nullcontext
+    from .attention_runtime import AttentionRuntime
+    from .verification import install_encoder_cache, inference_verification
+    from .common import imports_path
+    imports_path(); install_encoder_cache()
+    context = AttentionRuntime() if os.environ.get('OOLLIM_ATTENTION', 'sdpa') == 'sdpa' else nullcontext()
+    with inference_verification(), context:
+        return _assess_segments(decoded, reference, bundle_path, temp, event)

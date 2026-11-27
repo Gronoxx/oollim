@@ -67,12 +67,13 @@ def decode(source,destination):
  if not 1<=info.channels<=8:raise OollimError('E_CHANNELS',f'Audio has {info.channels} channels.','Export mono or stereo audio.')
  return duration
 
-def assess(audio,reference,bundle_path,temp,event,threads=4):
+def _assess(audio,reference,bundle_path,temp,event,threads=4):
  imports_path()
  import torch,numpy as np
  from pronunciation.fusion import UnifiedScorer,DIMENSIONS
- from pronunciation.inference_memory import install
- torch.set_num_threads(threads);torch.set_num_interop_threads(threads);cleanup=install()
+ torch.set_num_threads(threads)
+ try:torch.set_num_interop_threads(threads)
+ except RuntimeError:pass
  event(0,'running','Checking recording, transcript and scoring heads')
  cfg=load_bundle(bundle_path);audio=Path(audio)
  if not audio.is_file() or not 0<audio.stat().st_size<=400*1024**2:raise OollimError('E_AUDIO_SIZE','Audio is empty, missing, or exceeds 400 MiB.','Supply a readable local media file smaller than 400 MiB.')
@@ -99,5 +100,19 @@ def assess(audio,reference,bundle_path,temp,event,threads=4):
  for j,d in enumerate(DIMENSIONS):
   head=heads[d];x=np.concatenate([blocks[n] for n in head.blocks],axis=1);scores[d]=float(head.predict_features(x)[0,j])
  event(5,'done','Raw 0–10-scale predictions; no calibration or clipping')
- cleanup.remove()
  return {'scores':scores,'duration_seconds':duration,'family':cfg['family'],'selection':cfg.get('selection','legacy'),'model_version':cfg['model_version'],'score_scale':'0–10 scale; raw ridge predictions may exceed the endpoints'}
+
+
+def assess(audio,reference,bundle_path,temp,event,threads=4):
+ from .verification import install_encoder_cache,inference_verification
+ from .attention_runtime import AttentionRuntime
+ import os
+ from contextlib import nullcontext
+ imports_path();install_encoder_cache()
+ context=AttentionRuntime() if os.environ.get('OOLLIM_ATTENTION','sdpa')=='sdpa' else nullcontext()
+ from pronunciation.inference_memory import install
+ cleanup=install()
+ try:
+  with inference_verification(), context:
+   return _assess(audio,reference,bundle_path,temp,event,threads)
+ finally:cleanup.remove()

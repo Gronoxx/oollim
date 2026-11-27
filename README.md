@@ -201,3 +201,7 @@ pdflatex -interaction=nonstopmode -halt-on-error oollim-arxiv.tex
 ## ⚖️ License
 
 Original code and documentation are **source-available** under the [Custom Source-Available License (Non-Production Use Only)](LICENSE.md), copyright 2026 R ROSE. Production use requires a separate license. Third-party model and dataset terms remain separate; the author’s license does not grant rights to those resources.
+
+## Inference efficiency update (0.4.1)
+
+The same scoring heads now run with reduced attention-memory retention, inference-only scaled-dot-product attention, and process-local checksum reuse. See [release notes](docs/RELEASE-0.4.1.md) for validation and limitations. The independent [resource audit](contrib/E2/AUDIT.md) and [official SpeechOcean test evaluation](contrib/X4/README.md) are included as additional reproduction evidence.
