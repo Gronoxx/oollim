@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/License-source--available-orange)](LICENSE.md)
 
 [![Paper DOI](https://img.shields.io/badge/Paper_DOI-10.48550%2FarXiv.2610.26406-blue)](https://doi.org/10.48550/arXiv.2610.26406)
-[![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.23653899-blue)](https://doi.org/10.5281/zenodo.23653899)
+[![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.24580947-blue)](https://doi.org/10.5281/zenodo.24580947)
 
 ## 🚀 Install
 
@@ -28,7 +28,7 @@ Download an installer from the [latest release](https://github.com/cburst/oollim
 2. Follow the instructions and keep Terminal open while dependencies and models download.
 3. The evaluation window opens when setup finishes. Reopen oollim from **~/Applications** afterward.
 
-The previously published Mac package was Developer ID signed and notarized by Apple. Newly built 0.3 packages require fresh signing and notarization before publication. macOS may ask you to confirm opening a downloaded app. **Homebrew is required** for the Pango PDF library: if setup reports that Homebrew is missing, install it from [brew.sh](https://brew.sh), then reopen oollim. Setup installs Pango when Homebrew is available.
+macOS may ask you to confirm opening a downloaded app. **Homebrew is required** for the Pango PDF library: if setup reports that Homebrew is missing, install it from [brew.sh](https://brew.sh), then reopen oollim. Setup installs Pango when Homebrew is available.
 
 ### 🪟 Windows
 
@@ -46,7 +46,7 @@ The Windows installer is **unsigned**. If SmartScreen displays “Windows protec
 - Start with a short recording: memory use rises sharply with duration, and CPU inference is not real time. Close memory-heavy applications if needed.
 - For support, include your operating system, error message, and relevant setup log. Do not post private recordings or credentials.
 
-Version 0.3 passed native Mac GUI and interactive **Windows Server 2022** short-audio/PDF tests, including the Windows installer wizard and combined scoring selector. See [validation details](docs/VALIDATION.md). **Windows 11 has not been independently verified.** The rebuilt Mac installer requires author signing and notarization before publication; test the signed package before publishing. See [installation troubleshooting](docs/INSTALL.md) and [native build notes](packaging/README.md).
+Version 0.4.1 passed Apple Silicon runtime and audio-to-PDF checks, plus fresh installation, native Windows GUI processing, and audio-to-PDF tests on **Windows Server 2022**. All 126 bundled head outputs passed the original-versus-optimized score comparison on the public test recording. **Windows 11 has not been independently verified.** See [release validation](docs/RELEASE-0.4.1.md), [installation troubleshooting](docs/INSTALL.md), and [native build notes](packaging/README.md).
 
 ### 🧰 Install from source
 
@@ -89,7 +89,7 @@ python3.11 oollim.py --folder "audio" --transcript "reference.txt" --output scor
 python3.11 oollim.py --folder "audio" --recursive --output scores.csv
 
 # 🧪 Choose any family and public-development selection rule
-python3.11 oollim.py --folder "audio" --transcript "reference.txt" --family korean --selection historical_grid_damae --output korean-historical.csv
+python3.11 oollim.py --folder "audio" --transcript "reference.txt" --family korean --selection historical_grid_damae --output korean-5grid-amae.csv
 ```
 
 🪟 On Windows, replace `python3.11` with `py -3.11` in these commands.
@@ -110,17 +110,17 @@ Frozen **XLS-R**, **XEUS**, and **PhoneticXeus** representations combine with re
 | Fluency | XEUS + XLS-R |
 | Prosody | XEUS + XLS-R |
 
-👪 **35 scoring options** cover four approaches (S, D, H, and three-ratio banded ridge, with two banded selection variants) with seven training families: `speechocean` (default), `korean`, `aesop`, `koreanocean`, `aesopocean`, `koreanaesop`, and `aesopkoreanocean`.
+👪 **35 scoring options** combine five selection options (**1G-S, 1G-AMAE, 5G-AMAE, 3RB-C, and 3RB-A**) with seven training families: `speechocean` (default), `korean`, `aesop`, `koreanocean`, `aesopocean`, `koreanaesop`, and `aesopkoreanocean`.
 
 | Selection (`--selection`) | How the ridge penalty was chosen on public development data |
 |---|---|
-| `spearman` (default) | S: 1-grid · construct-wise correlation |
-| `damae` | D: 1-grid · pronunciation-accuracy error |
-| `historical_grid_damae` | H: 5-grid · pronunciation-accuracy error |
-| `banded_3ratio_spearman` | B-S: three-ratio banded · construct-wise correlation |
-| `banded_3ratio_accuracy_mae` | B-D: three-ratio banded · pronunciation-accuracy error |
+| `spearman` (default) | **1G-S:** 1-grid · construct-wise correlation |
+| `damae` | **1G-AMAE:** 1-grid · pronunciation-accuracy error |
+| `historical_grid_damae` | **5G-AMAE:** 5-grid · pronunciation-accuracy error |
+| `banded_3ratio_spearman` | **3RB-C:** three-ratio banded · construct-wise correlation |
+| `banded_3ratio_accuracy_mae` | **3RB-A:** three-ratio banded · pronunciation-accuracy error |
 
-**Version 0.4 retains the matched Spearman default and adds 14 banded choices.** The previous deployed SpeechOcean ridge is preserved: use `--model models/speechocean/family.json` to reproduce that version. Other original bundles remain under `models/<family>/family.json`. New choices use the exact evaluated weights in `models/selection-comparison-v1/` and `models/banded-3ratio-v1/`; no retraining or private-data calibration is performed. CSVs identify the family, selection rule, and model version. Use a separate output filename for each combination; resume fingerprints distinguish model versions.
+**The default uses matched Spearman selection; 35 family–selection combinations are available, including 14 banded-ridge options.** The original deployed SpeechOcean ridge remains available via `--model models/speechocean/family.json`; other original bundles remain under `models/<family>/family.json`. The additional options use the evaluated weights in `models/selection-comparison-v1/` and `models/banded-3ratio-v1/`, without retraining or calibration on private evaluation data. CSV outputs identify the family, selection rule, and model version. Use a separate output filename for each combination; resume fingerprints distinguish model versions.
 
 “Construct-wise correlation” means development Spearman for each construct. “Pronunciation-accuracy error” means development accuracy-construct MAE; fluency and prosody retain their own output coefficients.
 
@@ -137,7 +137,7 @@ These checks require **no corpus, encoder weights, API credential, GPU, or paid 
 ```sh
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -e '.[test,evaluation]'
-.venv/bin/python -m pytest -q
+.venv/bin/python -m pytest -q --ignore=tests/test_runtime_optimizations.py
 .venv/bin/python -m reproduce.tables
 .venv/bin/python -m reproduce.leader_tables --output output/leaders
 ```
@@ -147,10 +147,12 @@ On Windows PowerShell:
 ```powershell
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e '.[test,evaluation]'
-.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m pytest -q --ignore=tests/test_runtime_optimizations.py
 .\.venv\Scripts\python.exe -m reproduce.tables
 .\.venv\Scripts\python.exe -m reproduce.leader_tables --output output/leaders
 ```
+
+The lightweight commands above exclude the runtime-optimization tests, which require PyTorch and, for attention comparisons, the pinned encoder source. After a full application installation, run the complete suite with `python -m pytest -q` using that environment and with pytest installed. Native Windows read-lock checks run only on Windows.
 
 📊 [Completed development tables](results/seven-families-v1.md) report all 63 aggregate comparisons; the underlying data are in `results/seven-families-v1.json`.
 
@@ -166,7 +168,7 @@ python -m reproduce.train --help
 
 🗂️ `reproduce/` provides portable entry points, `speech/pronunciation/` contains encoder and scoring implementations, and `models/` holds the trained ridge bundles. `speech/scripts/` preserves historical research runners with their experiment-specific layouts.
 
-✅ The four-approach comparison contains **35 family/selection configurations**. The main table includes every construct-specific leader within .001 of the unrounded maximum, with marginal 95% confidence intervals. The expanded paired analysis covers **510 contrasts**, including all banded configurations versus human and Azure baselines and previous S/D/H leaders. See [four-approach results](results/four-ridges-v1/README.md) and [paired protocol](results/paired-four-ridges-v1/PROTOCOL.md). The separate **315-configuration representation ablation** retains its **.01 promotion threshold** and public-development selections; see `results/ablation-mac-v1/`.
+✅ The four-approach comparison contains **35 family/selection configurations**. The main table includes every construct-specific leader within .001 of the unrounded maximum, with marginal 95% confidence intervals. The expanded paired analysis covers **510 contrasts**, including all banded configurations versus human and Azure baselines and previous 1G-S, 1G-AMAE, and 5G-AMAE leaders. See [four-approach results](results/four-ridges-v1/README.md) and [paired protocol](results/paired-four-ridges-v1/PROTOCOL.md). The separate **315-configuration representation ablation** retains its **.01 promotion threshold** and public-development selections; see `results/ablation-mac-v1/`.
 
 🔎 The portable solver is checked against direct normal equations and the historical solver, with synthetic integration tests. A complete clean-environment raw-corpus → encoder → seven-family rerun has **not** been performed for this release. Pinned source and model manifests support that verification; see [validation details](docs/VALIDATION.md).
 
@@ -196,12 +198,12 @@ pdflatex -interaction=nonstopmode -halt-on-error oollim-arxiv.tex
 pdflatex -interaction=nonstopmode -halt-on-error oollim-arxiv.tex
 ```
 
-📝 These are manuscript drafts supplied with the reproduction package; inclusion does not imply publication or acceptance.
+📝 The paper is available as an arXiv preprint. The Interspeech-format files are submission materials; their inclusion does not imply conference acceptance.
 
 ## ⚖️ License
 
 Original code and documentation are **source-available** under the [Custom Source-Available License (Non-Production Use Only)](LICENSE.md), copyright 2026 R ROSE. Production use requires a separate license. Third-party model and dataset terms remain separate; the author’s license does not grant rights to those resources.
 
-## Inference efficiency update (0.4.1)
+## ⚡ Inference efficiency update (0.4.1)
 
-The same scoring heads now run with reduced attention-memory retention, inference-only scaled-dot-product attention, and process-local checksum reuse. See [release notes](docs/RELEASE-0.4.1.md) for validation and limitations. The independent [resource audit](contrib/E2/AUDIT.md) and [official SpeechOcean test evaluation](contrib/X4/README.md) are included as additional reproduction evidence.
+The same scoring heads now run with reduced attention-memory retention, inference-only scaled-dot-product attention, and process-local checksum reuse. macOS reuses a digest while file identity and modification/change metadata remain unchanged. Windows reuses digests during inference while retaining read-only handles that block ordinary writes and replacement; the handles and cached digests are released afterward. Windows installation and other operations outside inference still perform full hashing. Every expected checksum is still compared, and no persistent checksum cache is trusted across app restarts. See [release notes](docs/RELEASE-0.4.1.md) for validation and limitations. The independent [resource audit](contrib/E2/AUDIT.md) and [official SpeechOcean test evaluation](contrib/X4/README.md) are included as additional reproduction evidence.
