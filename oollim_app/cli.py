@@ -60,7 +60,11 @@ def main(argv=None, event_callback=None, cancel_event=None):
  p.add_argument('--output',type=Path,default=Path('scores.csv'));p.add_argument('--threads',type=int,default=4);p.add_argument('--timeout',type=float,default=3600)
  p.add_argument('--retry-failed',action='store_true');p.add_argument('--no-live',action='store_true');p.add_argument('--doctor',action='store_true');p.add_argument('--runtime-only',action='store_true');p.add_argument('--download-models',action='store_true')
  p.add_argument('--selection',choices=tuple(SELECTIONS),default=None,help='Legacy public-development tuning rule; explicit --family defaults to matched Spearman. With no selectors, use current leaders.')
+ from .profiles import METHODS, LAYER_LABELS, CURRENT_LEADERS, construct_bundle_path
  for construct in ('accuracy','fluency','prosody'):
+  p.add_argument('--'+construct+'-family',choices=FAMILIES,help='Override the current leader family for this construct.')
+  p.add_argument('--'+construct+'-method',choices=METHODS,help='Override the ridge method for this construct.')
+  p.add_argument('--'+construct+'-layers',choices=tuple('final' if key=='old' else 'intermediate' for key in LAYER_LABELS[construct]),help='Select final layers or the trained intermediate-layer configuration and its associated NN grouping.')
   p.add_argument('--'+construct+'-model',type=Path,help='Use this family.json for the '+construct+' head; supply all three construct models.')
  p.add_argument('--granular',action='store_true',help='Experimental sentence construct scores and word phone-support scores')
  a=p.parse_args(argv)
@@ -69,6 +73,13 @@ def main(argv=None, event_callback=None, cancel_event=None):
   from .acceptance import main as verify
   return verify(['--audio',str(a.audio),'--transcript',str(a.transcript)])
  custom_sources={name:getattr(a,name+'_model') for name in ('accuracy','fluency','prosody')}
+ named_options=any(getattr(a,name+'_'+field) is not None for name in CURRENT_LEADERS for field in ('family','method','layers'))
+ if named_options:
+  if any(custom_sources.values()) or a.model or a.family or a.selection:p.error('Per-construct flags cannot be combined with model paths or global --family/--selection.')
+  for name,defaults in CURRENT_LEADERS.items():
+   values=[getattr(a,name+'_'+field) or default for field,default in zip(('family','method','layers'),defaults)]
+   values[2]={'final':'old','intermediate':'new'}.get(values[2],values[2])
+   custom_sources[name]=construct_bundle_path(name,*values)
  if any(custom_sources.values()) and not all(custom_sources.values()):p.error('Supply all three: --accuracy-model, --fluency-model, and --prosody-model.')
  if any(custom_sources.values()) and (a.model or a.family or a.selection):p.error('Per-construct models cannot be combined with --model, --family, or --selection.')
  custom_model=a.model is not None or any(custom_sources.values())
