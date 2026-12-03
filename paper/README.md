@@ -1,16 +1,22 @@
-# Manuscript editions — four ridge approaches
+# Manuscript editions — layer comparison release
 
 - `oollim-arxiv.tex/pdf`: single-column paper with all appendices embedded.
-- `oollim-interspeech.tex/pdf`: two-column paper; main text and disclosure fit within four pages, with references continuing on page five.
-- `oollim-interspeech-supplementary.tex/pdf`: complete family comparisons, paired differences, score distributions, public-development results, Korean rubric, representation ablation, environment and rater details.
-- `main.tex/pdf` and `supplementary.tex/pdf`: working mirrors of the Interspeech files.
+- `oollim-interspeech.tex/pdf`: two-column paper; all main content, the main table, and disclosure fit within four pages. References continue on page five.
+- `oollim-interspeech-supplementary.tex/pdf`: complete original family comparisons, paired contrasts, public development results, label rubrics, representation ablations, environment, and rater details, plus the new layer comparison.
+- `main.tex/pdf`: mirror of the Interspeech edition. `supplementary.tex/pdf`: mirror of the Interspeech supplement.
 
-The four approaches are 1-grid construct-wise correlation (1G-S), 1-grid pronunciation-accuracy error (1G-AMAE), 5-grid pronunciation-accuracy error (5G-AMAE), and three-ratio banded ridge. Banded ridge retains both correlation-selected (3RB-C) and pronunciation-accuracy-error-selected (3RB-A) variants: five conditions across seven families, or 35 configurations. Correlation means Spearman; pronunciation-accuracy error means accuracy-construct MAE on public development data. Banded accuracy is the corresponding refined scalar-ridge head, not a banded fit.
+The five scoring rules are 1G-S, 1G-AMAE, 5G-AMAE, 3RB-C, and 3RB-A. Their definitions and grids are unchanged. The layer comparison adds 35 intermediate-representation accuracy heads and 35 intermediate-representation fluency heads, preserving all original heads. Prosody is unchanged. The main table selects descriptive leaders and ties within .001 across 70 accuracy, 70 fluency, and 35 prosody configurations for Spearman, QWK, and MAE. All use the same 305 recordings and matched two-rater references. Higher correlation/QWK and lower MAE are better.
 
-The main table reports every configuration within .001 of either unrounded construct maximum, with marginal 95% bootstrap intervals. These external leaders are descriptive selections. All 35 configurations have 305 completed evaluations; no private data were used for fitting, hyperparameter selection, or calibration. Exact evaluated heads are included in the software package; the default remains matched SpeechOcean with Spearman selection.
+The current-leaders profile retains final-layer 1G-S-koreanocean accuracy, uses intermediate-layer 3RB-C-aesopocean fluency, and retains final-layer 5G-AMAE-koreanocean prosody. These are numerical-agreement choices rather than a claim that one model wins every metric. Private ratings were not used for fitting, hyperparameter tuning, or calibration; choosing a profile after reviewing external results is separately disclosed.
 
-Marginal intervals retain the supplied 2,000-draw export. Paired comparisons use 1,200,000 draws for each of seeds 42 and 2026, with one Bonferroni correction across 510 contrasts. Seven adjusted decisions differ between seeds and are marked borderline. The reported main-leader conclusions are stable. Full-precision results are in `../results/paired-four-ridges-v1/`; the earlier 258-contrast archive remains separate.
+Original final-layer paired comparisons retain 1,200,000 draws per seed (42 and 2026), correcting 510 contrasts. The additional layer comparison uses 20,000 paired draws, seed 42, correcting 12 contrasts. New fluency QWK exceeds the human point estimate, but its adjusted difference interval narrowly includes zero. The corresponding correlation advantage and QWK improvement over the prior fluency representation have positive adjusted intervals. The complete 156-comparison encoder screen, public family comparisons, 210 new-head public-development metrics, and 140 external final/intermediate results are included in the supplement and aggregate release. Full-precision layer aggregates and public-development comparisons are in `../results/layer-release-v1/`. No recording-level private data or identifiers are included.
 
-Compile each named source with pdfLaTeX twice or latexmk. Interspeech uses the included unmodified class; arXiv uses standard article packages. Sources embed their tables and references. Public aggregate tables are in `../results/four-ridges-v1/`; private filenames, identifiers, recording-level scores and audio are excluded. Recomputing the paired statistics requires the private row-level inputs, which are not released.
+To regenerate the current main table from public aggregates:
 
-The original .01 representation-promotion rule and public-development construct selections remain unchanged. These named-author drafts are not anonymized submissions. The comprehensive appendix table arranges 1G-S/1G-AMAE/5G-AMAE/3RB-C/3RB-A horizontally for each family, stacking the three constructs; paired comparisons and representation matrices retain compact grouped layouts.
+```bash
+python -m reproduce.layer_leader_tables --output output/layer-leaders
+```
+
+`evaluation/layer-release/summarize.py` and `paired.py` document the calculations; recomputing statistics requires authorized access to the private row-level archives. The public aggregates reproduce the printed tables but cannot independently reproduce the underlying human evaluation.
+
+Compile each named source with pdfLaTeX twice or latexmk. Sources embed tables and references; Interspeech also requires the included unmodified `Interspeech.cls`. These named-author drafts are not anonymized submissions. Neither fonts nor template margins were reduced to achieve the page limit.

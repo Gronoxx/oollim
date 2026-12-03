@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "aesopocean",
+  "selection": "3RB-C",
+  "model_version": "layer-options-v1-new-3RB-C-aesopocean",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "7b16f9d779c579d8a14d6e96628c2e2775f420190b8c87618170372043662967",
+    "accuracy.json": "befe7052f44976d5690513ccea0c357b6ff988a6972dc9dba8a3cf870bc381db",
+    "fluency.npz": "49830d85fb8e31b50db39e84c26917649487aeb469a06e711a11e0cc2c0816e5",
+    "fluency.json": "c1474f5ee14e6b8df4b1dae38ffe63977260df2c3e520a714f76e41b7b5af4b2",
+    "prosody.npz": "4c6726d5968e7bc7c8da36f725278c4668e6ec7e4d3b0a0639c91903d4f40f60",
+    "prosody.json": "284ebfca9db029db0dccb8d860d457a5bca85bb2bd0e696182c88de876c6d882"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "aesopocean",
+      "method": "3RB-C",
+      "layers": "intermediate"
+    },
+    "fluency": {
+      "family": "aesopocean",
+      "method": "3RB-C",
+      "layers": "intermediate"
+    },
+    "prosody": {
+      "family": "aesopocean",
+      "method": "3RB-C",
+      "layers": "final"
+    }
+  }
+}

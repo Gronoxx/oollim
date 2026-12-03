@@ -1,0 +1,62 @@
+{
+  "profile": "layer-leaders-v3",
+  "files": {
+    "fluency.json": "7277a926c452367b925e5c2bf4f5d8aef654063eabb701cc16e2e9dfa1447ce8",
+    "accuracy.json": "1d136705bf135e246958dc0cfec5d69922abb417e467ba20ab242693015a7cb6",
+    "accuracy.npz": "95820a93b368fda563cd00335375ca5d847db5ea71977ab9ff8ea301f920c389",
+    "fluency.npz": "49830d85fb8e31b50db39e84c26917649487aeb469a06e711a11e0cc2c0816e5",
+    "prosody.npz": "fb1ea2b78a76f00182b8c424f3c8f753c43e84ce39248a99fd5364900246a037",
+    "prosody.json": "2e134b8831ca0be490aeb2b8d6027a8c8944e6d6e9063aa42f90706ef0cc3c3e"
+  },
+  "models": {
+    "accuracy": {
+      "version": "layer-leaders-v3",
+      "construct": "accuracy",
+      "family": "koreanocean",
+      "selection": "spearman",
+      "blocks": [
+        "xeus:baseline",
+        "xlsr:block16",
+        "phoneticxeus:block17",
+        "ipa"
+      ],
+      "selected": {
+        "alpha": 10.0,
+        "ratio": 1,
+        "spearman": 0.7900707597631451,
+        "mae": 1.0422543563791768
+      },
+      "checkpoint_sha256": "95820a93b368fda563cd00335375ca5d847db5ea71977ab9ff8ea301f920c389",
+      "model_version": "layer-leaders-v3-accuracy"
+    },
+    "fluency": {
+      "version": "layer-leaders-v3",
+      "construct": "fluency",
+      "family": "aesopocean",
+      "selection": "banded_3ratio_spearman",
+      "blocks": [
+        "xeus:block17",
+        "xlsr:block16"
+      ],
+      "selected": {
+        "alpha": 2.371373705661655,
+        "ratio": 1,
+        "spearman": 0.9251335231343416,
+        "mae": 0.5283547660450971
+      },
+      "checkpoint_sha256": "49830d85fb8e31b50db39e84c26917649487aeb469a06e711a11e0cc2c0816e5",
+      "model_version": "layer-leaders-v3-fluency"
+    },
+    "prosody": {
+      "family": "koreanocean",
+      "selection": "historical_grid_damae",
+      "model_version": "tuning-rule-v1-historical_grid_damae__koreanocean",
+      "checkpoint_sha256": "fb1ea2b78a76f00182b8c424f3c8f753c43e84ce39248a99fd5364900246a037",
+      "blocks": [
+        "xeus:baseline",
+        "xlsr:baseline"
+      ]
+    }
+  },
+  "dictionary_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+}

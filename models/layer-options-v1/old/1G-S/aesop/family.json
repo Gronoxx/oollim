@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "aesop",
+  "selection": "1G-S",
+  "model_version": "layer-options-v1-old-1G-S-aesop",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "03b539fabf487362b591526b620109c76a9d6c3a08d4acce092aa323cdb36784",
+    "accuracy.json": "022f9d3854c458f690ea08e82e20aa9fb41c25c6ed466915f655eec45d68136c",
+    "fluency.npz": "fbc4e6b94296c679bf68463084e266d2eeac29b6121dedae5edf310f56e9a070",
+    "fluency.json": "73bb8d9f88aef1819b996152419fefc8a0c0c7959d174a564945a44508cb0d85",
+    "prosody.npz": "fbc4e6b94296c679bf68463084e266d2eeac29b6121dedae5edf310f56e9a070",
+    "prosody.json": "04e52bb319e07a44902ba16ea37afd062d40862647a7b4636a1dc88a2476c799"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "aesop",
+      "method": "1G-S",
+      "layers": "final"
+    },
+    "fluency": {
+      "family": "aesop",
+      "method": "1G-S",
+      "layers": "final"
+    },
+    "prosody": {
+      "family": "aesop",
+      "method": "1G-S",
+      "layers": "final"
+    }
+  }
+}

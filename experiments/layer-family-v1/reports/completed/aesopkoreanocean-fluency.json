@@ -1,0 +1,152 @@
+{
+  "files": {
+    "new/1G-S/aesopkoreanocean/fluency.npz": "d1c7764f0d69c508ce4cc23210b6e52deaa0c82f5146447616e0b3c1108c2e6d",
+    "new/1G-S/aesopkoreanocean/fluency.json": "14fa56ef9d9e17ed41e2ff97b85a95186250fd48ae7304d051d60e3df0bd716d",
+    "new/1G-AMAE/aesopkoreanocean/fluency.npz": "d7578f9836e0e4072682e095785c905b8d54f5c03145044df7ba3eab36701e5e",
+    "new/1G-AMAE/aesopkoreanocean/fluency.json": "30300eec661a0b827c8cf09eab8447c94f0bd8f845f5df0dfef7b9ddf969a926",
+    "new/5G-AMAE/aesopkoreanocean/fluency.npz": "c92b1a93937c681504124ec231e97efe73dd90b60f9b1e7624e82ae226286048",
+    "new/5G-AMAE/aesopkoreanocean/fluency.json": "c650e151b0158447a9a222b50e9c3ca9710b1514b0715535cb6cb80be4ed9b56",
+    "new/3RB-C/aesopkoreanocean/fluency.npz": "2fb113f907be4bfe502441a0f517ef32df3d425e72b4be634c731f100c68e19a",
+    "new/3RB-C/aesopkoreanocean/fluency.json": "da706f6812dd50a31042bc7c87ca395d2de6306c23032a703a9d11e4d3168696",
+    "new/3RB-A/aesopkoreanocean/fluency.npz": "9b77f0d887b9a1c298ccb13babe4c7e9d0a31703c8df7b3486151205f397c8e0",
+    "new/3RB-A/aesopkoreanocean/fluency.json": "87add647bfc99a0c04818b75872a3408f728c835992f1e1b6282b87943f28591"
+  },
+  "metrics": [
+    {
+      "family": "aesopkoreanocean",
+      "method": "1G-S",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8882637950216374,
+      "mae": 0.60298204620345,
+      "n": 500
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "1G-S",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.7756567403382746,
+      "mae": 1.2541141467455077,
+      "n": 636
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "1G-S",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.9546186525986037,
+      "mae": 0.5255448264735129,
+      "n": 36
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "1G-AMAE",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8803865001899355,
+      "mae": 0.6159462659503729,
+      "n": 500
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "1G-AMAE",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.7790088394521888,
+      "mae": 1.1914705446850673,
+      "n": 636
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "1G-AMAE",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.9582234162227117,
+      "mae": 0.4566520005457456,
+      "n": 36
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "5G-AMAE",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8710986235532803,
+      "mae": 0.6342957944219734,
+      "n": 500
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "5G-AMAE",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.7732520316616802,
+      "mae": 1.1917020032867829,
+      "n": 636
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "5G-AMAE",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.952558787670542,
+      "mae": 0.4747188398648464,
+      "n": 36
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "3RB-C",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8837004346568538,
+      "mae": 0.6099860658268398,
+      "n": 500
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "3RB-C",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.780659059255639,
+      "mae": 1.19599969257225,
+      "n": 636
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "3RB-C",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.9596395733607541,
+      "mae": 0.4542164241181065,
+      "n": 36
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "3RB-A",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8827457065035622,
+      "mae": 0.6120347047228466,
+      "n": 500
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "3RB-A",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.779771579660778,
+      "mae": 1.1938768740380918,
+      "n": 636
+    },
+    {
+      "family": "aesopkoreanocean",
+      "method": "3RB-A",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.9565497759686616,
+      "mae": 0.45419223457807434,
+      "n": 36
+    }
+  ],
+  "seconds": 25.267745286982972
+}

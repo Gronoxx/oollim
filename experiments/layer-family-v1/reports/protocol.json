@@ -1,0 +1,79 @@
+{
+  "version": "layer-family-comparison-v1",
+  "code_sha256": "ce9f46b13652604131d276033e7fa2f78d005470557d14a4c7ca7d464f94d536",
+  "input_loader_sha256": "4f89bcdbcb1cf2036505279a5a8328615ede2a67f76b010b96a9a1d3709bce68",
+  "inputs": {
+    "speechocean": "88198610da535b7a7bf03e13c173795a31400f29ae8104bed0d25b1f3b1528f7",
+    "korean": "8ab89fdb2f04ca5270c737c31d2cc18c4832b0acfc52b481aca1d256dc119959",
+    "aesop": "10b3e3e92dd161870b07e77fcd3ea6f1ded1ed9426f7d06809442064044a9560"
+  },
+  "methods": {
+    "1G-S": "spearman",
+    "1G-AMAE": "damae",
+    "5G-AMAE": "historical_grid_damae",
+    "3RB-C": "banded_3ratio_spearman",
+    "3RB-A": "banded_3ratio_accuracy_mae"
+  },
+  "blocks": {
+    "accuracy": [
+      "xeus:baseline",
+      "xlsr:block16",
+      "phoneticxeus:block17",
+      "ipa"
+    ],
+    "fluency": [
+      "xeus:block17",
+      "xlsr:block16"
+    ]
+  },
+  "whole_order_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "five_grid_normalized": [
+    5e-05,
+    0.0005,
+    0.005,
+    0.05,
+    0.5,
+    5.0
+  ],
+  "banded_wide": [
+    1e-06,
+    3.162277660168379e-06,
+    1e-05,
+    3.1622776601683795e-05,
+    5e-05,
+    0.0001,
+    0.00031622776601683794,
+    0.0005,
+    0.001,
+    0.0031622776601683794,
+    0.005,
+    0.01,
+    0.03162277660168379,
+    0.05,
+    0.1,
+    0.31622776601683794,
+    0.5,
+    1.0,
+    3.1622776601683795,
+    5.0,
+    10.0,
+    31.622776601683793,
+    100.0,
+    316.22776601683796,
+    1000.0
+  ],
+  "ratios": [
+    0.25,
+    1,
+    4
+  ],
+  "accuracy_banded": "refined scalar ridge, matching original 3RB accuracy recipe",
+  "private_used": false
+}

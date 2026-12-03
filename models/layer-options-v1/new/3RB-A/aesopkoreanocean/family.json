@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "aesopkoreanocean",
+  "selection": "3RB-A",
+  "model_version": "layer-options-v1-new-3RB-A-aesopkoreanocean",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "e2556957f443fea1a4c59509b2e56afe439519183444c85c17c493e38616b2de",
+    "accuracy.json": "6a2f7dd44e5765613aa6844927580e729208a1d2e7d9e31cebab9fc14394123e",
+    "fluency.npz": "9b77f0d887b9a1c298ccb13babe4c7e9d0a31703c8df7b3486151205f397c8e0",
+    "fluency.json": "38c7c8034cb53499134c8a9fa57d7d64757b57d84b3ed782920101657cff6327",
+    "prosody.npz": "2be0cb67847e476c903bf3ac7c1949e273e17ac0e6c5f4b943836ab6a32865dc",
+    "prosody.json": "b26e41df382898ecce3f9a71a5c58c489cc4e4437f9bd8c74912130bcb48943f"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "aesopkoreanocean",
+      "method": "3RB-A",
+      "layers": "intermediate"
+    },
+    "fluency": {
+      "family": "aesopkoreanocean",
+      "method": "3RB-A",
+      "layers": "intermediate"
+    },
+    "prosody": {
+      "family": "aesopkoreanocean",
+      "method": "3RB-A",
+      "layers": "final"
+    }
+  }
+}

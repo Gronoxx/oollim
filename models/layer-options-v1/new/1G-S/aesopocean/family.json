@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "aesopocean",
+  "selection": "1G-S",
+  "model_version": "layer-options-v1-new-1G-S-aesopocean",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "b4e1d2008cacca9ffe2e3b01050de2e3c4acff5008322d0b893700a36b743cac",
+    "accuracy.json": "97fe3cb5b777eb63b1204760d78df64ffb24044d9af5476aef47b20bdbc9104c",
+    "fluency.npz": "3ba3fa6a44ce2c7e4594beab529b0d1bb0346c841713eb6a24908402b347a538",
+    "fluency.json": "986151729fd5083a6c9a7a3539464a5885d0a92cf93963d8ec5ffde9808e52f8",
+    "prosody.npz": "d2e7acb65e36e074c7365ecddeba131f8573e13b474039e28cb9967c005963fd",
+    "prosody.json": "7d01f6b7d70b15350fc08ea6f539e3838cf4f192f3b10b604a9946eb5ac6e850"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "aesopocean",
+      "method": "1G-S",
+      "layers": "intermediate"
+    },
+    "fluency": {
+      "family": "aesopocean",
+      "method": "1G-S",
+      "layers": "intermediate"
+    },
+    "prosody": {
+      "family": "aesopocean",
+      "method": "1G-S",
+      "layers": "final"
+    }
+  }
+}

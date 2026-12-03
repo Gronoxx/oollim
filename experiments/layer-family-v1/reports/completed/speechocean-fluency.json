@@ -1,0 +1,152 @@
+{
+  "files": {
+    "new/1G-S/speechocean/fluency.npz": "b97e74b134af411737ddfc488abeb21a8ebfa085ad4c304e25df3ddee8b84e37",
+    "new/1G-S/speechocean/fluency.json": "735c032fc3801ef7bb049b5d6505b52e641ca5d0285340a64eefc4c3b7186b8e",
+    "new/1G-AMAE/speechocean/fluency.npz": "b97e74b134af411737ddfc488abeb21a8ebfa085ad4c304e25df3ddee8b84e37",
+    "new/1G-AMAE/speechocean/fluency.json": "3286010b004086bb1cb0f03da4de8df6bb192f455c3f1435912d87b64ca46757",
+    "new/5G-AMAE/speechocean/fluency.npz": "d02721c8e337bc0ecae26d4ab8fbaef7f7d3a4db426f2ea6d7546bfe5876eef9",
+    "new/5G-AMAE/speechocean/fluency.json": "f468edf69113f0e80fec68b0b5fc091ff2c68807be188f44a357d8d820dd87bf",
+    "new/3RB-C/speechocean/fluency.npz": "d02721c8e337bc0ecae26d4ab8fbaef7f7d3a4db426f2ea6d7546bfe5876eef9",
+    "new/3RB-C/speechocean/fluency.json": "ffba4cf7a5a820b8a6d8baa772e4e6250709f2d325f4429655a1bee14bdef527",
+    "new/3RB-A/speechocean/fluency.npz": "a01c4ad380dd6950638e2307c37718a9cc7a8c16234a45c960eed1de89707a58",
+    "new/3RB-A/speechocean/fluency.json": "707ba9712b05a6907bca68e0e0a71f90b5e8c8c83bcd8f61b2e3c1b26072375e"
+  },
+  "metrics": [
+    {
+      "family": "speechocean",
+      "method": "1G-S",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8925284705836694,
+      "mae": 0.6165278722640434,
+      "n": 500
+    },
+    {
+      "family": "speechocean",
+      "method": "1G-S",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.728179289113231,
+      "mae": 1.604112258075727,
+      "n": 636
+    },
+    {
+      "family": "speechocean",
+      "method": "1G-S",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.9037657371870799,
+      "mae": 1.381126171352549,
+      "n": 36
+    },
+    {
+      "family": "speechocean",
+      "method": "1G-AMAE",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8925284705836694,
+      "mae": 0.6165278722640434,
+      "n": 500
+    },
+    {
+      "family": "speechocean",
+      "method": "1G-AMAE",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.728179289113231,
+      "mae": 1.604112258075727,
+      "n": 636
+    },
+    {
+      "family": "speechocean",
+      "method": "1G-AMAE",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.9037657371870799,
+      "mae": 1.381126171352549,
+      "n": 36
+    },
+    {
+      "family": "speechocean",
+      "method": "5G-AMAE",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8928512254043092,
+      "mae": 0.604291946056581,
+      "n": 500
+    },
+    {
+      "family": "speechocean",
+      "method": "5G-AMAE",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.7244723352895833,
+      "mae": 1.5874349533156598,
+      "n": 636
+    },
+    {
+      "family": "speechocean",
+      "method": "5G-AMAE",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.899903490446964,
+      "mae": 1.3823652114982306,
+      "n": 36
+    },
+    {
+      "family": "speechocean",
+      "method": "3RB-C",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.8928512254043092,
+      "mae": 0.604291946056581,
+      "n": 500
+    },
+    {
+      "family": "speechocean",
+      "method": "3RB-C",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.7244723352895833,
+      "mae": 1.5874349533156598,
+      "n": 636
+    },
+    {
+      "family": "speechocean",
+      "method": "3RB-C",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.899903490446964,
+      "mae": 1.3823652114982306,
+      "n": 36
+    },
+    {
+      "family": "speechocean",
+      "method": "3RB-A",
+      "construct": "fluency",
+      "corpus": "speechocean",
+      "spearman": 0.892309477721533,
+      "mae": 0.6004251401193578,
+      "n": 500
+    },
+    {
+      "family": "speechocean",
+      "method": "3RB-A",
+      "construct": "fluency",
+      "corpus": "korean",
+      "spearman": 0.7059064049675711,
+      "mae": 1.5615291086781886,
+      "n": 636
+    },
+    {
+      "family": "speechocean",
+      "method": "3RB-A",
+      "construct": "fluency",
+      "corpus": "aesop",
+      "spearman": 0.874798886636212,
+      "mae": 1.1949425789828867,
+      "n": 36
+    }
+  ],
+  "seconds": 4.782779904984636
+}

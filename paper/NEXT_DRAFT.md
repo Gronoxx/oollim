@@ -1,5 +1,5 @@
-# Submission checks
+# Release state
 
-The four-approach revision and paired statistics are complete. The manuscript covers 35 configurations, including both selection variants of three-ratio banded ridge. Seven of the 510 adjusted interval decisions are seed-dependent and marked borderline; the main leader conclusions are stable.
+The layer ablation, updated leaders, and MAE have been incorporated in all editions. Main content, table, and disclosure fit within the four-page Interspeech limit; references extend to page five. The arXiv edition includes all supplementary material.
 
-The author should review the PDFs before replacing a public preprint and prepare an anonymous edition for any double-blind submission. Azure provenance remains January 2026, en-US, supplied Stella text, whole-recording assessment; exact service revision and remaining options are unavailable. Human and Azure scores are archival. No private evaluation rows are distributed. Platform test scope is recorded in docs/VALIDATION.md.
+Before submitting, use the conference's then-current template and review its anonymization and supplementary-material rules. Runtime timings in the paper remain explicitly archived measurements, not measurements of the newly packaged installer.

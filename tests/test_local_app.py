@@ -86,7 +86,8 @@ def test_csv_restored_from_state(tmp_path,monkeypatch):
 
 def test_all_family_bundles():
  from oollim_app.engine import load_bundle
- paths=list((Path(__file__).parents[1]/'models').glob('*/family.json'))
+ from oollim_app.scoring import FAMILIES
+ paths=[Path(__file__).parents[1]/'models'/family/'family.json' for family in FAMILIES]
  assert len(paths)==7
  for p in paths:assert load_bundle(p)['family']==p.parent.name
 

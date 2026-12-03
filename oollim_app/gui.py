@@ -15,6 +15,7 @@ from PySide6.QtWidgets import (QApplication, QMainWindow, QWidget, QVBoxLayout,
 from .common import ROOT, STAGES
 
 from .scoring import FAMILIES, SELECTIONS
+from .profiles import CONSTRUCTS, METHODS, CURRENT_LEADERS, LAYER_LABELS, GROUP_LABELS, construct_bundle_path, current_leaders_path
 
 
 class Runner(QThread):
@@ -69,26 +70,53 @@ class Window(QMainWindow):
         self.transcript=QLineEdit();self.transcript.setPlaceholderText('Reference.txt')
         self.transcript_row=self.path_row(self.transcript,self.choose_transcript);grid.addWidget(self.transcript_row,1,1)
         self.scoring=QComboBox()
-        for family in FAMILIES:
-            for key,label in SELECTIONS.items():
-                self.scoring.addItem(f'{family} — {label}',(family,key))
-        self.scoring.setMinimumContentsLength(20)
-        self.scoring.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
-        self.scoring.setAccessibleName('Scoring family and selection rule')
-        self.scoring.setToolTip('1-grid and 5-grid are penalty grids. Three-ratio banded ridge allows separate XEUS and XLS-R penalties for fluency/prosody. Construct-wise correlation means Spearman; pronunciation-accuracy error means accuracy-construct MAE. Both use public development data.')
+        self.scoring.addItem('Current leaders')
+        self.scoring.setMinimumContentsLength(15)
+        self.scoring.setAccessibleName('Scoring profile')
+        self.scoring.setToolTip('Use the current recommended head for each construct. Advanced options select trained heads individually.')
         grid.addWidget(self.scoring,1,3)
         self.output=QLineEdit(str(Path.home()/'oollim/results/scores.csv'))
         grid.addWidget(self.path_row(self.output,self.choose_output),1,2)
         self.text=QPlainTextEdit(self);self.text.setPlaceholderText('Paste the text spoken in the recording…');self.text.setMinimumHeight(130);self.text.setMaximumHeight(180)
         self.refmode.currentIndexChanged.connect(self.reference_mode);self.reference_mode()
         layout.addWidget(self.inputs)
+        self.advanced_panel=QWidget()
+        cards=QHBoxLayout(self.advanced_panel);cards.setContentsMargins(0,0,0,0);cards.setSpacing(16)
+        self.construct_controls={}
+        for construct in CONSTRUCTS:
+            card=QGroupBox(construct.capitalize());form=QGridLayout(card);form.setHorizontalSpacing(8);form.setVerticalSpacing(10)
+            controls={};family,method,layers=CURRENT_LEADERS[construct]
+            for row,(key,label) in enumerate((('family','Family'),('method','Ridge method'),('layers','Layers'),('group','NN grouping'))):
+                field=QComboBox();field.setFixedHeight(34)
+                field.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
+                field.setMinimumContentsLength(18)
+                field.setAccessibleName(construct.capitalize()+' '+label)
+                form.addWidget(QLabel(label),row,0);form.addWidget(field,row,1);controls[key]=field
+            controls['family'].addItems(FAMILIES);controls['family'].setCurrentText(family)
+            controls['method'].addItems(METHODS);controls['method'].setCurrentText(method)
+            controls['method'].setToolTip('1G-S: construct Spearman; 1G-AMAE and 5G-AMAE: accuracy MAE; 3RB-C: banded construct Spearman; 3RB-A: banded accuracy MAE.')
+            for key,label in LAYER_LABELS[construct].items():controls['layers'].addItem(label,key)
+            controls['layers'].setCurrentIndex(controls['layers'].findData(layers))
+            # Grouping and layer choices describe the same trained representation.
+            # Selecting one keeps the other synchronized; untrained combinations never appear.
+            for label in dict.fromkeys(GROUP_LABELS[construct].values()):controls['group'].addItem(label)
+            controls['group'].setCurrentText(GROUP_LABELS[construct][layers])
+            self.construct_controls[construct]=controls
+            controls['layers'].currentIndexChanged.connect(lambda _,c=construct:self.sync_group(c))
+            controls['group'].currentIndexChanged.connect(lambda _,c=construct:self.sync_layers(c))
+            for field in controls.values():
+                field.ensurePolished()
+                field.view().setMinimumWidth(max(field.fontMetrics().horizontalAdvance(field.itemText(i)) for i in range(field.count()))+48)
+            cards.addWidget(card)
+        self.advanced_panel.hide();layout.addWidget(self.advanced_panel)
         buttons=QHBoxLayout();buttons.setSpacing(16);buttons.addStretch()
-        self.start=QPushButton('Evaluate');self.stop=QPushButton('Cancel');self.open_pdf=QPushButton('Open PDF')
-        action_buttons=(self.start,self.stop,self.open_pdf)
+        self.start=QPushButton('Evaluate');self.options=QPushButton('Advanced options');self.stop=QPushButton('Cancel');self.open_pdf=QPushButton('Open PDF')
+        action_buttons=(self.start,self.options,self.stop,self.open_pdf)
         for button in action_buttons:button.ensurePolished()
         button_width=max(button.fontMetrics().horizontalAdvance(button.text()) for button in action_buttons)+40
         for button in action_buttons:
             button.setProperty('action',True);button.setFixedSize(button_width,42);buttons.addWidget(button)
+        self.options.clicked.connect(self.toggle_options)
         self.stop.setEnabled(False);self.open_pdf.setEnabled(False)
         self.start.clicked.connect(self.begin);self.stop.clicked.connect(self.cancel);self.open_pdf.clicked.connect(self.show_pdf)
         buttons.addStretch();layout.addLayout(buttons)
@@ -101,9 +129,35 @@ class Window(QMainWindow):
         self.timer=QTimer(self);self.timer.timeout.connect(self.tick)
         self.setStyleSheet('QMainWindow {background: #f5f9fc;} QGroupBox {font-weight: 600;} QPushButton {padding: 8px 15px;} QPushButton[action="true"] {background: #b9e2fb; color: #163c58; border: 1px solid #84bddc; border-radius: 7px;} QPushButton[action="true"]:disabled {background: #e3edf3; color: #8b9ba6; border-color: #c9d7df;} QLineEdit, QPlainTextEdit, QComboBox {padding: 5px;}')
 
-        self.scoring.ensurePolished()
-        menu_width=max(self.scoring.fontMetrics().horizontalAdvance(self.scoring.itemText(i)) for i in range(self.scoring.count()))+64
-        self.scoring.view().setMinimumWidth(menu_width)
+    def sync_group(self,construct):
+        fields=self.construct_controls[construct]
+        layer=fields['layers'].currentData()
+        fields['group'].blockSignals(True)
+        fields['group'].setCurrentText(GROUP_LABELS[construct][layer])
+        fields['group'].blockSignals(False)
+
+    def sync_layers(self,construct):
+        fields=self.construct_controls[construct]
+        group=fields['group'].currentText()
+        current=fields['layers'].currentData()
+        if GROUP_LABELS[construct][current]==group:return
+        layer=next(key for key,value in GROUP_LABELS[construct].items() if value==group)
+        fields['layers'].setCurrentIndex(fields['layers'].findData(layer))
+
+    def toggle_options(self):
+        advanced=self.advanced_panel.isHidden()
+        self.advanced_panel.setVisible(advanced)
+        self.options.setText('Simple options' if advanced else 'Advanced options')
+        self.scoring.setItemText(0,'Per-construct choices' if advanced else 'Current leaders')
+        self.resize(max(1200,self.width()),510 if advanced else 245)
+
+    def scoring_args(self):
+        if self.advanced_panel.isHidden():return ['--model',str(current_leaders_path())]
+        args=[]
+        for construct,fields in self.construct_controls.items():
+            path=construct_bundle_path(construct,fields['family'].currentText(),fields['method'].currentText(),fields['layers'].currentData())
+            args+=['--'+construct+'-model',str(path)]
+        return args
 
     def path_row(self, field, action):
         row=QWidget(); box=QHBoxLayout(row);box.setContentsMargins(0,0,0,0);box.addWidget(field)
@@ -135,8 +189,7 @@ class Window(QMainWindow):
             output=Path(self.output.text()).expanduser().resolve()
             if output.suffix.lower()!='.csv':raise ValueError('The output filename must end in .csv.')
             if output==source.resolve():raise ValueError('Results cannot overwrite an input file.')
-            family,selection=self.scoring.currentData()
-            args=['--audio',str(source.resolve()),'--family',family,'--selection',selection,'--output',str(output),'--no-live','--retry-failed','--granular']
+            args=['--audio',str(source.resolve()),*self.scoring_args(),'--output',str(output),'--no-live','--retry-failed','--granular']
             if self.refmode.currentIndex()==0:
                 text=self.text.toPlainText().strip()
                 if not text:raise ValueError('Paste the reference text or select another reference mode.')
@@ -152,7 +205,7 @@ class Window(QMainWindow):
             self.active_audio=source.resolve()
             self.report_path=None;self.open_pdf.setEnabled(False)
             self.active_output=output
-            self.details.clear();self.inputs.setEnabled(False);self.start.setEnabled(False);self.stop.setEnabled(True)
+            self.details.clear();self.inputs.setEnabled(False);self.advanced_panel.setEnabled(False);self.options.setEnabled(False);self.start.setEnabled(False);self.stop.setEnabled(True)
             self.status.setText('Checking runtime and model assets…');self.progress.setRange(0,0)
             self.start.setText('Evaluating…');self.started=time.monotonic();self.timer.start(1000)
             self.runner=Runner(args,self);self.runner.update.connect(self.update_view);self.runner.result.connect(self.finished)
@@ -197,6 +250,7 @@ class Window(QMainWindow):
 
     def finished(self,code):
         self.timer.stop();self.start.setText('Evaluate');self.setWindowTitle('oollim · Speech evaluation');self.inputs.setEnabled(True);self.start.setEnabled(True);self.stop.setEnabled(False)
+        self.advanced_panel.setEnabled(True);self.options.setEnabled(True)
         self.load_results();self.progress.setRange(0, max(1,self.table.rowCount()));self.progress.setValue(self.table.rowCount())
         self.status.setText('Completed. Scores are saved to CSV.' if code==0 else 'Cancelled. Rerun with the same CSV to resume.' if code==130 else 'Some work failed. Read diagnostics and retry failed recordings.')
         self.stage.setText('Ready')

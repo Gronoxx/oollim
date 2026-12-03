@@ -1,0 +1,152 @@
+{
+  "files": {
+    "new/1G-S/aesop/accuracy.npz": "784c540c6c6265b2657cb6aedf3768911dc88a29039350e41af1030aee4a32d5",
+    "new/1G-S/aesop/accuracy.json": "054686378490bda1e8261fb5b9847973477c7a79e82bc63e0e920f60db153b11",
+    "new/1G-AMAE/aesop/accuracy.npz": "394a419a4803a47a7b31cbb201f974882d224fc8edc41b2b4fe8b54edb87444c",
+    "new/1G-AMAE/aesop/accuracy.json": "1c60277af13c6e3458ecb4eca62453c5b4f76db874a0ed4c94603247c566041b",
+    "new/5G-AMAE/aesop/accuracy.npz": "4818370f2d6363940d07d9367aba91dbcb3c1ed8769067b2bcb4eaeff1ed6cf7",
+    "new/5G-AMAE/aesop/accuracy.json": "f76ca41f611f46f8f49fb5726ff857101a9fc66d27af42e260cc3a7d02068156",
+    "new/3RB-C/aesop/accuracy.npz": "784c540c6c6265b2657cb6aedf3768911dc88a29039350e41af1030aee4a32d5",
+    "new/3RB-C/aesop/accuracy.json": "baa97c3e86bf8893cfb86ee16ff0848d3dfc9423d8dc4db53605c0cd5579e90c",
+    "new/3RB-A/aesop/accuracy.npz": "81ce23f6f9589e789495a31b24bfaa7d835f1acf75f7328e8e7ead9cce946114",
+    "new/3RB-A/aesop/accuracy.json": "e4bc998a6fcbd0f7fe41952e3b0f334d0cbb15dde9e6e1c7b8a516c931ff44d5"
+  },
+  "metrics": [
+    {
+      "family": "aesop",
+      "method": "1G-S",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.6810635463777708,
+      "mae": 5.0232136082337755,
+      "n": 500
+    },
+    {
+      "family": "aesop",
+      "method": "1G-S",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.6573045627817058,
+      "mae": 2.3524322760657888,
+      "n": 636
+    },
+    {
+      "family": "aesop",
+      "method": "1G-S",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9884169884169884,
+      "mae": 0.30018331430535466,
+      "n": 36
+    },
+    {
+      "family": "aesop",
+      "method": "1G-AMAE",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.7095366414611559,
+      "mae": 4.741618585941718,
+      "n": 500
+    },
+    {
+      "family": "aesop",
+      "method": "1G-AMAE",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.679275219674572,
+      "mae": 2.092529458936368,
+      "n": 636
+    },
+    {
+      "family": "aesop",
+      "method": "1G-AMAE",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9842985842985844,
+      "mae": 0.25456271232181704,
+      "n": 36
+    },
+    {
+      "family": "aesop",
+      "method": "5G-AMAE",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.7111045416468099,
+      "mae": 4.708924772662827,
+      "n": 500
+    },
+    {
+      "family": "aesop",
+      "method": "5G-AMAE",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.6791560168225036,
+      "mae": 2.0497130692713594,
+      "n": 636
+    },
+    {
+      "family": "aesop",
+      "method": "5G-AMAE",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9850707850707852,
+      "mae": 0.25657574087323964,
+      "n": 36
+    },
+    {
+      "family": "aesop",
+      "method": "3RB-C",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.6810635463777708,
+      "mae": 5.0232136082337755,
+      "n": 500
+    },
+    {
+      "family": "aesop",
+      "method": "3RB-C",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.6573045627817058,
+      "mae": 2.3524322760657888,
+      "n": 636
+    },
+    {
+      "family": "aesop",
+      "method": "3RB-C",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9884169884169884,
+      "mae": 0.30018331430535466,
+      "n": 36
+    },
+    {
+      "family": "aesop",
+      "method": "3RB-A",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.7072770322490194,
+      "mae": 4.782486047344342,
+      "n": 500
+    },
+    {
+      "family": "aesop",
+      "method": "3RB-A",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.6788321725627509,
+      "mae": 2.1390116917896234,
+      "n": 636
+    },
+    {
+      "family": "aesop",
+      "method": "3RB-A",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9835263835263834,
+      "mae": 0.25136380867845926,
+      "n": 36
+    }
+  ],
+  "seconds": 0.8949283870169893
+}

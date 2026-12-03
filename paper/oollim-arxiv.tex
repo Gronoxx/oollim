@@ -18,14 +18,14 @@
 \end{abstract}
 
 \section{Introduction}
-Pronunciation evaluation requires distinct judgments of accuracy, fluency, and prosody. Accuracy concerns the realization of expected consonants and vowels \cite{deterding,cai}; fluency concerns speech continuity, including speed, pauses, and repairs \cite{kormos,bosker}; prosody concerns rhythm, stress, intonation, and phrasing \cite{cole,cutler}. These related dimensions inform pronunciation judgments but are not interchangeable \cite{cai,isaacs}. Segmental accuracy concerns distinctions between speech sounds, whereas intelligibility concerns what listeners understand and comprehensibility their perceived processing difficulty; a noticeable accent need not prevent understanding \cite{munro}. An accuracy score does not directly measure intelligibility. Fluency research distinguishes underlying processing efficiency, observable timing, and perceived smoothness \cite{segalowitz}. Speech rate, pause placement and duration, and repairs contribute differently to listener judgments, so fluency is not simply speaking quickly \cite{kormos,bosker}. Prosody organizes speech through lexical stress, prominence, phrasing, and intonation, with pitch, duration, and intensity providing interacting cues \cite{cole,cutler}. Appropriate stress can improve listeners' recall and evaluations of a speaker \cite{hahn}; contextual appropriateness therefore matters alongside acoustic variation. Although their acoustic correlates overlap, the three constructs require separate targets and useful measurements for educators; the scores need not come from the same representation combination or scoring function. XLS-R, XEUS, and PhoneticXeus provide complementary sources of speech information. This study examines whether these existing models, combined with modest supervised scoring functions, can support expert L2 English evaluation on an ordinary gaming PC. With computationally expensive pretraining supplied by the original model developers, the contribution is the selection and combination of their representations, reference-text evidence, and corpus-specific assessment supervision. The central evidence is an external evaluation on independently collected, privately held recordings, while training-corpus development results serve model selection and reproducibility and are provided in the repository. The external comparison includes Azure pronunciation assessment \cite{azure}, seven ridge-training families, and two human agreement baselines, with both rank association and numerical agreement measured. This design separates three questions: whether scores rank recordings similarly to human judgments, whether they agree on the numerical scale, and how that agreement compares with agreement among the human raters \cite{williamson}.
+Pronunciation evaluation requires distinct judgments of accuracy, fluency, and prosody. Accuracy concerns expected consonants and vowels \cite{deterding,cai}; fluency concerns continuity, including speed, pauses, and repairs \cite{kormos,bosker}; prosody concerns rhythm, stress, intonation, and phrasing \cite{cole,cutler}. These dimensions inform pronunciation judgments but are not interchangeable \cite{cai,isaacs}. Segmental accuracy is distinct from intelligibility (what listeners understand) and comprehensibility (perceived processing difficulty); a noticeable accent need not prevent understanding \cite{munro}. Fluency also distinguishes underlying processing efficiency, observable timing, and perceived smoothness \cite{segalowitz}, so fluency is not simply speaking quickly. Prosody organizes lexical stress, prominence, and phrasing through interacting pitch, duration, and intensity cues \cite{cole,cutler}; appropriate stress can improve recall and speaker evaluations \cite{hahn}. These constructs therefore require separate targets, although their acoustic correlates overlap. This study examines whether XLS-R, XEUS, and PhoneticXeus, combined with modest supervised scoring functions, can support expert L2 English evaluation on a gaming PC. The contribution is the selection and combination of pretrained representations, reference-text evidence, and assessment supervision. Public-development comparisons support model selection, while independently collected private recordings provide external evidence against Azure pronunciation assessment \cite{azure} and human agreement baselines. Rank association and numerical agreement address different aspects of score validity \cite{williamson}.
 
 \section{Speech models and related work}
-Automated assessment has long combined acoustic evidence with supervised mappings to human judgments. SpeechRater derives pronunciation, fluency, and other proficiency features from recognized speech and uses learned scoring models \cite{speechrater}. Neural assessment extends this approach by learning representations and their relationship to rated performance. GOPT uses phonetic posterior features and canonical phone identities in a transformer trained jointly on phone-, word-, and utterance-level human annotations \cite{gopt}. On SpeechOcean762, the 2,500-utterance training and test partitions provide the same assessment targets on different recordings \cite{speechocean,gopt}. The scoring model is trained on human ratings and evaluated against ratings of held-out recordings. Kim et al. adapt wav2vec 2.0 and HuBERT with CTC, then combine contextual representations and reference text in a bidirectional LSTM scoring model, evaluating against expert scores on separate partitions of Korean learner speech and SpeechOcean762 \cite{kim}. Cai et al. connect hierarchical neural assessment to applied-linguistics constructs, adapting scoring toward human judgments of segmental, suprasegmental, and temporal performance \cite{cai}. Saito et al. use regression over phonological, prosodic, and temporal features to predict comprehensibility, testing generalization on additional recordings and an interview task \cite{saito}. These studies train scoring models against human ratings and assess multiple dimensions or transfer to new data, although differences in targets, rating panels, and metrics prevent direct numerical comparison with \textit{oollim}. XLS-R extends cross-lingual self-supervised speech representation learning \cite{xlsr}; XEUS learns multilingual representations across thousands of languages \cite{xeus}; PhoneticXeus adds phone recognition and supplies hidden representations and phone evidence \cite{phonetic}. In \textit{oollim} their pretrained weights remain unchanged, while ridge regression learns regularized linear mappings to assessment labels \cite{ridge}. \textit{oollim} combines these representations with reference-phone diagnostics and construct-specific regressions trained on one or more corpora, then evaluates them on an independently collected passage-reading cohort to test transfer beyond holding out recordings within a training corpus. Earlier neural-head, temporal, and acoustic-feature experiments motivated the ridge baseline; the evaluation does not cover every neural assessment architecture. The comparison therefore focuses on the external transfer of compact scoring models.
+Automated assessment combines acoustic evidence with supervised mappings to human judgments. SpeechRater derives pronunciation, fluency, and other proficiency features from recognized speech \cite{speechrater}. GOPT uses phonetic posterior features and canonical phone identities in a transformer trained jointly on phone-, word-, and utterance-level annotations \cite{gopt}; SpeechOcean762 provides corresponding targets in separate 2,500-utterance training and test partitions \cite{speechocean}. Kim et al. adapt wav2vec 2.0 and HuBERT with CTC, combining contextual representations and reference text in a bidirectional LSTM evaluated on Korean learner speech and SpeechOcean762 \cite{kim}. Cai et al. connect hierarchical assessment to segmental, suprasegmental, and temporal constructs \cite{cai}, while Saito et al. regress phonological, prosodic, and temporal features onto comprehensibility and test transfer to additional recordings and interviews \cite{saito}. Differences in targets, panels, and metrics prevent direct numerical comparison with \textit{oollim}. XLS-R extends cross-lingual self-supervised learning \cite{xlsr}; XEUS learns representations across thousands of languages \cite{xeus}; PhoneticXeus adds phone recognition \cite{phonetic}. Their pretrained weights remain unchanged in \textit{oollim}, while ridge regression learns regularized linear mappings to assessment labels \cite{ridge}. Earlier neural-head, temporal, and acoustic-feature experiments motivated this compact scoring baseline; the external passage-reading evaluation examines transfer beyond recordings held out within a training corpus.
 
 \section{Method}
 \subsection{Audio, reference text, and representations}
-Whole-recording embeddings and phone diagnostics derived from required reference text provide the scoring inputs. FFmpeg \cite{ffmpeg} decodes audio-bearing containers; a common preprocessing path averages channels to mono and resamples to 16 kHz. The full recording is processed as one utterance, without averaging separately scored sentences. Each encoder adapter returns frame embeddings and valid-frame lengths or masks, with XLS-R 300M, XEUS, and PhoneticXeus each providing 1,024-dimensional frame representations in the configurations used here \cite{xlsr,xeus,phonetic}. Statistics pooling \cite{pooling}, using masked temporal means and population standard deviations, with $10^{-5}$ added to the variance before the square root, yields 2,048-dimensional utterance vectors. Model revisions and implementation checksums are pinned in the repository. A pinned CMU pronunciation dictionary supplies ARPAbet reference pronunciations \cite{cmudict}. ARPAbet--IPA correspondences are documented in CMU dictionary tools \cite{cmutools}; the versioned mapping in \textit{oollim} converts dictionary phones to the PhoneticXeus token inventory, including explicit diphthong splitting and unstressed-vowel handling. PhoneticXeus provides frame-level phone probabilities and a greedy connectionist temporal classification (CTC) sequence \cite{phonetic,ctc}. Seventeen diagnostics summarize phone probabilities and entropy \cite{shannon}, blank behavior, predicted and expected phone rates, reference coverage, relative sequence length, edit operations \cite{editdistance}, and CTC negative log-likelihoods normalized by frame and reference-token counts \cite{ctc}. The CTC calculation sums valid paths for the expected phone sequence rather than assigning a single forced alignment \cite{ctc}. These features combine pronunciation, timing, and uncertainty evidence; they are not error-free phonetic diagnoses. Out-of-vocabulary references are rejected explicitly. The evaluated accuracy configuration uses XEUS + PhoneticXeus + IPA diagnostics, whereas fluency and prosody use XLS-R + XEUS. The scoring pipeline can select a representation combination and training family separately for each construct.
+Whole-recording embeddings and phone diagnostics derived from required reference text provide the scoring inputs. FFmpeg \cite{ffmpeg} decodes audio-bearing containers; a common preprocessing path averages channels to mono and resamples to 16 kHz. The full recording is processed as one utterance, without averaging separately scored sentences. Each encoder adapter returns frame embeddings and valid-frame lengths or masks, with XLS-R 300M, XEUS, and PhoneticXeus each providing 1,024-dimensional frame representations in the configurations used here \cite{xlsr,xeus,phonetic}. Statistics pooling \cite{pooling}, using masked temporal means and population standard deviations, with $10^{-5}$ added to the variance before the square root, yields 2,048-dimensional utterance vectors. Model revisions and implementation checksums are pinned in the repository. A pinned CMU pronunciation dictionary supplies ARPAbet reference pronunciations \cite{cmudict}. ARPAbet--IPA correspondences are documented in CMU dictionary tools \cite{cmutools}; the versioned mapping in \textit{oollim} converts dictionary phones to the PhoneticXeus token inventory, including explicit diphthong splitting and unstressed-vowel handling. PhoneticXeus provides frame-level phone probabilities and a greedy connectionist temporal classification (CTC) sequence \cite{phonetic,ctc}. Seventeen diagnostics summarize phone probabilities and entropy \cite{shannon}, blank behavior, predicted and expected phone rates, reference coverage, relative sequence length, edit operations \cite{editdistance}, and CTC negative log-likelihoods normalized by frame and reference-token counts \cite{ctc}. The CTC calculation sums valid paths for the expected phone sequence rather than assigning a single forced alignment \cite{ctc}. These features combine pronunciation, timing, and uncertainty evidence; they are not error-free phonetic diagnoses. Out-of-vocabulary references are rejected explicitly. The final-layer accuracy configuration uses XEUS + PhoneticXeus + IPA diagnostics, whereas fluency and prosody use XLS-R + XEUS. A subsequent layer ablation retained full pretrained forward passes and unchanged IPA decoding while pooling intermediate outputs: the candidate accuracy representation combines final XEUS, XLS-R block 16, and PhoneticXeus block 17 with IPA; candidate fluency combines XEUS block 17 and XLS-R block 16. Block numbers are one-based encoder outputs. Prosody retains its final-layer representation. The scoring pipeline can select a representation combination and training family separately for each construct.
 
 \subsection{Training corpora and label mappings}
 Three research corpora supply assessment labels mapped to a common 0--10 range. SpeechOcean762 supplies utterance accuracy, fluency, and prosodic ratings on the 0--10 scale. The official SpeechOcean762 training partition is divided by speaker into 2,000 training and 500 development utterances; the official test partition is excluded. The Korean Learners' L2 Speech Corpus (English) \cite{han} is distributed as AIHub dataset 71463 \cite{aihub}. Eligible Training PRN recordings yield 2,699 training and 636 development examples. The corpus rubric rates pronunciation accuracy (segment clarity and errors) and prosodic fluency (stress, rhythm, intonation, rate, and pauses) on 1--5 scales \cite{han}. The supplied articulation score trains accuracy, while the prosodic-fluency score trains both fluency and prosody after mapping with $2.5(y-1)$. J-AESOP \cite{aesop} supplies 180 Japanese L2 speakers reading the North Wind and Sun passage (task 6\_01). Deterministic speaker partitions allocate 108 recordings to training, 36 to development, and 36 to a reserved partition; native controls are excluded. Ratings from 16 raters across three sections are averaged per construct. Segment ratings supply accuracy, alongside fluency and prosody; $10(y-1)/9$ maps the 1--10 source scale to 0--10. Partitions are speaker-disjoint within each corpus to separate development from fitting \cite{cawley}. In the Korean Learners' L2 Speech Corpus (English), recorder identities linked by identical decoded audio are grouped before splitting; duration and dictionary-coverage checks determine eligibility. Exact sampling rules, audio audits, mappings, and development results are retained in the reproduction package. Equal numerical ranges do not establish score equivalence \cite{dorans}; the shared prosody/fluency target does not provide an independent fluency annotation. The mappings permit joint fitting while retaining these differences in supervision.
@@ -35,70 +35,64 @@ Seven training families compare single-corpus and mixed-corpus supervision. The 
 \begin{equation}
 \min_{\beta,b}\quad\sum_i w_i(y_i-z_i^\top\beta-b)^2+\alpha\lVert\beta\rVert_2^2,
 \end{equation}
-where $z_i$ is the standardized, block-scaled feature vector, $y_i$ the target, $\beta$ the coefficients, $b$ the unpenalized intercept, and $\alpha$ the regularization strength. Four approaches share corpus partitions, training-only scaling, and separate construct coefficients. The \emph{1-grid} is $\{0.001,0.01,0.1,1,10,100\}$; the \emph{5-grid} is $\{0.00005,0.0005,0.005,0.05,0.5,5\}$. The names identify the grid and selection criterion: 1G-S is \emph{1-grid construct-wise correlation}, 1G-AMAE is \emph{1-grid pronunciation-accuracy error}, and 5G-AMAE is \emph{5-grid pronunciation-accuracy error}. Correlation means construct-specific development Spearman; error means development pronunciation-accuracy mean absolute error (MAE). Development metrics are averaged equally over included corpora, keeping tuning separate from external evaluation \cite{cawley}. Under accuracy-MAE selection, fluency and prosody share the penalty selected using accuracy labels for their common XLS-R + XEUS features, but retain separate scoring coefficients. Three-ratio banded ridge (3RB) instead permits different penalties for XEUS and XLS-R \cite{banded}: $\alpha_{\rm XLS-R}/\alpha_{\rm XEUS}\in\{1/4,1,4\}$, selected by construct-wise correlation (3RB-C) or pronunciation-accuracy error (3RB-A). The scalar search and equal-penalty fallback are specified in the supplement; 3RB accuracy uses the corresponding refined scalar-ridge head, without banding. Seven families therefore yield 35 configurations. SpeechOcean is freshly refitted under each condition; the earlier deployed version remains separately archived. The representation sensitivity analysis examined 315 family--construct--representation configurations on public development data and retained the overall selections under its prespecified 0.01 Spearman improvement threshold and corpus-degradation checks. Those representation selections differ from the descriptive external leaders below. No private evaluation ratings enter coefficient estimation, preprocessing fitting, hyperparameter selection, or calibration.
+where $z_i$ is the standardized, block-scaled feature vector, $y_i$ the target, $\beta$ the coefficients, $b$ the unpenalized intercept, and $\alpha$ the regularization strength. Five scoring rules share corpus partitions, training-only scaling, and separate construct coefficients. The \emph{1-grid} is $\{0.001,0.01,0.1,1,10,100\}$; the \emph{5-grid} is $\{0.00005,0.0005,0.005,0.05,0.5,5\}$. The names identify the grid and selection criterion: 1G-S is \emph{1-grid construct-wise correlation}, 1G-AMAE is \emph{1-grid pronunciation-accuracy error}, and 5G-AMAE is \emph{5-grid pronunciation-accuracy error}. Correlation means construct-specific development Spearman; error means development pronunciation-accuracy mean absolute error (MAE). Development metrics are averaged equally over included corpora, keeping tuning separate from external evaluation \cite{cawley}. Under accuracy-MAE selection, fluency and prosody share the penalty selected using accuracy labels for their common XLS-R + XEUS features, but retain separate scoring coefficients. Three-ratio banded ridge (3RB) instead permits different penalties for XEUS and XLS-R \cite{banded}: $\alpha_{\rm XLS-R}/\alpha_{\rm XEUS}\in\{1/4,1,4\}$, selected by construct-wise correlation (3RB-C) or pronunciation-accuracy error (3RB-A). The scalar search and equal-penalty fallback are specified in the supplement; 3RB accuracy uses the corresponding refined scalar-ridge head, without banding. Seven families yield 35 ridge configurations per representation setting. SpeechOcean is freshly refitted under each condition; the earlier deployed version remains separately archived. The representation sensitivity analysis examined 315 family--construct--representation configurations on public development data and retained the overall selections under its prespecified 0.01 Spearman improvement threshold and corpus-degradation checks. A subsequent all-encoder layer sweep shortlisted layers using training-speaker folds, compared 156 combinations on SpeechOcean development data, and examined matched final/intermediate heads across all seven families and three public development corpora. The resulting accuracy and fluency representations were then fitted under all five ridge rules (70 new construct heads); the supplement reports both public comparisons and the complete external layer comparison. These public selections differ from descriptive external leaders below. No private evaluation ratings enter coefficient estimation, preprocessing fitting, hyperparameter selection, or calibration.
 
 
 
 \subsection{Local execution and capacity}
-Local operation was verified on consumer hardware using CPU inference. On the Windows gaming PC (Intel Core i7-11700K, 32 GB physical RAM, Ubuntu under WSL2 with approximately 24 GiB available RAM and 8 GiB swap), an archived 120-second capacity test completed in approximately 169 seconds, reaching 22.52 GiB peak process resident memory and 5.51 GiB peak system-wide swap use. The installed RTX 3080 was not required for that inference test. A separate Apple Silicon installation test processed an 8.21-second public recording in 42.13 seconds with four CPU threads, including decoding, all three encoders, phone features, and scoring. Software versions for the same WSL installation are recorded in the appendices. These single-run checks establish operation rather than representative throughput; the released duration limit is 120 seconds, and long recordings can require substantial RAM and swap.
+Local operation was verified on consumer hardware using CPU inference. On the Windows gaming PC (Intel Core i7-11700K, 32 GB physical RAM, Ubuntu under WSL2 with approximately 24 GiB available RAM and 8 GiB swap), an archived 120-second capacity test completed in approximately 169 seconds, reaching 22.52 GiB peak process resident memory and 5.51 GiB peak system-wide swap use. The installed RTX 3080 was not required for that inference test. A separate Apple Silicon installation test processed an 8.21-second public recording in 42.13 seconds with four CPU threads, including decoding, all three encoders, phone features, and scoring. Software versions for the same WSL installation are recorded in the supplement. These single-run checks establish operation rather than representative throughput; the released duration limit is 120 seconds, and long recordings can require substantial RAM and swap.
 
 \section{External evaluation}
 \subsection{Independent recordings and ratings}
 The collection comprised university EFL learners from China ($n=98$), Korea ($n=101$), and Japan ($n=107$), who recorded the same ``Please Call Stella'' passage on personal smartphones. One recording was excluded because of its length, leaving 305 samples. The three university professors had approximately 20--30 years of teaching experience, including pronunciation instruction, Cambridge English speaking assessment, and high-stakes speech rating. Based in those countries, the raters calibrated their judgments on separate recordings spanning proficiency levels, discussing discrepancies to establish shared criteria for accuracy, fluency, and prosody. Each professor then rated every recording independently in randomized order, blinded to participant identity and automated scores, using a 0--100 scale in five-point increments. The private evaluation recordings and ratings were held out from model training, hyperparameter tuning, and score calibration. The original human ratings and Azure API scores are archival; the seven ridge families were evaluated for the present study against those existing ratings. Azure scores were obtained in January 2026 using the \texttt{en-US} locale, with the Stella reference text supplied and each complete recording assessed as a whole. The returned accuracy, fluency, and prosody scores were retained. The service revision and remaining request options were not retained in the supplied evaluation archive; the comparison therefore concerns those recorded API outputs rather than a newly standardized Azure benchmark.
 
 \subsection{Metrics and human baselines}
-Evaluation distinguishes rank consistency from numerical agreement \cite{stemler,williamson}. Spearman's $\rho$ measures rank association \cite{spearman}. Quadratic weighted kappa (QWK) measures chance-corrected agreement with squared category-distance penalties \cite{cohen}; this study uses fixed integer categories 0--100 and rounding to the nearest integer, with exact half-points rounded upward. Model outputs are multiplied by ten; no calibration is fitted. Predictions are clipped to 0--100 for QWK, including bootstrap replicates, whereas Spearman retains raw predictions. A reference mean requires all three human scores; partial means are not substituted. Human--Human pairwise agreement averages the three pairwise statistics, whereas Human--Human consensus agreement averages each rater's agreement with the mean of the other two, never including that rater in their own reference. For each system, the three-rater row compares the system's scores with the mean of all humans, while the two-rater row averages the three separate agreement statistics against the three possible two-human means. Statistics are averaged, not observations or reference means pooled. The two-rater system row and Human--Human consensus row therefore provide the appropriate reference-size comparison when recomputed on the same recordings. Percentile 95\% intervals resample speaker clusters jointly, recomputing all component statistics within each replicate \cite{efron,field}. The supplementary marginal intervals retain the supplied evaluation export (2,000 replicates, seed 42). Additional paired comparisons use 1,200,000 bootstrap replicates per seed (42 and 2026), subtracting statistics on the same resampled recordings. Each unique recording URL is treated as one speaker. Bonferroni-adjusted intervals cover 510 contrasts: 35 configurations versus human consensus and Azure, Azure versus human consensus, and each of the 14 banded configurations versus the previous 1G-S/1G-AMAE/5G-AMAE leader for each construct and metric. The previous leaders are fixed from the preceding evaluation, rather than reselected within bootstrap samples. Seed 42 supplies the reported intervals; the second seed checks interval-exclusion stability. These post-evaluation comparisons condition on the observed raters and fitted models; adjustment covers the stated contrasts, not the preceding model search. The supplement gives full comparisons on the same 305 recordings, and the aggregate release retains three-rater and human-pairwise results.
+Evaluation distinguishes rank consistency from numerical agreement \cite{stemler,williamson}. Spearman's $\rho$ measures rank association \cite{spearman}. Quadratic weighted kappa (QWK) measures chance-corrected agreement with squared category-distance penalties \cite{cohen}; this study uses fixed integer categories 0--100 and rounding to the nearest integer, with exact half-points rounded upward. Model outputs are multiplied by ten; no calibration is fitted. Predictions are clipped to 0--100 for QWK, including bootstrap replicates, whereas Spearman and MAE retain raw predictions. MAE measures absolute disagreement on the 0--100 scale. A reference mean requires all three human scores; partial means are not substituted. Human--Human pairwise agreement averages the three pairwise statistics, whereas Human--Human consensus agreement averages each rater's agreement with the mean of the other two, never including that rater in their own reference. For each system, the three-rater row compares the system's scores with the mean of all humans, while the two-rater row averages the three separate agreement statistics against the three possible two-human means. Statistics are averaged, not observations or reference means pooled. The two-rater system row and Human--Human consensus row therefore provide the appropriate reference-size comparison when recomputed on the same recordings. Percentile 95\% intervals resample speaker clusters jointly, recomputing all component statistics within each replicate \cite{efron,field}. The supplementary marginal intervals retain the supplied evaluation export (2,000 replicates, seed 42). The original final-layer paired comparisons use 1,200,000 bootstrap replicates per seed (42 and 2026), subtracting statistics on the same resampled recordings. Each unique recording URL is treated as one speaker. Bonferroni-adjusted intervals cover 510 contrasts: 35 configurations versus human consensus and Azure, Azure versus human consensus, and each of the 14 banded configurations versus the previous 1G-S/1G-AMAE/5G-AMAE leader for each construct and metric. The previous leaders are fixed from the preceding evaluation, rather than reselected within bootstrap samples. Seed 42 supplies the reported intervals; the second seed checks interval-exclusion stability. A separate layer comparison uses 20,000 paired draws (seed 42), correcting 12 contrasts: old versus new and new versus human, across accuracy/fluency and three metrics. These post-evaluation comparisons condition on the observed raters and fitted models; adjustment covers the stated contrasts, not the preceding model search. The supplement gives full comparisons on the same 305 recordings, and the aggregate release retains three-rater and human-pairwise results.
+
+
 
 
 
 \section{Results}
-Table~\ref{tab:external} reports observed leaders and ties within .001. 3RB-C aesopocean leads both fluency metrics, while 3RB-A koreanaesop leads prosody correlation; the accuracy and prosody-QWK leaders remain unchanged. All displayed correlation leaders significantly exceed both individual-human and archival Azure baselines on matched two-rater references after correction across 510 contrasts. 1G-S-koreanocean achieves significantly higher accuracy QWK than the human baseline (0.821 versus 0.704; adjusted difference interval [0.048, 0.191]); 3RB-C-koreanocean closely matches that result. 3RB-C-aesopocean has slightly higher fluency QWK than the human baseline (0.751 versus 0.739), but the difference is not significant (adjusted interval [$-$0.055, 0.082]). 5G-AMAE-koreanocean's prosody QWK remains significantly below the human baseline. Gains over the previous fluency correlation, fluency QWK, and prosody correlation leaders are about 0.006--0.007, and none is statistically established after correction. Across all 35 configurations, 99 of 105 correlation advantages and 95 of 105 QWK advantages over Azure retain positive adjusted intervals in both seeds. Seven of 510 decisions are seed-dependent and reported as borderline; none changes the foregoing conclusions. External leaders remain descriptive selections.
+Table~\ref{tab:external} separates rank association, chance-corrected agreement, and absolute error. Intermediate-layer 3RB-C-aesopocean leads fluency correlation and QWK. Against the same final-layer head, fluency QWK increases by 0.038 (12-comparison adjusted interval [0.013, 0.066]) and MAE decreases by 0.551 points ([0.086, 0.993] improvement); the correlation increase is not significant. Its correlation exceeds the matched human baseline by 0.082 ([0.038, 0.128]). Fluency QWK is higher than the human point estimate (0.789 versus 0.739), with a positive ordinary interval but an adjusted interval narrowly including zero [$-$0.0002, 0.1058]. Final-layer 1G-S-koreanocean retains the accuracy QWK and MAE lead; replacing its representations reduces QWK and increases MAE significantly. The new accuracy correlation leader therefore does not replace the numerical-agreement leader. Original paired analysis supports above-human accuracy QWK for final-layer 1G-S-koreanocean (adjusted difference interval [0.048, 0.191]) and below-human prosody QWK for 5G-AMAE-koreanocean. MAE identifies different fluency and prosody leaders, showing why no single metric determines every scoring choice. The additional layer search and external rankings remain descriptive.
+
+
 
 \begin{table}[H]
-\centering
-\small
-\setlength{\tabcolsep}{5pt}
-\renewcommand{\arraystretch}{1.0}
-\caption{Construct-specific leaders and ties ($N=305$).}
-\label{tab:external}
-\begin{tabular}{@{}lllcccc@{}}
-\toprule
-Construct & Family & Rule & $\rho$ & 95\% CI & QWK & 95\% CI\\
+\centering\small\setlength{\tabcolsep}{3.2pt}\renewcommand{\arraystretch}{1.0}
+\caption{Construct-specific leaders and ties ($N=305$).}\label{tab:external}
+\begin{tabular}{@{}llllccc@{}}\toprule
+Construct & Family & Rule & Layers & $\rho$ [95\% CI] & QWK [95\% CI] & MAE\\\midrule
+Accuracy & \textbf{Human consensus} & -- & -- & \textbf{0.809} [0.769, 0.842] & \textbf{0.704} [0.663, 0.743] & \textbf{7.814}\\
+ & Azure & -- & -- & 0.761 [0.709, 0.804] & 0.161 [0.129, 0.196] & 23.628\\
+ & aesopocean & 3RB-C & Interm. & \textbf{0.879} [0.846, 0.902] & 0.579 [0.547, 0.610] & 11.295\\
+ & koreanocean & 1G-S & Final & 0.853 [0.816, 0.882] & \textbf{0.821} [0.789, 0.847] & \textbf{5.028}\\
+ & koreanocean & 3RB-C & Final & 0.852 [0.813, 0.881] & \textbf{0.821} [0.789, 0.847] & 5.107\\
 \midrule
-Accuracy & \textbf{Human consensus} & -- & \textbf{0.809} & [0.769, 0.842] & \textbf{0.704} & [0.663, 0.743]\\
- & Azure & -- & 0.761 & [0.709, 0.804] & 0.161 & [0.129, 0.196]\\
- & aesopocean & 1G-S & \textbf{0.872} & [0.842, 0.894] & 0.598 & [0.563, 0.631]\\
- & aesopocean & 5G-AMAE & \textbf{0.872} & [0.841, 0.894] & 0.607 & [0.572, 0.640]\\
- & aesopocean & 3RB-C & \textbf{0.871} & [0.841, 0.894] & 0.596 & [0.561, 0.629]\\
- & aesopocean & 3RB-A & \textbf{0.871} & [0.840, 0.894] & 0.612 & [0.576, 0.645]\\
- & koreanocean & 1G-S & 0.853 & [0.816, 0.882] & \textbf{0.821} & [0.789, 0.847]\\
- & koreanocean & 3RB-C & 0.852 & [0.813, 0.881] & \textbf{0.821} & [0.789, 0.847]\\
+Fluency & \textbf{Human consensus} & -- & -- & \textbf{0.807} [0.768, 0.840] & \textbf{0.739} [0.695, 0.777] & \textbf{6.721}\\
+ & Azure & -- & -- & 0.633 [0.556, 0.698] & 0.078 [0.056, 0.107] & 27.880\\
+ & aesopocean & 3RB-C & Interm. & \textbf{0.889} [0.859, 0.911] & \textbf{0.789} [0.763, 0.812] & 6.197\\
+ & speechocean & 3RB-C & Interm. & 0.857 [0.818, 0.889] & 0.751 [0.713, 0.781] & \textbf{5.354}\\
+ & speechocean & 5G-AMAE & Interm. & 0.857 [0.818, 0.889] & 0.751 [0.713, 0.781] & \textbf{5.354}\\
 \midrule
-Fluency & \textbf{Human consensus} & -- & \textbf{0.807} & [0.768, 0.840] & \textbf{0.739} & [0.695, 0.777]\\
- & Azure & -- & 0.633 & [0.556, 0.698] & 0.078 & [0.056, 0.107]\\
- & aesopocean & 3RB-C & \textbf{0.883} & [0.854, 0.906] & \textbf{0.751} & [0.718, 0.779]\\
-\midrule
-Prosody & \textbf{Human consensus} & -- & \textbf{0.807} & [0.768, 0.842] & \textbf{0.742} & [0.701, 0.778]\\
- & Azure & -- & 0.737 & [0.672, 0.792] & 0.370 & [0.318, 0.421]\\
- & koreanaesop & 3RB-A & \textbf{0.889} & [0.860, 0.911] & 0.446 & [0.409, 0.479]\\
- & koreanocean & 5G-AMAE & 0.840 & [0.802, 0.872] & \textbf{0.675} & [0.632, 0.712]\\
-\bottomrule
-\end{tabular}
-\par\smallskip
-\begin{minipage}{\textwidth}
-\footnotesize
-\textit{Note.} Statistics average the three two-human references; humans are compared with the other two. 1G-S/1G-AMAE: 1-grid construct-wise correlation/pronunciation-accuracy error; 5G-AMAE: 5-grid pronunciation-accuracy error; 3RB-C/3RB-A: three-ratio banded with the respective criteria. Correlation is Spearman; error is MAE. 3RB accuracy uses the refined scalar head. Every configuration within .001 of either unrounded maximum among 35 combinations is shown; bold marks qualifying metrics and human baselines. Leaders are descriptive external selections. CIs are marginal 95\% bootstrap intervals (2,000 draws, seed 42); paired tests separately adjust 510 contrasts. No displayed leader required clipping.
-\end{minipage}
-\end{table}
+Prosody & \textbf{Human consensus} & -- & -- & \textbf{0.807} [0.768, 0.842] & \textbf{0.742} [0.701, 0.778] & \textbf{6.645}\\
+ & Azure & -- & -- & 0.737 [0.672, 0.792] & 0.370 [0.318, 0.421] & 11.290\\
+ & koreanaesop & 3RB-A & Final & \textbf{0.889} [0.860, 0.911] & 0.446 [0.409, 0.479] & 16.311\\
+ & koreanocean & 5G-AMAE & Final & 0.840 [0.802, 0.872] & \textbf{0.675} [0.632, 0.712] & 8.084\\
+ & speechocean & 1G-AMAE & Final & 0.850 [0.813, 0.880] & 0.545 [0.501, 0.585] & \textbf{6.977}\\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize
+\textit{Note.} Each statistic averages comparisons with the same three two-human references; humans are compared with the other two. MAE uses raw 0--100 predictions (lower is better). Final/intermediate representations are defined in Section 3; ridge abbreviations identify the stated grid and criterion. Rows include every configuration within .001 of a correlation/QWK maximum or MAE minimum among 70 accuracy, 70 fluency, and 35 prosody configurations. Bold marks those metrics and human baselines. CIs are marginal percentile intervals (2,000 paired draws, seed 42); they do not test differences. External leaders are descriptive. No displayed leader required clipping. Full results and paired contrasts appear in the supplement.
+\end{minipage}\end{table}
 
 \section{Discussion}
-Scorer selection depends on construct and intended use: public-development selection prioritizes rank correlation, whereas external QWK favors koreanocean for accuracy and prosody and banded aesopocean for fluency. These external preferences are descriptive, not independently validated deployment choices. Azure scores average 23.63, 27.88, and 10.57 points above the three-human means for accuracy, fluency, and prosody, respectively; these offsets help explain low QWK despite positive rank associations. No correction was fitted to remove those offsets. XEUS alone approaches the retained combinations on public-development macro correlation (gaps of 0.0017 for accuracy, 0.0016 for fluency, and 0.0041 for prosody in the selected families), so the sweep does not establish a substantial benefit from every additional encoder. A lighter XEUS-only system requires separate external evaluation. Korean-only fluency and prosody share features and targets, so their predictions do not constitute independent learning of two constructs. The human comparison distinguishes the constructs: accuracy QWK exceeds the individual-human baseline with statistical support, fluency QWK is comparable in the observed results, and prosody QWK remains lower. These comparisons measure agreement with the same two-rater references, rather than agreement with an error-free ground truth. Agreement with human ratings supports a particular score interpretation, rather than every educational use of the scores \cite{kane}. The software, trained scoring weights, model configurations, and reproduction materials are available at \url{https://github.com/cburst/oollim}, subject to the licenses documented in the repository.
+Scorer selection depends on construct and intended use: public-development selection prioritizes rank correlation, whereas external QWK favors koreanocean for accuracy and prosody and banded aesopocean for fluency. These external preferences are descriptive, not independently validated deployment choices. Azure scores average 23.63, 27.88, and 10.57 points above the three-human means for accuracy, fluency, and prosody, respectively; these offsets help explain low QWK despite positive rank associations. No correction was fitted to remove those offsets. In the original final-layer ablation, XEUS alone approaches the retained combinations on public-development macro correlation (gaps of 0.0017 for accuracy, 0.0016 for fluency, and 0.0041 for prosody in the selected families), so the sweep does not establish a substantial benefit from every additional encoder. A lighter XEUS-only system requires separate external evaluation. Korean-only fluency and prosody share features and targets, so their predictions do not constitute independent learning of two constructs. The human comparison distinguishes the constructs: accuracy QWK exceeds the individual-human baseline with statistical support, intermediate-layer fluency QWK is higher numerically but borderline after correction, and prosody QWK remains lower. These comparisons measure agreement with the same two-rater references, rather than agreement with an error-free ground truth. Agreement with human ratings supports a particular score interpretation, rather than every educational use of the scores \cite{kane}. The software, trained scoring weights, model configurations, and reproduction materials are available at \url{https://github.com/cburst/oollim}, subject to the licenses documented in the repository.
 
 \section{Limitations}
 The evaluation supports conclusions about one passage and three university EFL settings. Recording-level scores permit paired analysis, but URL-based grouping assumes one recording per speaker. The cohort excludes one long recording, and the 120-second operational limit constrains input coverage. Score-scale mappings do not establish equivalent constructs: the Korean Learners' L2 Speech Corpus (English) supplies shared prosody/fluency supervision, so differences among training families cannot be attributed solely to additional data. Speaker-disjoint fitting also cannot resolve possible upstream exposure of PhoneticXeus to learner corpora. The Azure service revision and remaining request options are unavailable, limiting exact replication of that comparator. The public-development ablation used a recorded selection rule, but neither bootstrap intervals nor contrast adjustment account for the entire model-search process. Broader claims require additional passages, populations, and intended uses \cite{kane}.
 
 \section{Conclusion}
-XLS-R, XEUS, and PhoneticXeus with construct-specific ridge scoring support local evaluation of L2 English accuracy, fluency, and prosody on consumer hardware. The evaluated families provide strong rank association across all three constructs, with banded penalties extending the range of scoring choices. Different leaders emerge for numerical agreement, supporting the reporting of both metrics.
+XLS-R, XEUS, and PhoneticXeus with construct-specific ridge scoring support local evaluation of L2 English accuracy, fluency, and prosody on consumer hardware. The evaluated families provide strong rank association across all three constructs, with banded penalties and intermediate layers extending the range of scoring choices. Different leaders emerge for numerical agreement, supporting the reporting of correlation, QWK, and MAE.
 
 \section{Generative AI Use Disclosure}
 OpenAI Codex assisted with software development, experiment execution, and manuscript drafting and revision; the author is responsible for the submitted content and its verification.
@@ -148,14 +142,13 @@ OpenAI Codex assisted with software development, experiment execution, and manus
 \end{thebibliography}
 
 \clearpage
-
 \appendix
 \section{Family and selection-rule comparisons}\label{sec:fulltables}\label{sec:selectionrules}
 All panels use the same 305 recordings and two-rater references. Model statistics average agreement with the three possible two-human means; human consensus compares each human with the other two. Marginal intervals retain the 2,000-draw, seed-42 evaluation export. 1G-S and 1G-AMAE use the 1-grid $\{0.001,0.01,0.1,1,10,100\}$, selected respectively by construct-specific Spearman and accuracy MAE. 5G-AMAE uses accuracy MAE on the 5-grid $\{0.00005,0.0005,0.005,0.05,0.5,5\}$. The 5-grid converts the earlier summed-loss candidates $\{0.1,\allowbreak1,\allowbreak10,\allowbreak100,\allowbreak1000,\allowbreak10000\}$ by dividing by the original 2,000 SpeechOcean training utterances; the same fixed grid is used for every family. The conversion preserves penalty scale, rather than reproducing every earlier implementation detail. All fitting, scaling, and tuning use public data only.
 
-Three-ratio banded ridge searches XLS-R/XEUS penalty ratios $r\in\{1/4,1,4\}$ for fluency and prosody. Its expanded scalar grid combines $10^{-6},10^{-5.5},\ldots,10^3$ with every 1-grid and 5-grid value. For each rule and construct, the equal-penalty winner is additionally refined over nine logarithmically spaced points from $\alpha/\sqrt{10}$ to $\alpha\sqrt{10}$, together with the expanded candidates. The banded search includes that refined equal-penalty solution as a fallback. Relative feature gains $r^{1/4}$ for XEUS and $r^{-1/4}$ for XLS-R yield penalties $\alpha/\sqrt r$ and $\alpha\sqrt r$ in the original standardized coordinates. 3RB-C selects construct Spearman, breaking ties by lower MAE, equal penalties, then larger scalar penalty; 3RB-A selects accuracy MAE, breaking ties by equal penalties, then larger scalar penalty. Accuracy has no banded search and retains its corresponding refined scalar-ridge head. The broadened scalar grid and unequal-penalty search change together, so the comparison does not isolate banding alone. The external fluency leader 3RB-C-aesopocean uses scalar $\alpha=10$ and ratio $r=4$ (XEUS/XLS-R penalties 5 and 20); the prosody-correlation leader 3RB-A-koreanaesop uses $\alpha=5$, $r=4$ (penalties 2.5 and 10). These settings were selected on public development data.
+Three-ratio banded ridge searches XLS-R/XEUS penalty ratios $r\in\{1/4,1,4\}$ for fluency and prosody. Its expanded scalar grid combines $10^{-6},10^{-5.5},\ldots,10^3$ with every 1-grid and 5-grid value. For each rule and construct, the equal-penalty winner is additionally refined over nine logarithmically spaced points from $\alpha/\sqrt{10}$ to $\alpha\sqrt{10}$, together with the expanded candidates. The banded search includes that refined equal-penalty solution as a fallback. Relative feature gains $r^{1/4}$ for XEUS and $r^{-1/4}$ for XLS-R yield penalties $\alpha/\sqrt r$ and $\alpha\sqrt r$ in the original standardized coordinates. 3RB-C selects construct Spearman, breaking ties by lower MAE, equal penalties, then larger scalar penalty; 3RB-A selects accuracy MAE, breaking ties by equal penalties, then larger scalar penalty. Accuracy has no banded search and retains its corresponding refined scalar-ridge head. The broadened scalar grid and unequal-penalty search change together, so the comparison does not isolate banding alone. The original final-layer fluency leader 3RB-C-aesopocean uses scalar $\alpha=10$ and ratio $r=4$ (XEUS/XLS-R penalties 5 and 20); the prosody-correlation leader 3RB-A-koreanaesop uses $\alpha=5$, $r=4$ (penalties 2.5 and 10). These settings were selected on public development data.
 
-All 35 configurations completed all 305 recordings. The original 1G-S/1G-AMAE/5G-AMAE arrays are unchanged; the 14 3RB variants add the exact evaluated checkpoints. No private ratings entered fitting, tuning, or calibration. The main table reports descriptive external maxima and ties within .001, whereas the paired analysis below separately evaluates uncertainty. Full-precision two- and three-rater statistics are supplied as aggregate CSV files.
+All 35 configurations completed all 305 recordings. The original 1G-S/1G-AMAE/5G-AMAE arrays are unchanged; the 14 3RB variants add the exact evaluated checkpoints. No private ratings entered fitting, tuning, or calibration. This section archives the original final-layer comparisons; Appendix~\ref{sec:layers} adds intermediate-layer results. The main table reports descriptive maxima and ties within .001 across the expanded pool, whereas the paired analyses evaluate stated contrasts separately. Full-precision two- and three-rater statistics are supplied as aggregate CSV files.
 \clearpage
 \begin{landscape}
 \begingroup\fontsize{6.5}{7}\selectfont\setlength{\tabcolsep}{2.5pt}\setlength{\LTcapwidth}{\linewidth}\renewcommand{\arraystretch}{0.95}
@@ -494,7 +487,7 @@ aesopkoreanocean & 0.804 & 0.748 & 0.971 & 0.875 & 0.769 & 0.953 & 0.872 & 0.770
 \end{landscape}
 \section{Korean supervision and representation sensitivity}
 \subsection{Korean scoring and target mapping}
-Han, Chung, and Kim \cite{han} define two 1--5 ratings: pronunciation accuracy and prosodic fluency. Accuracy addresses segmental clarity and errors; prosodic fluency combines stress, rhythm, intonation, speed, and pausing. The stored fields are \texttt{articulationScore} and \texttt{prosodyScore}. The second field supplies both fluency and prosody targets in the present implementation. Mapping $2.5(y-1)$ produces 0, 2.5, 5, 7.5, and 10 from the five integer levels; mapping does not equate the rubric with SpeechOcean or create an independent fluency annotation. Korean-only heads use the same features and targets for both constructs, yielding identical predictions in the evaluated configuration.
+Han, Chung, and Kim (2024; main-paper reference) define two 1--5 ratings: pronunciation accuracy and prosodic fluency. Accuracy addresses segmental clarity and errors; prosodic fluency combines stress, rhythm, intonation, speed, and pausing. The stored fields are \texttt{articulationScore} and \texttt{prosodyScore}. The second field supplies both fluency and prosody targets in the present implementation. Mapping $2.5(y-1)$ produces 0, 2.5, 5, 7.5, and 10 from the five integer levels; mapping does not equate the rubric with SpeechOcean or create an independent fluency annotation. Korean-only heads use the same features and targets for both constructs, yielding identical predictions in the evaluated configuration.
 \begin{center}\begin{tabular}{@{}crp{5.4cm}p{5.4cm}@{}}\toprule
 Source & Mapped & Accuracy (paraphrased) & Prosodic fluency (paraphrased)\\\midrule
 1 & 0 & Extensive segmental difficulty; understanding is hard. & Strongly disrupted prosody, very slow delivery, excessive pauses.\\
@@ -509,8 +502,6 @@ The protocol was recorded before fitting on October 18, 2026 (repository: \nolin
 Each candidate was compared with the fixed-feature baseline refitted under the same sweep protocol (X+P+I for accuracy, X+R otherwise). Candidates within 0.01 of the numerical best were shortlisted. Promotion required macro Spearman gain at least 0.01, no corpus correlation loss exceeding 0.02, no corpus MAE increase exceeding 0.10 on the 0--10 scale, and a positive lower 95\% paired speaker-bootstrap bound (2,000 draws, seed 42). Fewer blocks were preferred where benefits were inconclusive. These screening gates do not constitute correction for all search comparisons. Deployed heads were not automatically replaced.
 
 The decision table distinguishes numerical maxima from candidates passing the complete gate. Two AESOP-only alternatives passed: X+P for fluency and X+P+I for prosody. Their macro gains over the refitted AESOP baselines were 0.0341 (95\% interval [0.0118, 0.0619]) for fluency and 0.0389 ([0.0161, 0.0638]) for prosody. Both exceed the 0.01 within-family threshold. Neither became the overall construct selection, and neither was substituted into the external seven-family evaluation. The overall retained choices were koreanocean X+P+I accuracy and aesopkoreanocean X+R fluency/prosody. Thus retaining the overall configurations does not mean that no individual family improved. XEUS-only macro correlations for the selected families were 0.8407 for koreanocean accuracy and 0.8644/0.8680 for aesopkoreanocean fluency/prosody, compared with 0.8424 and 0.8660/0.8721 for the retained combinations. These small development differences do not establish that all additional blocks are necessary; no XEUS-only private evaluation or matched resource benchmark is reported. The retained choices reflect the recorded development rule, not independently established representation optimality. Matrices report all 315 macro correlations; the accompanying CSV preserves all 945 corpus-specific correlations and MAEs.
-\clearpage
-\noindent\textbf{D.2 Ablation decisions (continued)}
 \begin{longtable}{@{}lllrll@{}}
 \toprule Family & Construct & Numerical best & Best $\rho$ & Retained/gated & Promotion\\\midrule\endhead
 speechocean & accuracy & X+P+I & 0.8276 & X+P+I & No \\
@@ -602,5 +593,279 @@ The same Windows/WSL machine used for the reported capacity test was inspected o
 The original human-evaluation study reports three experienced university raters. The Korea-based rater had more than 20 years of teaching experience, including a decade of university pronunciation instruction and speaking assessment. The Japan-based rater had nearly 30 years of teaching experience and more than 10 years as a Cambridge English speaking assessor. The China-based rater had nearly 20 years of experience, including high-stakes speech rating and university speaking assessment in an international joint-degree program. All three held professorial positions, as confirmed by the study author.
 
 Before evaluating the source recordings, the raters jointly assessed separate Stella recordings spanning proficiency levels and discussed discrepancies to establish shared criteria for segmental accuracy, fluency, and prosody. They then scored the 306 source recordings independently in randomized order, blinded to participant identity and automated scores. Ratings used a 0--100 scale in five-point increments, with communicative-effectiveness anchors labelled ``High Intelligibility'' above 85 and ``Low Intelligibility'' below 40. These are the documented general scale anchors, not a newly constructed analytic rubric for each dimension. The original study's authors served as its raters; their ratings were reused as the external reference for the present model evaluation. One recording was subsequently excluded for excessive duration, leaving the matched 305-recording cohort. Human calibration used separate recordings and did not fit or calibrate any automated scorer.
+\clearpage
+\section{Intermediate-layer ablation and external follow-up}\label{sec:layers}
+The layer experiment uses unchanged pretrained encoder weights and normal full forward passes, retaining PhoneticXeus inter-CTC conditioning and final-output IPA diagnostics. Candidate XLS-R blocks are 8, 12, 14, 16, 19, 22, and 24; candidate XEUS and PhoneticXeus blocks are 6, 10, 11, 13, 15, 17, and 19, with the deployed final representation retained separately when distinct. The first stage chooses one candidate layer per encoder and construct using three speaker-grouped folds within the 2,000 SpeechOcean training utterances (seed 20261202), jointly selecting the 1-grid penalty by mean fold Spearman, lower MAE, larger penalty, and shallower layer. The second stage crosses final/shortlisted outputs for every nonempty encoder subset, with and without IPA: 26 layer/encoder combinations times two IPA choices times three constructs yield 156 development comparisons. Scaling is fitted within each training fold. Speaker-bootstrap development intervals use 2,000 draws, seed 20261201. The original nomination gate required at least .01 correlation improvement, no more than .05 MAE degradation, and a positive correlation-difference lower bound; later cross-corpus comparisons are exploratory extensions, not a claim that all candidates passed that gate.
+
+The fixed candidate accuracy representation is XEUS-final + XLS-R-16 + PhoneticXeus-17 + IPA; candidate fluency is XEUS-17 + XLS-R-16. The public prosody candidate combines final XLS-R and XEUS with PhoneticXeus-15 and IPA; this candidate is not adopted for external deployment. The all-family public comparison fits matched final and candidate heads using training-speaker-fold selection and evaluates all three original development partitions, including excluded corpora; these controls are distinct from the deployed ridge heads. Table~\ref{tab:public-layers} reports all 63 construct/corpus/family comparisons. For the subsequent external comparison, the same candidate accuracy/fluency representations are refitted under each of the five established ridge rules and seven families, using public training and development data only. The 70 final-layer accuracy/fluency heads are carried forward unchanged, and all 70 new heads are evaluated on the same 305 private recordings. Prosody is unchanged. Tables~\ref{tab:external-layers} and \ref{tab:new-public} retain the complete external comparison and new-head public development scores. Table~\ref{tab:encoder-screen} gives the complete 156-comparison encoder screen; source protocols and full-precision aggregate results are included in the repository.
+
+The released current-leaders profile retains final-layer 1G-S-koreanocean accuracy, adopts intermediate-layer 3RB-C-aesopocean fluency, and retains final-layer 5G-AMAE-koreanocean prosody. This choice prioritizes QWK for these score outputs and does not claim that the chosen heads minimize MAE or maximize correlation separately. No private ratings are used to fit or calibrate the heads; choosing the displayed profile after comparing external results is distinct from prospective model selection.
+\begin{landscape}\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}ll*{12}{r}@{}}
+\caption{Matched public-development layer comparison; metrics on 0--10 labels.}\label{tab:public-layers}\\
+\toprule & & \multicolumn{4}{c}{Accuracy} & \multicolumn{4}{c}{Fluency} & \multicolumn{4}{c}{Prosody}\\
+Family & Corpus & $\rho_F$ & $\rho_I$ & MAE$_F$ & MAE$_I$ & $\rho_F$ & $\rho_I$ & MAE$_F$ & MAE$_I$ & $\rho_F$ & $\rho_I$ & MAE$_F$ & MAE$_I$\\\midrule\endfirsthead
+\toprule Family & Corpus & $\rho_F$ & $\rho_I$ & MAE$_F$ & MAE$_I$ & $\rho_F$ & $\rho_I$ & MAE$_F$ & MAE$_I$ & $\rho_F$ & $\rho_I$ & MAE$_F$ & MAE$_I$\\\midrule\endhead\bottomrule\endfoot
+speechocean & SO & 0.816 & 0.821 & 0.800 & 0.769 & 0.884 & 0.893 & 0.648 & 0.617 & 0.888 & 0.890 & 0.663 & 0.647\\
+speechocean & K & 0.699 & 0.695 & 1.683 & 1.656 & 0.711 & 0.728 & 1.543 & 1.604 & 0.703 & 0.725 & 1.543 & 1.562\\
+speechocean & A & 0.967 & 0.944 & 2.752 & 2.196 & 0.915 & 0.904 & 1.346 & 1.381 & 0.932 & 0.936 & 1.467 & 1.756\\
+korean & SO & 0.735 & 0.789 & 2.287 & 2.443 & 0.837 & 0.857 & 2.331 & 2.446 & 0.829 & 0.821 & 2.056 & 1.989\\
+korean & K & 0.759 & 0.761 & 1.228 & 1.208 & 0.778 & 0.776 & 1.224 & 1.207 & 0.778 & 0.779 & 1.224 & 1.206\\
+korean & A & 0.969 & 0.962 & 1.638 & 1.315 & 0.919 & 0.944 & 0.721 & 0.566 & 0.938 & 0.943 & 0.847 & 1.014\\
+aesop & SO & 0.679 & 0.713 & 4.999 & 4.668 & 0.689 & 0.699 & 5.615 & 5.328 & 0.700 & 0.679 & 5.538 & 5.211\\
+aesop & K & 0.679 & 0.678 & 2.135 & 1.986 & 0.623 & 0.596 & 2.418 & 2.736 & 0.579 & 0.610 & 2.716 & 2.555\\
+aesop & A & 0.973 & 0.982 & 0.306 & 0.259 & 0.951 & 0.972 & 0.376 & 0.324 & 0.972 & 0.972 & 0.315 & 0.318\\
+koreanocean & SO & 0.808 & 0.819 & 0.848 & 0.821 & 0.876 & 0.892 & 0.635 & 0.595 & 0.876 & 0.879 & 0.662 & 0.649\\
+koreanocean & K & 0.755 & 0.761 & 1.303 & 1.264 & 0.770 & 0.776 & 1.294 & 1.271 & 0.771 & 0.779 & 1.295 & 1.238\\
+koreanocean & A & 0.964 & 0.964 & 2.162 & 1.679 & 0.924 & 0.933 & 1.051 & 0.929 & 0.949 & 0.944 & 1.198 & 1.338\\
+aesopocean & SO & 0.807 & 0.817 & 0.858 & 0.834 & 0.877 & 0.884 & 0.635 & 0.607 & 0.878 & 0.881 & 0.646 & 0.645\\
+aesopocean & K & 0.715 & 0.718 & 1.402 & 1.425 & 0.748 & 0.746 & 1.345 & 1.387 & 0.747 & 0.750 & 1.343 & 1.330\\
+aesopocean & A & 0.970 & 0.975 & 0.399 & 0.378 & 0.955 & 0.964 & 0.542 & 0.432 & 0.971 & 0.954 & 0.489 & 0.450\\
+koreanaesop & SO & 0.683 & 0.764 & 2.395 & 2.436 & 0.834 & 0.846 & 2.584 & 2.570 & 0.830 & 0.808 & 2.360 & 1.947\\
+koreanaesop & K & 0.755 & 0.759 & 1.226 & 1.214 & 0.779 & 0.776 & 1.214 & 1.206 & 0.777 & 0.776 & 1.219 & 1.206\\
+koreanaesop & A & 0.976 & 0.979 & 0.290 & 0.273 & 0.959 & 0.965 & 0.424 & 0.398 & 0.973 & 0.963 & 0.344 & 0.368\\
+aesopkoreanocean & SO & 0.804 & 0.816 & 0.895 & 0.864 & 0.875 & 0.880 & 0.638 & 0.616 & 0.872 & 0.874 & 0.661 & 0.665\\
+aesopkoreanocean & K & 0.748 & 0.755 & 1.274 & 1.254 & 0.770 & 0.779 & 1.260 & 1.191 & 0.770 & 0.775 & 1.263 & 1.226\\
+aesopkoreanocean & A & 0.971 & 0.976 & 0.402 & 0.357 & 0.953 & 0.958 & 0.540 & 0.457 & 0.974 & 0.954 & 0.484 & 0.448\\
+\end{longtable}\endgroup
+F/I denote matched final/intermediate candidates; SO/K/A denote SpeechOcean/Korean/J-AESOP development partitions ($n=500/636/36$). Corpora named by each family contribute training data; the remaining corpora assess cross-corpus transfer. MAE scales are endpoint-mapped but rubrics differ, so errors should not be pooled across corpora.
+\end{landscape}
+\clearpage\begingroup\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}llrrrrrr@{}}
+\caption{All external final/intermediate heads; two-rater references, $N=305$.}\label{tab:external-layers}\\
+\toprule Family & Rule & $\rho_F$ & $\rho_I$ & QWK$_F$ & QWK$_I$ & MAE$_F$ & MAE$_I$\\\midrule\endfirsthead
+\toprule Family & Rule & $\rho_F$ & $\rho_I$ & QWK$_F$ & QWK$_I$ & MAE$_F$ & MAE$_I$\\\midrule\endhead\bottomrule\endfoot
+\multicolumn{8}{l}{\textbf{Accuracy}}\\*\midrule
+speechocean & 1G-S & 0.856 & 0.837 & 0.502 & 0.656 & 9.364 & 6.633\\
+speechocean & 1G-AMAE & 0.856 & 0.837 & 0.502 & 0.656 & 9.364 & 6.633\\
+speechocean & 5G-AMAE & 0.844 & 0.821 & 0.546 & 0.649 & 8.664 & 6.706\\
+speechocean & 3RB-C & 0.844 & 0.837 & 0.546 & 0.656 & 8.664 & 6.633\\
+speechocean & 3RB-A & 0.844 & 0.814 & 0.546 & 0.647 & 8.664 & 6.810\\
+korean & 1G-S & 0.856 & 0.849 & 0.702 & 0.614 & 7.969 & 10.524\\
+korean & 1G-AMAE & 0.856 & 0.849 & 0.702 & 0.614 & 7.969 & 10.524\\
+korean & 5G-AMAE & 0.853 & 0.841 & 0.672 & 0.597 & 8.754 & 10.980\\
+korean & 3RB-C & 0.855 & 0.851 & 0.692 & 0.619 & 8.263 & 10.362\\
+korean & 3RB-A & 0.853 & 0.846 & 0.658 & 0.608 & 9.159 & 10.696\\
+aesop & 1G-S & 0.852 & 0.871 & 0.241 & 0.279 & 27.173 & 24.530\\
+aesop & 1G-AMAE & 0.864 & 0.871 & 0.239 & 0.278 & 28.319 & 25.468\\
+aesop & 5G-AMAE & 0.863 & 0.869 & 0.239 & 0.277 & 28.420 & 25.562\\
+aesop & 3RB-C & 0.849 & 0.871 & 0.238 & 0.279 & 27.107 & 24.530\\
+aesop & 3RB-A & 0.862 & 0.871 & 0.243 & 0.279 & 27.726 & 25.318\\
+koreanocean & 1G-S & 0.853 & 0.849 & 0.821 & 0.767 & 5.028 & 6.280\\
+koreanocean & 1G-AMAE & 0.841 & 0.814 & 0.798 & 0.777 & 5.766 & 6.177\\
+koreanocean & 5G-AMAE & 0.849 & 0.839 & 0.819 & 0.770 & 5.198 & 6.298\\
+koreanocean & 3RB-C & 0.852 & 0.856 & 0.821 & 0.768 & 5.107 & 6.099\\
+koreanocean & 3RB-A & 0.841 & 0.834 & 0.802 & 0.774 & 5.666 & 6.246\\
+aesopocean & 1G-S & 0.872 & 0.877 & 0.598 & 0.583 & 10.643 & 11.330\\
+aesopocean & 1G-AMAE & 0.865 & 0.865 & 0.628 & 0.571 & 9.900 & 11.411\\
+aesopocean & 5G-AMAE & 0.872 & 0.860 & 0.607 & 0.558 & 10.546 & 11.580\\
+aesopocean & 3RB-C & 0.871 & 0.879 & 0.596 & 0.579 & 10.632 & 11.295\\
+aesopocean & 3RB-A & 0.871 & 0.867 & 0.612 & 0.575 & 10.397 & 11.376\\
+koreanaesop & 1G-S & 0.867 & 0.867 & 0.477 & 0.468 & 15.635 & 16.253\\
+koreanaesop & 1G-AMAE & 0.867 & 0.867 & 0.477 & 0.468 & 15.635 & 16.253\\
+koreanaesop & 5G-AMAE & 0.867 & 0.864 & 0.472 & 0.456 & 15.910 & 16.704\\
+koreanaesop & 3RB-C & 0.867 & 0.868 & 0.477 & 0.471 & 15.670 & 16.116\\
+koreanaesop & 3RB-A & 0.867 & 0.866 & 0.475 & 0.464 & 15.776 & 16.417\\
+aesopkoreanocean & 1G-S & 0.870 & 0.869 & 0.585 & 0.565 & 11.485 & 12.387\\
+aesopkoreanocean & 1G-AMAE & 0.862 & 0.857 & 0.576 & 0.556 & 11.967 & 12.619\\
+aesopkoreanocean & 5G-AMAE & 0.857 & 0.865 & 0.575 & 0.564 & 12.040 & 12.471\\
+aesopkoreanocean & 3RB-C & 0.869 & 0.871 & 0.579 & 0.566 & 11.788 & 12.314\\
+aesopkoreanocean & 3RB-A & 0.863 & 0.859 & 0.577 & 0.563 & 11.967 & 12.497\\
+\multicolumn{8}{l}{\textbf{Fluency}}\\*\midrule
+speechocean & 1G-S & 0.811 & 0.863 & 0.716 & 0.731 & 5.728 & 5.467\\
+speechocean & 1G-AMAE & 0.847 & 0.863 & 0.629 & 0.731 & 6.095 & 5.467\\
+speechocean & 5G-AMAE & 0.842 & 0.857 & 0.670 & 0.751 & 5.860 & 5.354\\
+speechocean & 3RB-C & 0.832 & 0.857 & 0.704 & 0.751 & 5.685 & 5.354\\
+speechocean & 3RB-A & 0.836 & 0.848 & 0.693 & 0.681 & 5.733 & 6.001\\
+korean & 1G-S & 0.860 & 0.851 & 0.495 & 0.480 & 13.030 & 14.022\\
+korean & 1G-AMAE & 0.860 & 0.851 & 0.495 & 0.480 & 13.030 & 14.022\\
+korean & 5G-AMAE & 0.859 & 0.841 & 0.501 & 0.468 & 13.303 & 14.436\\
+korean & 3RB-C & 0.864 & 0.850 & 0.536 & 0.526 & 11.365 & 12.514\\
+korean & 3RB-A & 0.859 & 0.841 & 0.503 & 0.468 & 13.352 & 14.436\\
+aesop & 1G-S & 0.850 & 0.874 & 0.276 & 0.372 & 21.872 & 19.421\\
+aesop & 1G-AMAE & 0.855 & 0.873 & 0.312 & 0.370 & 21.768 & 19.370\\
+aesop & 5G-AMAE & 0.859 & 0.873 & 0.315 & 0.372 & 21.525 & 19.393\\
+aesop & 3RB-C & 0.855 & 0.874 & 0.289 & 0.372 & 21.992 & 19.421\\
+aesop & 3RB-A & 0.859 & 0.873 & 0.314 & 0.370 & 21.790 & 19.358\\
+koreanocean & 1G-S & 0.840 & 0.862 & 0.585 & 0.697 & 8.860 & 7.257\\
+koreanocean & 1G-AMAE & 0.846 & 0.828 & 0.714 & 0.750 & 7.264 & 6.408\\
+koreanocean & 5G-AMAE & 0.838 & 0.856 & 0.744 & 0.709 & 6.721 & 7.229\\
+koreanocean & 3RB-C & 0.845 & 0.859 & 0.634 & 0.704 & 8.457 & 7.285\\
+koreanocean & 3RB-A & 0.847 & 0.841 & 0.700 & 0.738 & 7.517 & 6.711\\
+aesopocean & 1G-S & 0.874 & 0.885 & 0.613 & 0.782 & 9.922 & 6.345\\
+aesopocean & 1G-AMAE & 0.874 & 0.885 & 0.613 & 0.782 & 9.922 & 6.345\\
+aesopocean & 5G-AMAE & 0.862 & 0.881 & 0.612 & 0.784 & 9.786 & 6.286\\
+aesopocean & 3RB-C & 0.883 & 0.889 & 0.751 & 0.789 & 6.748 & 6.197\\
+aesopocean & 3RB-A & 0.881 & 0.885 & 0.742 & 0.782 & 7.147 & 6.345\\
+koreanaesop & 1G-S & 0.876 & 0.880 & 0.462 & 0.530 & 15.232 & 13.297\\
+koreanaesop & 1G-AMAE & 0.876 & 0.880 & 0.462 & 0.530 & 15.232 & 13.297\\
+koreanaesop & 5G-AMAE & 0.878 & 0.881 & 0.469 & 0.519 & 15.385 & 13.841\\
+koreanaesop & 3RB-C & 0.874 & 0.881 & 0.452 & 0.528 & 15.167 & 13.493\\
+koreanaesop & 3RB-A & 0.878 & 0.877 & 0.488 & 0.529 & 14.796 & 13.476\\
+aesopkoreanocean & 1G-S & 0.874 & 0.884 & 0.527 & 0.688 & 12.155 & 8.513\\
+aesopkoreanocean & 1G-AMAE & 0.877 & 0.871 & 0.577 & 0.650 & 11.677 & 9.673\\
+aesopkoreanocean & 5G-AMAE & 0.871 & 0.858 & 0.591 & 0.637 & 11.236 & 9.849\\
+aesopkoreanocean & 3RB-C & 0.880 & 0.875 & 0.629 & 0.659 & 10.031 & 9.497\\
+aesopkoreanocean & 3RB-A & 0.877 & 0.874 & 0.577 & 0.656 & 11.677 & 9.569\\
+\end{longtable}\endgroup
+\clearpage\begingroup\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}llrrrrrr@{}}
+\caption{New intermediate-head public development results (0--10 labels).}\label{tab:new-public}\\
+\toprule & & \multicolumn{2}{c}{SpeechOcean} & \multicolumn{2}{c}{Korean} & \multicolumn{2}{c}{J-AESOP}\\
+Family & Rule & $\rho$ & MAE & $\rho$ & MAE & $\rho$ & MAE\\\midrule\endfirsthead
+\toprule Family & Rule & $\rho_{SO}$ & MAE$_{SO}$ & $\rho_K$ & MAE$_K$ & $\rho_A$ & MAE$_A$\\\midrule\endhead\bottomrule\endfoot
+\multicolumn{8}{l}{\textbf{Accuracy}}\\*\midrule
+speechocean & 1G-S & 0.821 & 0.769 & 0.695 & 1.656 & 0.944 & 2.196\\
+speechocean & 1G-AMAE & 0.821 & 0.769 & 0.695 & 1.656 & 0.944 & 2.196\\
+speechocean & 5G-AMAE & 0.818 & 0.761 & 0.681 & 1.653 & 0.942 & 2.209\\
+speechocean & 3RB-C & 0.821 & 0.769 & 0.695 & 1.656 & 0.944 & 2.196\\
+speechocean & 3RB-A & 0.817 & 0.760 & 0.674 & 1.657 & 0.941 & 2.226\\
+korean & 1G-S & 0.789 & 2.443 & 0.761 & 1.208 & 0.962 & 1.315\\
+korean & 1G-AMAE & 0.789 & 2.443 & 0.761 & 1.208 & 0.962 & 1.315\\
+korean & 5G-AMAE & 0.786 & 2.562 & 0.757 & 1.209 & 0.959 & 1.418\\
+korean & 3RB-C & 0.788 & 2.408 & 0.761 & 1.211 & 0.965 & 1.287\\
+korean & 3RB-A & 0.788 & 2.486 & 0.760 & 1.206 & 0.961 & 1.352\\
+aesop & 1G-S & 0.681 & 5.023 & 0.657 & 2.352 & 0.988 & 0.300\\
+aesop & 1G-AMAE & 0.710 & 4.742 & 0.679 & 2.093 & 0.984 & 0.255\\
+aesop & 5G-AMAE & 0.711 & 4.709 & 0.679 & 2.050 & 0.985 & 0.257\\
+aesop & 3RB-C & 0.681 & 5.023 & 0.657 & 2.352 & 0.988 & 0.300\\
+aesop & 3RB-A & 0.707 & 4.782 & 0.679 & 2.139 & 0.984 & 0.251\\
+koreanocean & 1G-S & 0.819 & 0.821 & 0.761 & 1.264 & 0.964 & 1.679\\
+koreanocean & 1G-AMAE & 0.801 & 0.849 & 0.747 & 1.231 & 0.941 & 2.274\\
+koreanocean & 5G-AMAE & 0.817 & 0.817 & 0.761 & 1.239 & 0.957 & 1.808\\
+koreanocean & 3RB-C & 0.820 & 0.825 & 0.761 & 1.297 & 0.967 & 1.638\\
+koreanocean & 3RB-A & 0.816 & 0.819 & 0.759 & 1.230 & 0.957 & 1.928\\
+aesopocean & 1G-S & 0.817 & 0.834 & 0.718 & 1.425 & 0.975 & 0.378\\
+aesopocean & 1G-AMAE & 0.810 & 0.807 & 0.696 & 1.453 & 0.973 & 0.331\\
+aesopocean & 5G-AMAE & 0.803 & 0.820 & 0.681 & 1.480 & 0.967 & 0.341\\
+aesopocean & 3RB-C & 0.817 & 0.843 & 0.718 & 1.425 & 0.976 & 0.421\\
+aesopocean & 3RB-A & 0.812 & 0.806 & 0.701 & 1.445 & 0.973 & 0.331\\
+koreanaesop & 1G-S & 0.764 & 2.436 & 0.759 & 1.214 & 0.979 & 0.273\\
+koreanaesop & 1G-AMAE & 0.764 & 2.436 & 0.759 & 1.214 & 0.979 & 0.273\\
+koreanaesop & 5G-AMAE & 0.766 & 2.529 & 0.758 & 1.211 & 0.979 & 0.281\\
+koreanaesop & 3RB-C & 0.762 & 2.416 & 0.758 & 1.219 & 0.981 & 0.272\\
+koreanaesop & 3RB-A & 0.766 & 2.467 & 0.759 & 1.211 & 0.979 & 0.275\\
+aesopkoreanocean & 1G-S & 0.816 & 0.864 & 0.755 & 1.254 & 0.976 & 0.357\\
+aesopkoreanocean & 1G-AMAE & 0.808 & 0.857 & 0.751 & 1.229 & 0.971 & 0.337\\
+aesopkoreanocean & 5G-AMAE & 0.815 & 0.856 & 0.756 & 1.237 & 0.974 & 0.340\\
+aesopkoreanocean & 3RB-C & 0.816 & 0.867 & 0.754 & 1.263 & 0.977 & 0.377\\
+aesopkoreanocean & 3RB-A & 0.812 & 0.849 & 0.755 & 1.227 & 0.971 & 0.328\\
+\multicolumn{8}{l}{\textbf{Fluency}}\\*\midrule
+speechocean & 1G-S & 0.893 & 0.617 & 0.728 & 1.604 & 0.904 & 1.381\\
+speechocean & 1G-AMAE & 0.893 & 0.617 & 0.728 & 1.604 & 0.904 & 1.381\\
+speechocean & 5G-AMAE & 0.893 & 0.604 & 0.724 & 1.587 & 0.900 & 1.382\\
+speechocean & 3RB-C & 0.893 & 0.604 & 0.724 & 1.587 & 0.900 & 1.382\\
+speechocean & 3RB-A & 0.892 & 0.600 & 0.706 & 1.562 & 0.875 & 1.195\\
+korean & 1G-S & 0.857 & 2.446 & 0.776 & 1.207 & 0.944 & 0.566\\
+korean & 1G-AMAE & 0.857 & 2.446 & 0.776 & 1.207 & 0.944 & 0.566\\
+korean & 5G-AMAE & 0.855 & 2.551 & 0.776 & 1.197 & 0.936 & 0.598\\
+korean & 3RB-C & 0.851 & 2.543 & 0.778 & 1.196 & 0.947 & 0.625\\
+korean & 3RB-A & 0.855 & 2.551 & 0.776 & 1.197 & 0.936 & 0.598\\
+aesop & 1G-S & 0.699 & 5.309 & 0.595 & 2.734 & 0.973 & 0.318\\
+aesop & 1G-AMAE & 0.699 & 5.328 & 0.596 & 2.736 & 0.972 & 0.324\\
+aesop & 5G-AMAE & 0.699 & 5.319 & 0.596 & 2.735 & 0.973 & 0.321\\
+aesop & 3RB-C & 0.699 & 5.309 & 0.595 & 2.734 & 0.973 & 0.318\\
+aesop & 3RB-A & 0.698 & 5.334 & 0.597 & 2.737 & 0.972 & 0.325\\
+koreanocean & 1G-S & 0.892 & 0.595 & 0.776 & 1.271 & 0.933 & 0.929\\
+koreanocean & 1G-AMAE & 0.875 & 0.624 & 0.777 & 1.202 & 0.922 & 1.273\\
+koreanocean & 5G-AMAE & 0.889 & 0.597 & 0.779 & 1.233 & 0.934 & 0.954\\
+koreanocean & 3RB-C & 0.890 & 0.595 & 0.778 & 1.246 & 0.934 & 0.936\\
+koreanocean & 3RB-A & 0.882 & 0.611 & 0.780 & 1.207 & 0.927 & 1.118\\
+aesopocean & 1G-S & 0.884 & 0.607 & 0.746 & 1.387 & 0.964 & 0.432\\
+aesopocean & 1G-AMAE & 0.884 & 0.607 & 0.746 & 1.387 & 0.964 & 0.432\\
+aesopocean & 5G-AMAE & 0.880 & 0.617 & 0.737 & 1.387 & 0.964 & 0.422\\
+aesopocean & 3RB-C & 0.887 & 0.600 & 0.753 & 1.399 & 0.964 & 0.457\\
+aesopocean & 3RB-A & 0.884 & 0.607 & 0.746 & 1.387 & 0.964 & 0.432\\
+koreanaesop & 1G-S & 0.846 & 2.570 & 0.776 & 1.206 & 0.965 & 0.398\\
+koreanaesop & 1G-AMAE & 0.846 & 2.570 & 0.776 & 1.206 & 0.965 & 0.398\\
+koreanaesop & 5G-AMAE & 0.849 & 2.578 & 0.777 & 1.191 & 0.961 & 0.379\\
+koreanaesop & 3RB-C & 0.848 & 2.570 & 0.777 & 1.199 & 0.969 & 0.389\\
+koreanaesop & 3RB-A & 0.844 & 2.650 & 0.777 & 1.183 & 0.960 & 0.372\\
+aesopkoreanocean & 1G-S & 0.888 & 0.603 & 0.776 & 1.254 & 0.955 & 0.526\\
+aesopkoreanocean & 1G-AMAE & 0.880 & 0.616 & 0.779 & 1.191 & 0.958 & 0.457\\
+aesopkoreanocean & 5G-AMAE & 0.871 & 0.634 & 0.773 & 1.192 & 0.953 & 0.475\\
+aesopkoreanocean & 3RB-C & 0.884 & 0.610 & 0.781 & 1.196 & 0.960 & 0.454\\
+aesopkoreanocean & 3RB-A & 0.883 & 0.612 & 0.780 & 1.194 & 0.957 & 0.454\\
+\end{longtable}\endgroup
+\clearpage\begingroup\footnotesize\setlength{\tabcolsep}{5pt}
+\begin{longtable}{@{}lrrrrrr@{}}
+\caption{Complete 156-comparison SpeechOcean development encoder/layer screen ($n=500$).}\label{tab:encoder-screen}\\
+\toprule & \multicolumn{2}{c}{Accuracy} & \multicolumn{2}{c}{Fluency} & \multicolumn{2}{c}{Prosody}\\
+Representation & $\rho$ & MAE & $\rho$ & MAE & $\rho$ & MAE\\\midrule\endfirsthead
+\toprule Representation & $\rho_A$ & MAE$_A$ & $\rho_F$ & MAE$_F$ & $\rho_P$ & MAE$_P$\\\midrule\endhead\bottomrule\endfoot
+$R_F$ & 0.768 & 0.880 & 0.875 & 0.647 & 0.862 & 0.686\\
+$R_I$ & 0.804 & 0.823 & 0.883 & 0.649 & 0.875 & 0.685\\
+$R_F+I$ & 0.767 & 0.901 & 0.836 & 0.743 & 0.858 & 0.683\\
+$R_I+I$ & 0.804 & 0.804 & 0.872 & 0.654 & 0.866 & 0.684\\
+$X_F$ & 0.804 & 0.840 & 0.879 & 0.689 & 0.883 & 0.706\\
+$X_I$ & 0.804 & 0.840 & 0.887 & 0.668 & 0.885 & 0.690\\
+$X_F+I$ & 0.812 & 0.815 & 0.874 & 0.675 & 0.877 & 0.693\\
+$X_I+I$ & 0.812 & 0.815 & 0.876 & 0.668 & 0.876 & 0.686\\
+$P_F$ & 0.771 & 0.895 & 0.861 & 0.672 & 0.852 & 0.712\\
+$P_I$ & 0.778 & 0.903 & 0.864 & 0.666 & 0.873 & 0.679\\
+$P_F+I$ & 0.794 & 0.836 & 0.862 & 0.659 & 0.855 & 0.699\\
+$P_I+I$ & 0.806 & 0.839 & 0.867 & 0.656 & 0.876 & 0.672\\
+$R_F+X_F$ & 0.803 & 0.822 & 0.884 & 0.648 & 0.888 & 0.663\\
+$R_F+X_I$ & 0.803 & 0.822 & 0.891 & 0.639 & 0.888 & 0.655\\
+$R_I+X_F$ & 0.799 & 0.937 & 0.888 & 0.624 & 0.889 & 0.641\\
+$R_I+X_I$ & 0.799 & 0.937 & 0.893 & 0.617 & 0.889 & 0.638\\
+$R_F+X_F+I$ & 0.810 & 0.808 & 0.879 & 0.650 & 0.882 & 0.664\\
+$R_F+X_I+I$ & 0.810 & 0.808 & 0.882 & 0.645 & 0.880 & 0.662\\
+$R_I+X_F+I$ & 0.815 & 0.777 & 0.884 & 0.624 & 0.885 & 0.642\\
+$R_I+X_I+I$ & 0.815 & 0.777 & 0.885 & 0.622 & 0.884 & 0.644\\
+$R_F+P_F$ & 0.775 & 0.897 & 0.875 & 0.646 & 0.854 & 0.721\\
+$R_F+P_I$ & 0.784 & 0.875 & 0.868 & 0.679 & 0.871 & 0.692\\
+$R_I+P_F$ & 0.797 & 0.824 & 0.880 & 0.642 & 0.872 & 0.679\\
+$R_I+P_I$ & 0.803 & 0.815 & 0.883 & 0.631 & 0.881 & 0.657\\
+$R_F+P_F+I$ & 0.796 & 0.845 & 0.866 & 0.679 & 0.859 & 0.709\\
+$R_F+P_I+I$ & 0.805 & 0.830 & 0.872 & 0.660 & 0.874 & 0.683\\
+$R_I+P_F+I$ & 0.810 & 0.785 & 0.879 & 0.632 & 0.874 & 0.668\\
+$R_I+P_I+I$ & 0.817 & 0.779 & 0.882 & 0.622 & 0.881 & 0.652\\
+$X_F+P_F$ & 0.800 & 0.844 & 0.880 & 0.661 & 0.880 & 0.687\\
+$X_F+P_I$ & 0.803 & 0.838 & 0.881 & 0.649 & 0.885 & 0.670\\
+$X_I+P_F$ & 0.800 & 0.844 & 0.884 & 0.657 & 0.879 & 0.679\\
+$X_I+P_I$ & 0.803 & 0.838 & 0.883 & 0.646 & 0.883 & 0.668\\
+$X_F+P_F+I$ & 0.816 & 0.800 & 0.880 & 0.648 & 0.881 & 0.672\\
+$X_F+P_I+I$ & 0.820 & 0.797 & 0.881 & 0.637 & 0.885 & 0.663\\
+$X_I+P_F+I$ & 0.816 & 0.800 & 0.882 & 0.646 & 0.880 & 0.669\\
+$X_I+P_I+I$ & 0.820 & 0.797 & 0.883 & 0.636 & 0.883 & 0.664\\
+$R_F+X_F+P_F$ & 0.799 & 0.832 & 0.883 & 0.644 & 0.885 & 0.660\\
+$R_F+X_F+P_I$ & 0.802 & 0.826 & 0.883 & 0.637 & 0.889 & 0.650\\
+$R_F+X_I+P_F$ & 0.799 & 0.832 & 0.886 & 0.644 & 0.883 & 0.656\\
+$R_F+X_I+P_I$ & 0.802 & 0.826 & 0.887 & 0.636 & 0.887 & 0.648\\
+$R_I+X_F+P_F$ & 0.805 & 0.801 & 0.887 & 0.621 & 0.886 & 0.642\\
+$R_I+X_F+P_I$ & 0.807 & 0.800 & 0.887 & 0.615 & 0.890 & 0.634\\
+$R_I+X_I+P_F$ & 0.805 & 0.801 & 0.889 & 0.620 & 0.885 & 0.642\\
+$R_I+X_I+P_I$ & 0.807 & 0.800 & 0.889 & 0.615 & 0.888 & 0.634\\
+$R_F+X_F+P_F+I$ & 0.814 & 0.797 & 0.883 & 0.635 & 0.885 & 0.652\\
+$R_F+X_F+P_I+I$ & 0.817 & 0.792 & 0.885 & 0.628 & 0.890 & 0.647\\
+$R_F+X_I+P_F+I$ & 0.814 & 0.797 & 0.885 & 0.636 & 0.884 & 0.651\\
+$R_F+X_I+P_I+I$ & 0.817 & 0.792 & 0.886 & 0.629 & 0.887 & 0.647\\
+$R_I+X_F+P_F+I$ & 0.817 & 0.770 & 0.886 & 0.615 & 0.886 & 0.636\\
+$R_I+X_F+P_I+I$ & 0.821 & 0.769 & 0.887 & 0.610 & 0.889 & 0.631\\
+$R_I+X_I+P_F+I$ & 0.817 & 0.770 & 0.887 & 0.615 & 0.884 & 0.638\\
+$R_I+X_I+P_I+I$ & 0.821 & 0.769 & 0.888 & 0.611 & 0.888 & 0.634\\
+\end{longtable}\endgroup
+R/X/P denote XLS-R/XEUS/PhoneticXeus, I denotes IPA diagnostics, and subscripts F/I denote deployed-final/shortlisted outputs. The shortlisted blocks for accuracy/fluency/prosody are XLS-R 16/16/16, XEUS 19/17/17, and PhoneticXeus 17/17/15. MAE uses original 0--10 labels. Each layer and ridge penalty is chosen using training-speaker folds; rows are evaluated on the same original development partition. Numerical ties are retained. The full-precision aggregates, fold protocol, and shortlist are released under \texttt{results/layer-release-v1/encoder-screen/}.
+
+\clearpage\subsection{Paired layer contrasts}
+The following comparisons retain family and ridge rule while replacing the representations: 1G-S-koreanocean accuracy and 3RB-C-aesopocean fluency. The 12-comparison family includes both new-minus-final and new-minus-human contrasts for two constructs and three metrics. Percentile intervals use 20,000 jointly resampled speaker draws, seed 42; adjusted endpoints use $0.025/12$ and $1-0.025/12$. These contrasts are separate from the original 510-comparison final-layer analysis, not replacements for its results. No claim of family-wide corrected superiority is made for every new head. Full-precision marginal intervals for all new and old heads are supplied in the aggregate CSV.
+\begin{center}\small\begin{tabular}{@{}lllrrr@{}}\toprule
+Construct & Contrast & Metric & Difference & 95\% CI & Adjusted CI\\\midrule
+Accuracy & New--final & $\rho$ & -0.005 & [-0.015, 0.006] & [-0.020, 0.011]\\
+Accuracy & New--final & QWK & -0.054 & [-0.068, -0.039] & [-0.074, -0.032]\\
+Accuracy & New--final & MAE & 1.252 & [0.917, 1.583] & [0.767, 1.731]\\
+Accuracy & New--human & $\rho$ & 0.039 & [0.007, 0.070] & [-0.008, 0.086]\\
+Accuracy & New--human & QWK & 0.063 & [0.027, 0.099] & [0.009, 0.117]\\
+Accuracy & New--human & MAE & -1.534 & [-2.108, -0.950] & [-2.363, -0.662]\\
+Fluency & New--final & $\rho$ & 0.005 & [-0.006, 0.016] & [-0.011, 0.022]\\
+Fluency & New--final & QWK & 0.038 & [0.021, 0.057] & [0.013, 0.066]\\
+Fluency & New--final & MAE & -0.551 & [-0.861, -0.236] & [-0.993, -0.086]\\
+Fluency & New--human & $\rho$ & 0.082 & [0.053, 0.113] & [0.038, 0.128]\\
+Fluency & New--human & QWK & 0.050 & [0.0156, 0.0866] & [-0.0002, 0.1058]\\
+Fluency & New--human & MAE & -0.525 & [-1.147, 0.093] & [-1.426, 0.379]\\
+\bottomrule\end{tabular}\end{center}
+Positive correlation/QWK differences and negative MAE differences favor the new representation. New fluency QWK is above the human point estimate, but its adjusted interval includes zero narrowly; the ordinary interval excludes zero. Final-layer accuracy remains preferred for numerical agreement despite the candidate representation's public-development motivation.
+
 
 \end{document}

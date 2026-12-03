@@ -1,0 +1,92 @@
+[
+  {
+    "recording_id": "000010011",
+    "duration": 2.58,
+    "seconds": 23.26254492800217,
+    "live_scores": {
+      "accuracy": 7.834221209953877,
+      "fluency": 8.418118614679212,
+      "prosody": 7.520553847769083
+    },
+    "cached_scores": {
+      "accuracy": 7.834219908516166,
+      "fluency": 8.418115420912887,
+      "prosody": 7.5205501535723105
+    },
+    "score_absolute_difference": {
+      "accuracy": 1.3014377104880737e-06,
+      "fluency": 3.1937663251824233e-06,
+      "prosody": 3.694196772485725e-06
+    },
+    "feature_max_absolute_difference": {
+      "xeus:baseline": 8.58306884765625e-06,
+      "xeus:block17": 3.7550926208496094e-06,
+      "phoneticxeus:baseline": 1.1920928955078125e-06,
+      "phoneticxeus:block17": 5.7220458984375e-06,
+      "xlsr:baseline": 0.00048828125,
+      "xlsr:block16": 1.9073486328125e-05,
+      "ipa": 1.9073486328125e-06
+    },
+    "passed": true
+  },
+  {
+    "recording_id": "000010035",
+    "duration": 3.43,
+    "seconds": 11.797317416989245,
+    "live_scores": {
+      "accuracy": 7.778095209680115,
+      "fluency": 8.48607578028663,
+      "prosody": 7.524813827868811
+    },
+    "cached_scores": {
+      "accuracy": 7.778096560512612,
+      "fluency": 8.486073102204408,
+      "prosody": 7.524809634394452
+    },
+    "score_absolute_difference": {
+      "accuracy": 1.3508324974154107e-06,
+      "fluency": 2.678082221763134e-06,
+      "prosody": 4.193474358871185e-06
+    },
+    "feature_max_absolute_difference": {
+      "xeus:baseline": 7.62939453125e-06,
+      "xeus:block17": 4.470348358154297e-06,
+      "phoneticxeus:baseline": 5.960464477539062e-07,
+      "phoneticxeus:block17": 2.1457672119140625e-06,
+      "xlsr:baseline": 0.00074005126953125,
+      "xlsr:block16": 1.1444091796875e-05,
+      "ipa": 4.069010416607455e-06
+    },
+    "passed": true
+  },
+  {
+    "recording_id": "000010053",
+    "duration": 3.35,
+    "seconds": 10.686173235008027,
+    "live_scores": {
+      "accuracy": 8.449800500001682,
+      "fluency": 8.626743467534645,
+      "prosody": 8.305067987920376
+    },
+    "cached_scores": {
+      "accuracy": 8.449802642845656,
+      "fluency": 8.62674828203506,
+      "prosody": 8.305074444734487
+    },
+    "score_absolute_difference": {
+      "accuracy": 2.1428439733739424e-06,
+      "fluency": 4.814500414340728e-06,
+      "prosody": 6.456814110933351e-06
+    },
+    "feature_max_absolute_difference": {
+      "xeus:baseline": 9.298324584960938e-06,
+      "xeus:block17": 4.410743713378906e-06,
+      "phoneticxeus:baseline": 4.76837158203125e-07,
+      "phoneticxeus:block17": 3.814697265625e-06,
+      "xlsr:baseline": 0.00084686279296875,
+      "xlsr:block16": 8.0108642578125e-05,
+      "ipa": 6.357828776781815e-07
+    },
+    "passed": true
+  }
+]

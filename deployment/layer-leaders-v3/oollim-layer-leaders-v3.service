@@ -1,0 +1,19 @@
+[Unit]
+Description=oollim layer-leaders-v3 whole-utterance API
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/speechtrain/xlsr-layers-v1/code
+ExecStart=/home/speechtrain/interlanguage-xlsr/xlsr/.venv/bin/python -m service_v3.utterance_api --host 100.79.147.115 --port 8776 --token-file /home/speechtrain/interlanguage-xlsr/xlsr/resources/stella-api-v1/client-token --jobs /home/speechtrain/api-layer-v3/jobs
+Environment=CUDA_VISIBLE_DEVICES=
+Environment=OMP_NUM_THREADS=4
+Environment=MKL_NUM_THREADS=4
+Environment=OPENBLAS_NUM_THREADS=4
+UMask=0077
+Restart=on-failure
+RestartSec=15
+KillMode=control-group
+
+[Install]
+WantedBy=default.target

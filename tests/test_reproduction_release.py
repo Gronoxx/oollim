@@ -50,6 +50,27 @@ def test_leaders_include_all_ties_and_match_manuscript(tmp_path):
  import csv
  rows=list(csv.DictReader((tmp_path/'leaders.csv').open()))
  assert len(rows)==15
- assert (tmp_path/'leader-table-rows.tex').read_text().strip() in (ROOT/'paper/main.tex').read_text()
+ # The original final-layer table remains reproducible as archived evidence.
  assert sum(row['Rule']!='--' and row['SpearmanLeader']=='True' for row in rows)==6
  assert sum(row['Rule']!='--' and row['QWKLeader']=='True' for row in rows)==4
+
+
+def test_layer_leaders_match_current_manuscripts(tmp_path):
+ from reproduce.layer_leader_tables import render
+ rows=render(ROOT/'results/layer-release-v1/two-reference-all.csv',tmp_path)
+ assert len(rows)==15
+ text=(tmp_path/'leader-table-rows.tex').read_text().strip()
+ for name in ('main.tex','oollim-arxiv.tex','oollim-interspeech.tex'):
+  assert text in (ROOT/'paper'/name).read_text()
+ fluency=[r for r in rows if r['construct']=='Fluency' and r['qwk_leader']]
+ assert len(fluency)==1
+ assert (fluency[0]['family'],fluency[0]['rule'],fluency[0]['representation'])==('aesopocean','3RB-C','new')
+ assert sum(r['mae_leader'] for r in rows)==4
+
+
+def test_layer_leaders_reject_incomplete_results():
+ import csv,pytest
+ from reproduce.layer_leader_tables import select
+ with (ROOT/'results/layer-release-v1/two-reference-all.csv').open() as f:rows=list(csv.DictReader(f))
+ with pytest.raises(ValueError,match='Incomplete'):
+  select(rows[:-1])

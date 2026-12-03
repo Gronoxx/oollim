@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "aesop",
+  "selection": "5G-AMAE",
+  "model_version": "layer-options-v1-new-5G-AMAE-aesop",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "4818370f2d6363940d07d9367aba91dbcb3c1ed8769067b2bcb4eaeff1ed6cf7",
+    "accuracy.json": "acefb91717e228f03ce41324a4a3ed6557bdefbf3f53099f1f38554a30eabea2",
+    "fluency.npz": "523888c99ddae73059a3fe8b4e2f92842e5a8acd233cf62a44832c508cd77d92",
+    "fluency.json": "855649a3c88c735e266c7649f83e60c743091993c7b80c907a827e3df7108809",
+    "prosody.npz": "50a6481188ab3054c48dc422d127a9cb8c65b7eb90dfb5304da43c35c19fe147",
+    "prosody.json": "91386ae60f98e3ca95775d975a31adf3d34a796ca024e8e4163b95b3d1974b59"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "aesop",
+      "method": "5G-AMAE",
+      "layers": "intermediate"
+    },
+    "fluency": {
+      "family": "aesop",
+      "method": "5G-AMAE",
+      "layers": "intermediate"
+    },
+    "prosody": {
+      "family": "aesop",
+      "method": "5G-AMAE",
+      "layers": "final"
+    }
+  }
+}

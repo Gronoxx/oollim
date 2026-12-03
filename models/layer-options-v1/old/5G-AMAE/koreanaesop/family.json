@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "koreanaesop",
+  "selection": "5G-AMAE",
+  "model_version": "layer-options-v1-old-5G-AMAE-koreanaesop",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "0db174142dc011153e54302a3942e6995a1fdda3eb0b3543fdf1481887b11765",
+    "accuracy.json": "8e4b5ff61a74dc04afe5d8eb062c06c6d132911e3e5fbccd898849f0a3f4b6e4",
+    "fluency.npz": "6c2162091f2a50ef18fa009e455f0b4aff32a9504742da31bdcf433bdbaa2999",
+    "fluency.json": "afeb6a1085f244fbb70b2267e5843e210a348e332581af751a4e243bfe1e7a52",
+    "prosody.npz": "6c2162091f2a50ef18fa009e455f0b4aff32a9504742da31bdcf433bdbaa2999",
+    "prosody.json": "a9ef5639ae8965ed5c6941f64e709c26be33688f254fa1775f08cc0a506bfb4e"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "koreanaesop",
+      "method": "5G-AMAE",
+      "layers": "final"
+    },
+    "fluency": {
+      "family": "koreanaesop",
+      "method": "5G-AMAE",
+      "layers": "final"
+    },
+    "prosody": {
+      "family": "koreanaesop",
+      "method": "5G-AMAE",
+      "layers": "final"
+    }
+  }
+}

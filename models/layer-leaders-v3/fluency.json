@@ -1,0 +1,17 @@
+{
+  "version": "layer-leaders-v3",
+  "construct": "fluency",
+  "family": "aesopocean",
+  "selection": "banded_3ratio_spearman",
+  "blocks": [
+    "xeus:block17",
+    "xlsr:block16"
+  ],
+  "selected": {
+    "alpha": 2.371373705661655,
+    "ratio": 1,
+    "spearman": 0.9251335231343416,
+    "mae": 0.5283547660450971
+  },
+  "checkpoint_sha256": "49830d85fb8e31b50db39e84c26917649487aeb469a06e711a11e0cc2c0816e5"
+}

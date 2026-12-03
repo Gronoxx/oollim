@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "korean",
+  "selection": "1G-AMAE",
+  "model_version": "layer-options-v1-new-1G-AMAE-korean",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "4e23711938da58a1caded87e1213368d20633be8121c661a33329ffd3f3b9d03",
+    "accuracy.json": "83eeb11ef00fd784eaa609724df4b94cadb8b8efd47576e94ca62941c192e103",
+    "fluency.npz": "d55661566613b1f30472fbd975534781528cbf03d0d8c6bc5ae68e0cf4d1810d",
+    "fluency.json": "6409d7a254146e1bbb117219d813cc57dc09a89dff6a5216b78015be9885d3bc",
+    "prosody.npz": "c33b4f60a2ee65287bdca3fb390003b968b8a0a2cae2f4ea293f65ae6d8684ae",
+    "prosody.json": "aa36e0f214eae7764c858228328cd74dc69bebfb5b586ef5d09896abb086a416"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "korean",
+      "method": "1G-AMAE",
+      "layers": "intermediate"
+    },
+    "fluency": {
+      "family": "korean",
+      "method": "1G-AMAE",
+      "layers": "intermediate"
+    },
+    "prosody": {
+      "family": "korean",
+      "method": "1G-AMAE",
+      "layers": "final"
+    }
+  }
+}

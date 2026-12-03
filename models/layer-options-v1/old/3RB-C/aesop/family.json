@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "aesop",
+  "selection": "3RB-C",
+  "model_version": "layer-options-v1-old-3RB-C-aesop",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "3b7f06eadab3d0d1db48601c10333a28fa33f9da1221dee95b5e7aaaaaf5ce80",
+    "accuracy.json": "3b9f8c2c2a7738e45b2a13c055c10fcbee6c4440306d50e3857d2acf2ff41546",
+    "fluency.npz": "d5bc0a7a48de4ed901f3f2b81a3e50b5aa0a87eb14a0c36bc7187e1bb85b5fe7",
+    "fluency.json": "ff2208a4c9e6e44598f33f5fcaac95dd8243827cb41981aaec8e7a7257ffccc6",
+    "prosody.npz": "0fd9bdec8b26330b1079e1ad9a5c1d1edc19e10ee5a26727b5225ab97adcf59e",
+    "prosody.json": "8f6398920b3c3cced0fb00f580c2f7c81ab7621832eb44c7df48c9d51677b564"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "aesop",
+      "method": "3RB-C",
+      "layers": "final"
+    },
+    "fluency": {
+      "family": "aesop",
+      "method": "3RB-C",
+      "layers": "final"
+    },
+    "prosody": {
+      "family": "aesop",
+      "method": "3RB-C",
+      "layers": "final"
+    }
+  }
+}
