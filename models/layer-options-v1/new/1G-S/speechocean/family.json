@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "speechocean",
+  "selection": "1G-S",
+  "model_version": "layer-options-v1-new-1G-S-speechocean",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "5947bfbf0e325fd83480b79d25e1edc045aebabb17abbcc28aa9c944a03e6a1b",
+    "accuracy.json": "a4b14b99f80179ab66179ade6966669472845993576b6eec1b1c10876a47ef63",
+    "fluency.npz": "b97e74b134af411737ddfc488abeb21a8ebfa085ad4c304e25df3ddee8b84e37",
+    "fluency.json": "1d52db460c98baa0956d26f2e526e47dff9c5193dca297fc5b257e8880e1dd9d",
+    "prosody.npz": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+    "prosody.json": "7f3e3cb1a8216af2da7aeece3f4b2d1721cd18fc87bd40cf4f6caa8796635bb2"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "speechocean",
+      "method": "1G-S",
+      "layers": "intermediate"
+    },
+    "fluency": {
+      "family": "speechocean",
+      "method": "1G-S",
+      "layers": "intermediate"
+    },
+    "prosody": {
+      "family": "speechocean",
+      "method": "1G-S",
+      "layers": "final"
+    }
+  }
+}

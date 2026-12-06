@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/License-source--available-orange)](LICENSE.md)
 
 [![Paper DOI](https://img.shields.io/badge/Paper_DOI-10.48550%2FarXiv.2610.26406-blue)](https://doi.org/10.48550/arXiv.2610.26406)
-[![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.23653899-blue)](https://doi.org/10.5281/zenodo.23653899)
+[![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.24580947-blue)](https://doi.org/10.5281/zenodo.24580947)
 
 ## 🚀 Install
 
@@ -28,7 +28,7 @@ Download an installer from the [latest release](https://github.com/cburst/oollim
 2. Follow the instructions and keep Terminal open while dependencies and models download.
 3. The evaluation window opens when setup finishes. Reopen oollim from **~/Applications** afterward.
 
-The previously published Mac package was Developer ID signed and notarized by Apple. Newly built 0.3 packages require fresh signing and notarization before publication. macOS may ask you to confirm opening a downloaded app. **Homebrew is required** for the Pango PDF library: if setup reports that Homebrew is missing, install it from [brew.sh](https://brew.sh), then reopen oollim. Setup installs Pango when Homebrew is available.
+The previously published Mac package was Developer ID signed and notarized by Apple. Newly built packages require fresh signing and notarization before publication. macOS may ask you to confirm opening a downloaded app. **Homebrew is required** for the Pango PDF library: if setup reports that Homebrew is missing, install it from [brew.sh](https://brew.sh), then reopen oollim. Setup installs Pango when Homebrew is available.
 
 ### 🪟 Windows
 
@@ -46,7 +46,7 @@ The Windows installer is **unsigned**. If SmartScreen displays “Windows protec
 - Start with a short recording: memory use rises sharply with duration, and CPU inference is not real time. Close memory-heavy applications if needed.
 - For support, include your operating system, error message, and relevant setup log. Do not post private recordings or credentials.
 
-Version 0.3 passed native Mac GUI and interactive **Windows Server 2022** short-audio/PDF tests, including the Windows installer wizard and combined scoring selector. See [validation details](docs/VALIDATION.md). **Windows 11 has not been independently verified.** The rebuilt Mac installer requires author signing and notarization before publication; test the signed package before publishing. See [installation troubleshooting](docs/INSTALL.md) and [native build notes](packaging/README.md).
+Earlier releases passed native Mac GUI and interactive **Windows Server 2022** short-audio/PDF tests. Release-specific results are recorded with each installer. See [validation details](docs/VALIDATION.md). **Windows 11 has not been independently verified.** The rebuilt Mac installer requires author signing and notarization before publication; test the signed package before publishing. See [installation troubleshooting](docs/INSTALL.md) and [native build notes](packaging/README.md).
 
 ### 🧰 Install from source
 
@@ -70,7 +70,7 @@ Use `install.py --plan` to preview setup, `--skip-models` to defer model downloa
 
 ## 🖥️ Desktop interface
 
-Select **Audio**, browse to a plain-text **Reference text** file, choose the **Results** location, one combined **Scoring** option (family and selection rule), then click **Evaluate**. Click **Open PDF** when processing finishes. The GUI handles one recording at a time; folder processing is available through the command line.
+Select **Audio**, browse to a plain-text **Reference text** file, choose the **Results** location, and click **Evaluate**. **Current leaders** is the default: the selected accuracy, fluency, and prosody models can differ. Click **Advanced options** between Evaluate and Cancel to reveal separate family, ridge method, layer, and neural-network controls for each construct. Only trained combinations are offered. **Simple options** returns to the current-leaders profile. Click **Open PDF** when processing finishes. The GUI handles one recording at a time; folder processing is available through the command line.
 
 The CSV contains whole-recording scores. The PDF includes sentence-level accuracy, fluency, and prosody, plus **experimental, uncalibrated word-accuracy highlights**. Word highlights are phone-support scores, not validated diagnoses of individual pronunciation errors. See the sentence and word report notes below.
 
@@ -104,23 +104,25 @@ python3.11 oollim.py --folder "audio" --transcript "reference.txt" --family kore
 
 Frozen **XLS-R**, **XEUS**, and **PhoneticXeus** representations combine with reference-phone diagnostics and supervised **ridge regression**. The encoders remain fixed; the scoring coefficients are trained. Each construct can use its own representation combination and training family.
 
-| 🎯 Construct | 🧩 Representation in the completed family study |
+| 🎯 Construct | 🧩 Current-leaders representation |
 |---|---|
 | Accuracy | XEUS + PhoneticXeus + 17 reference-phone diagnostics |
-| Fluency | XEUS + XLS-R |
+| Fluency | XEUS block 17 + XLS-R block 16 |
 | Prosody | XEUS + XLS-R |
 
-👪 **35 scoring options** cover four approaches (S, D, H, and three-ratio banded ridge, with two banded selection variants) with seven training families: `speechocean` (default), `korean`, `aesop`, `koreanocean`, `aesopocean`, `koreanaesop`, and `aesopkoreanocean`.
+👪 Seven training families are available: `speechocean`, `korean`, `aesop`, `koreanocean`, `aesopocean`, `koreanaesop`, and `aesopkoreanocean`. The five ridge methods are retained with final-layer and supported intermediate-layer alternatives. Prosody uses final layers. Advanced choices select existing weights; changing a menu does not retrain a model.
 
-| Selection (`--selection`) | How the ridge penalty was chosen on public development data |
-|---|---|
-| `spearman` (default) | S: 1-grid · construct-wise correlation |
-| `damae` | D: 1-grid · pronunciation-accuracy error |
-| `historical_grid_damae` | H: 5-grid · pronunciation-accuracy error |
-| `banded_3ratio_spearman` | B-S: three-ratio banded · construct-wise correlation |
-| `banded_3ratio_accuracy_mae` | B-D: three-ratio banded · pronunciation-accuracy error |
+| Method | Selection on public development data | Legacy CLI selection |
+|---|---|---|
+| **1G-S** | 1-grid, construct-specific Spearman | `spearman` |
+| **1G-AMAE** | 1-grid, pronunciation-accuracy MAE | `damae` |
+| **5G-AMAE** | 5-grid, pronunciation-accuracy MAE | `historical_grid_damae` |
+| **3RB-C** | Three-ratio banded, construct-specific correlation | `banded_3ratio_spearman` |
+| **3RB-A** | Three-ratio banded, pronunciation-accuracy MAE | `banded_3ratio_accuracy_mae` |
 
-**Version 0.4 retains the matched Spearman default and adds 14 banded choices.** The previous deployed SpeechOcean ridge is preserved: use `--model models/speechocean/family.json` to reproduce that version. Other original bundles remain under `models/<family>/family.json`. New choices use the exact evaluated weights in `models/selection-comparison-v1/` and `models/banded-3ratio-v1/`; no retraining or private-data calibration is performed. CSVs identify the family, selection rule, and model version. Use a separate output filename for each combination; resume fingerprints distinguish model versions.
+**Version 0.5.0 defaults to Current leaders:** final-layer **koreanocean / 1G-S** accuracy, intermediate-layer **aesopocean / 3RB-C** fluency, and final-layer **koreanocean / 5G-AMAE** prosody. The layer experiment improved fluency agreement and error; the previous accuracy model is retained because the proposed replacement increased error.
+
+The versioned default is `models/current-leaders-v1/family.json`; portable advanced bundles are in `models/layer-options-v1/`. Evaluated coefficients are copied unchanged. Earlier bundles remain available in `models/selection-comparison-v1/`, `models/banded-3ratio-v1/`, and `models/<family>/`. To reproduce the original deployed SpeechOcean model, use `--model models/speechocean/family.json`. CSVs and resume fingerprints distinguish model versions. Use a separate output filename for each configuration.
 
 “Construct-wise correlation” means development Spearman for each construct. “Pronunciation-accuracy error” means development accuracy-construct MAE; fluency and prosody retain their own output coefficients.
 
@@ -139,7 +141,7 @@ python3.11 -m venv .venv
 .venv/bin/python -m pip install -e '.[test,evaluation]'
 .venv/bin/python -m pytest -q
 .venv/bin/python -m reproduce.tables
-.venv/bin/python -m reproduce.leader_tables --output output/leaders
+.venv/bin/python -m reproduce.layer_leader_tables --output output/leaders
 ```
 
 On Windows PowerShell:
@@ -149,7 +151,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e '.[test,evaluation]'
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m reproduce.tables
-.\.venv\Scripts\python.exe -m reproduce.leader_tables --output output/leaders
+.\.venv\Scripts\python.exe -m reproduce.layer_leader_tables --output output/leaders
 ```
 
 📊 [Completed development tables](results/seven-families-v1.md) report all 63 aggregate comparisons; the underlying data are in `results/seven-families-v1.json`.
@@ -166,7 +168,7 @@ python -m reproduce.train --help
 
 🗂️ `reproduce/` provides portable entry points, `speech/pronunciation/` contains encoder and scoring implementations, and `models/` holds the trained ridge bundles. `speech/scripts/` preserves historical research runners with their experiment-specific layouts.
 
-✅ The four-approach comparison contains **35 family/selection configurations**. The main table includes every construct-specific leader within .001 of the unrounded maximum, with marginal 95% confidence intervals. The expanded paired analysis covers **510 contrasts**, including all banded configurations versus human and Azure baselines and previous S/D/H leaders. See [four-approach results](results/four-ridges-v1/README.md) and [paired protocol](results/paired-four-ridges-v1/PROTOCOL.md). The separate **315-configuration representation ablation** retains its **.01 promotion threshold** and public-development selections; see `results/ablation-mac-v1/`.
+✅ The original five-method comparison contains **35 family/selection configurations**. The layer update compares these with **35 intermediate-layer alternatives** for accuracy and fluency, while prosody retains its final-layer configurations. [Layer evaluation aggregates](results/layer-release-v1/two-reference-all.csv) include Spearman, QWK and MAE against the matched two-rater references. The revised main table reports construct-specific leaders and ties, with uncertainty documented in the supplementary tables. The expanded paired analysis covers **510 contrasts**, including all banded configurations versus human and Azure baselines and previous S/D/H leaders. See [four-approach results](results/four-ridges-v1/README.md) and [paired protocol](results/paired-four-ridges-v1/PROTOCOL.md). The separate **315-configuration representation ablation** retains its **.01 promotion threshold** and public-development selections; see `results/ablation-mac-v1/`.
 
 🔎 The portable solver is checked against direct normal equations and the historical solver, with synthetic integration tests. A complete clean-environment raw-corpus → encoder → seven-family rerun has **not** been performed for this release. Pinned source and model manifests support that verification; see [validation details](docs/VALIDATION.md).
 
@@ -201,3 +203,9 @@ pdflatex -interaction=nonstopmode -halt-on-error oollim-arxiv.tex
 ## ⚖️ License
 
 Original code and documentation are **source-available** under the [Custom Source-Available License (Non-Production Use Only)](LICENSE.md), copyright 2026 R ROSE. Production use requires a separate license. Third-party model and dataset terms remain separate; the author’s license does not grant rights to those resources.
+
+## ⚙️ Runtime and release history
+
+The runtime retains the 0.4.1 inference improvements and runs with reduced attention-memory retention, inference-only scaled-dot-product attention, and process-local checksum reuse. See [release notes](docs/RELEASE-0.4.1.md) for validation and limitations. The independent [resource audit](contrib/E2/AUDIT.md) and [official SpeechOcean test evaluation](contrib/X4/README.md) are included as additional reproduction evidence.
+
+The layer update and its evaluation are documented in [release 0.5.0](docs/RELEASE-0.5.0.md). Private recordings and ratings remain excluded from this repository.

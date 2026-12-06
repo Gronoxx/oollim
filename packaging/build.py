@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -49,12 +50,13 @@ def main():
         shutil.copy2(ROOT / 'packaging/oollim.nsi', build / 'oollim.nsi')
         subprocess.run(['makensis', 'oollim.nsi'], cwd=build, check=True)
     else:
-        subprocess.run(['platypus', '-a', 'oollim', '-o', 'None', '-p', '/bin/sh',
+        version = re.search(r'^version = "([^"]+)"', (ROOT/'pyproject.toml').read_text(), re.M).group(1)
+        subprocess.run(['platypus', '-V', version, '-a', 'oollim', '-o', 'None', '-p', '/bin/sh',
                         '-I', 'ai.interlanguage.oollim', '-i', str(ROOT/'assets/oollim.icns'),
                         str(ROOT / 'packaging/launch-mac.sh'), str(build / 'oollim.app')], check=True)
         shutil.copy2(ROOT/'packaging/install-mac.command', build/'Install oollim.command')
         (build/'Install oollim.command').chmod(0o755)
-        subprocess.run(['platypus', '-a', 'Install oollim', '-o', 'Text Window', '-p', '/bin/sh',
+        subprocess.run(['platypus', '-V', version, '-a', 'Install oollim', '-o', 'Text Window', '-p', '/bin/sh',
                         '-I', 'ai.interlanguage.oollim.installer', '-u', 'Richard Rose',
                         '-i', str(ROOT/'assets/oollim.icns'),
                         '-f', str(stage)+'|'+str(build/'oollim.app'),

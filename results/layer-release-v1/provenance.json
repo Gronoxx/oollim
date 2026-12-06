@@ -1,0 +1,15 @@
+{
+  "schema": "oollim-layer-aggregate-provenance-v1",
+  "input_sha256": {
+    "layer_evaluation": "3d9d8b64da7898ce90276fde7e80fed56e71c1320a6a7b9c3ae1029f1ed29652",
+    "original_selection_evaluation": "e44211f6623d95e763db7eea85fd095bb8b014d19474115f048252a29f457582",
+    "original_grid_evaluation": "788feaec5af3e1e0a7013f1bb4a34c6b3819e41296e19f58056d7c6d1cacf765"
+  },
+  "scripts_sha256": {
+    "evaluation/layer-release/summarize.py": "5de2ea6e372df310837b7db80ff1ad1d0878a708aa75cf340eac9e4575f8396c",
+    "evaluation/layer-release/paired.py": "e3a3c43f79b59f55727d3045edc303fc6fedbe80cd8253f7ca62855a00010610"
+  },
+  "cohort": 305,
+  "human_reference": "mean of component statistics against each other-two-rater mean",
+  "raw_private_rows_released": false
+}

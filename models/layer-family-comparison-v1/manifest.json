@@ -1,0 +1,2214 @@
+{
+  "profile": "layer-family-comparison-v1",
+  "configurations": [
+    {
+      "configuration": "old__1G-S__speechocean",
+      "representation": "old",
+      "family": "speechocean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-S/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "4d8e4985c059e9d5bc4cb656b28bed3ce3b5deb0a713d3982fedc16668a28c7f",
+          "model_version": "tuning-rule-v1-spearman__speechocean"
+        },
+        "fluency": {
+          "file": "old/1G-S/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+          "model_version": "tuning-rule-v1-spearman__speechocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-S__korean",
+      "representation": "old",
+      "family": "korean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-S/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "0969149a5ddfecea757c80c312a5434305b59d46383f9708c14de22dfee77374",
+          "model_version": "tuning-rule-v1-spearman__korean"
+        },
+        "fluency": {
+          "file": "old/1G-S/korean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "7279b37ad49d928518c9ab5410471a9544afff5c92251c55d2115c01c855cba5",
+          "model_version": "tuning-rule-v1-spearman__korean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-S__aesop",
+      "representation": "old",
+      "family": "aesop",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-S/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "03b539fabf487362b591526b620109c76a9d6c3a08d4acce092aa323cdb36784",
+          "model_version": "tuning-rule-v1-spearman__aesop"
+        },
+        "fluency": {
+          "file": "old/1G-S/aesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "fbc4e6b94296c679bf68463084e266d2eeac29b6121dedae5edf310f56e9a070",
+          "model_version": "tuning-rule-v1-spearman__aesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-S__koreanocean",
+      "representation": "old",
+      "family": "koreanocean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-S/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "3b616fd5b319f97dc105205931c2b660af61e0e3ebc6e0fa7ff7ced229b41b8b",
+          "model_version": "tuning-rule-v1-spearman__koreanocean"
+        },
+        "fluency": {
+          "file": "old/1G-S/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "e700aa9c0d1d091ee0f2aef2787490aeafc5729b5e5be316917cb9268882b8c3",
+          "model_version": "tuning-rule-v1-spearman__koreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-S__aesopocean",
+      "representation": "old",
+      "family": "aesopocean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-S/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "f03b04c363919f0b73d904e493dfe2ebbeaf74419dad45cf8b7cd0fc69e4f12b",
+          "model_version": "tuning-rule-v1-spearman__aesopocean"
+        },
+        "fluency": {
+          "file": "old/1G-S/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "e48a8fd056d0213e1fa920d6cbede68bb937bc40ac32522843bcf00623ce2676",
+          "model_version": "tuning-rule-v1-spearman__aesopocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-S__koreanaesop",
+      "representation": "old",
+      "family": "koreanaesop",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-S/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "4b6de82a7c1914a8349ceff4876b8057603cd27d15aed5e507d43b15334cc9c9",
+          "model_version": "tuning-rule-v1-spearman__koreanaesop"
+        },
+        "fluency": {
+          "file": "old/1G-S/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "615445fd7ee470dc6f77cd95d671484386726c7c1c92b56b1a4c899d4069ab44",
+          "model_version": "tuning-rule-v1-spearman__koreanaesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-S__aesopkoreanocean",
+      "representation": "old",
+      "family": "aesopkoreanocean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-S/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "2e04ae6d665609676cc59120b27ea4be48a3b3fce214d0673ab466e5dd89fb5a",
+          "model_version": "tuning-rule-v1-spearman__aesopkoreanocean"
+        },
+        "fluency": {
+          "file": "old/1G-S/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "7827317d9aa835530c9161925c70e3819079597eb3b153b9bd8d30cd0251efcb",
+          "model_version": "tuning-rule-v1-spearman__aesopkoreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-AMAE__speechocean",
+      "representation": "old",
+      "family": "speechocean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-AMAE/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "352953b009203d8dace4de791be9f3ea8dbda419de955d204c819d1a28e1573e",
+          "model_version": "tuning-rule-v1-damae__speechocean"
+        },
+        "fluency": {
+          "file": "old/1G-AMAE/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "def158fedba5e19e51fd9b55e9b5249b54d3fe3b4fe26cea2a48f3186e182676",
+          "model_version": "tuning-rule-v1-damae__speechocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-AMAE__korean",
+      "representation": "old",
+      "family": "korean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-AMAE/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "f97fe5bc1791ec618d5a785bd08d39141dfc6212dd9d71280f9c9c7a3fcf1d94",
+          "model_version": "tuning-rule-v1-damae__korean"
+        },
+        "fluency": {
+          "file": "old/1G-AMAE/korean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "c33b4f60a2ee65287bdca3fb390003b968b8a0a2cae2f4ea293f65ae6d8684ae",
+          "model_version": "tuning-rule-v1-damae__korean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-AMAE__aesop",
+      "representation": "old",
+      "family": "aesop",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-AMAE/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "8bf466898aa87ab97e6f398ad781dece547b9a499aa63370e07449e65a9225fa",
+          "model_version": "tuning-rule-v1-damae__aesop"
+        },
+        "fluency": {
+          "file": "old/1G-AMAE/aesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "d65ac83e9bf72f4beef5a4ff415ff51d55cafdcffb060e202af621bf9ca3d55c",
+          "model_version": "tuning-rule-v1-damae__aesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-AMAE__koreanocean",
+      "representation": "old",
+      "family": "koreanocean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-AMAE/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "de87237443840dfd35e9179977d91781aadbdfcc833168b4ebe3b5ed5f51d88e",
+          "model_version": "tuning-rule-v1-damae__koreanocean"
+        },
+        "fluency": {
+          "file": "old/1G-AMAE/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "e8cd606de093d05cc1ac25ffab8f41eb15f77d2eac24be0c758afb33c8cbd173",
+          "model_version": "tuning-rule-v1-damae__koreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-AMAE__aesopocean",
+      "representation": "old",
+      "family": "aesopocean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-AMAE/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "0bb60915426e006d441d38d3cfb3e1e94e242e5cccc6c22cbe481d0dd03ab83f",
+          "model_version": "tuning-rule-v1-damae__aesopocean"
+        },
+        "fluency": {
+          "file": "old/1G-AMAE/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "5c1c0e7f5eed65c74f89829ef3cd74317de67762391ebe7490b2f7b7902ed70b",
+          "model_version": "tuning-rule-v1-damae__aesopocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-AMAE__koreanaesop",
+      "representation": "old",
+      "family": "koreanaesop",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-AMAE/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "73a633e22bbab0a5b22393bf00019131b02d7f4e4bd61d44324efe66d517f5ab",
+          "model_version": "tuning-rule-v1-damae__koreanaesop"
+        },
+        "fluency": {
+          "file": "old/1G-AMAE/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "24069f332d246dc6ecde32406bd69190292353bfdc67a30cfe36074b4a8f4ebe",
+          "model_version": "tuning-rule-v1-damae__koreanaesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__1G-AMAE__aesopkoreanocean",
+      "representation": "old",
+      "family": "aesopkoreanocean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/1G-AMAE/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "821f03e2e566478bcc3ca56cb532abdb443483edda5345b0e66337f41aa5b451",
+          "model_version": "tuning-rule-v1-damae__aesopkoreanocean"
+        },
+        "fluency": {
+          "file": "old/1G-AMAE/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "2be0cb67847e476c903bf3ac7c1949e273e17ac0e6c5f4b943836ab6a32865dc",
+          "model_version": "tuning-rule-v1-damae__aesopkoreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__5G-AMAE__speechocean",
+      "representation": "old",
+      "family": "speechocean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/5G-AMAE/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+          "model_version": "tuning-rule-v1-historical_grid_damae__speechocean"
+        },
+        "fluency": {
+          "file": "old/5G-AMAE/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "a4c861db27dda964606d2836b2c28f0c1ff6321306a0dee4c7707b2424252431",
+          "model_version": "tuning-rule-v1-historical_grid_damae__speechocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__5G-AMAE__korean",
+      "representation": "old",
+      "family": "korean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/5G-AMAE/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "8739418b9ea968a93c4d3353bb833a930591d53d8fd6e65add68a2c28128365f",
+          "model_version": "tuning-rule-v1-historical_grid_damae__korean"
+        },
+        "fluency": {
+          "file": "old/5G-AMAE/korean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "c2a5c9e8e2c7950079f2499603dd2211470c0440afd1d264908ba7e1347988d6",
+          "model_version": "tuning-rule-v1-historical_grid_damae__korean"
+        }
+      }
+    },
+    {
+      "configuration": "old__5G-AMAE__aesop",
+      "representation": "old",
+      "family": "aesop",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/5G-AMAE/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "25cbdf94501aeca3db70e358cbe4959eab61fe936361e2143f3d9d8845142500",
+          "model_version": "tuning-rule-v1-historical_grid_damae__aesop"
+        },
+        "fluency": {
+          "file": "old/5G-AMAE/aesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "50a6481188ab3054c48dc422d127a9cb8c65b7eb90dfb5304da43c35c19fe147",
+          "model_version": "tuning-rule-v1-historical_grid_damae__aesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__5G-AMAE__koreanocean",
+      "representation": "old",
+      "family": "koreanocean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/5G-AMAE/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "d5c13b15870a1fe0488d7cd59af2338569b1c75aa05d86926826e00390bb5ed6",
+          "model_version": "tuning-rule-v1-historical_grid_damae__koreanocean"
+        },
+        "fluency": {
+          "file": "old/5G-AMAE/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "fb1ea2b78a76f00182b8c424f3c8f753c43e84ce39248a99fd5364900246a037",
+          "model_version": "tuning-rule-v1-historical_grid_damae__koreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__5G-AMAE__aesopocean",
+      "representation": "old",
+      "family": "aesopocean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/5G-AMAE/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "b0afe2dc6171596faef319cce8d2ee33286a495a8bbd0b54f6f7807578676c10",
+          "model_version": "tuning-rule-v1-historical_grid_damae__aesopocean"
+        },
+        "fluency": {
+          "file": "old/5G-AMAE/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "c80e72dfd0f37d682e42ea03458d45bd7283a7615478fbded8d8f21bf8ca19ae",
+          "model_version": "tuning-rule-v1-historical_grid_damae__aesopocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__5G-AMAE__koreanaesop",
+      "representation": "old",
+      "family": "koreanaesop",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/5G-AMAE/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "0db174142dc011153e54302a3942e6995a1fdda3eb0b3543fdf1481887b11765",
+          "model_version": "tuning-rule-v1-historical_grid_damae__koreanaesop"
+        },
+        "fluency": {
+          "file": "old/5G-AMAE/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "6c2162091f2a50ef18fa009e455f0b4aff32a9504742da31bdcf433bdbaa2999",
+          "model_version": "tuning-rule-v1-historical_grid_damae__koreanaesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__5G-AMAE__aesopkoreanocean",
+      "representation": "old",
+      "family": "aesopkoreanocean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "old/5G-AMAE/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "523d0080478608ef643ef2f43c589f4225aef22c7ecf771d3a99c8fbde4cb414",
+          "model_version": "tuning-rule-v1-historical_grid_damae__aesopkoreanocean"
+        },
+        "fluency": {
+          "file": "old/5G-AMAE/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "683a05aff64cc65f39534b07ff68508dbc710274ec51f35f57c91539a81be7a8",
+          "model_version": "tuning-rule-v1-historical_grid_damae__aesopkoreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-C__speechocean",
+      "representation": "old",
+      "family": "speechocean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-C/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+          "model_version": "grid-options-v1-banded__spearman__speechocean"
+        },
+        "fluency": {
+          "file": "old/3RB-C/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "059d9f4f9e942bf30a4a601eabd2538ea71221109f7981d59060a9055a96ce66",
+          "model_version": "grid-options-v1-banded__spearman__speechocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-C__korean",
+      "representation": "old",
+      "family": "korean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-C/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "f1a77f0759d31608a7644126c894d115599278a429b72b9d8e945a1836409d17",
+          "model_version": "grid-options-v1-banded__spearman__korean"
+        },
+        "fluency": {
+          "file": "old/3RB-C/korean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "05768d81cbc104d0269a428bc170a3a555ec268f17ccbc9ac6410cb0416c96da",
+          "model_version": "grid-options-v1-banded__spearman__korean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-C__aesop",
+      "representation": "old",
+      "family": "aesop",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-C/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "3b7f06eadab3d0d1db48601c10333a28fa33f9da1221dee95b5e7aaaaaf5ce80",
+          "model_version": "grid-options-v1-banded__spearman__aesop"
+        },
+        "fluency": {
+          "file": "old/3RB-C/aesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "d5bc0a7a48de4ed901f3f2b81a3e50b5aa0a87eb14a0c36bc7187e1bb85b5fe7",
+          "model_version": "grid-options-v1-banded__spearman__aesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-C__koreanocean",
+      "representation": "old",
+      "family": "koreanocean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-C/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "7371151003ebed6920cbc3755dbac28c5136c0423a66a99170762496873d59fe",
+          "model_version": "grid-options-v1-banded__spearman__koreanocean"
+        },
+        "fluency": {
+          "file": "old/3RB-C/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "ee532c6d7574957b8721522c530e9dba2181a7203b2711e16fe17a9d2215555f",
+          "model_version": "grid-options-v1-banded__spearman__koreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-C__aesopocean",
+      "representation": "old",
+      "family": "aesopocean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-C/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "1ce17f884e7ea75e40ff6658f5db875e0ea9476826b5ce8b32c01bc89ea68c08",
+          "model_version": "grid-options-v1-banded__spearman__aesopocean"
+        },
+        "fluency": {
+          "file": "old/3RB-C/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "568332d6a7c0eea63782c248a82e60c4ac21847a6e0ac6d4a2aad99336306461",
+          "model_version": "grid-options-v1-banded__spearman__aesopocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-C__koreanaesop",
+      "representation": "old",
+      "family": "koreanaesop",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-C/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "0a10bcf8875112ef2cace7854abcda462c72dff27fa73b84c12ec375d253ba5f",
+          "model_version": "grid-options-v1-banded__spearman__koreanaesop"
+        },
+        "fluency": {
+          "file": "old/3RB-C/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "051605846342c51ebba6241566a0822fa827e9cdfa519e316d6c35812fd0b10a",
+          "model_version": "grid-options-v1-banded__spearman__koreanaesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-C__aesopkoreanocean",
+      "representation": "old",
+      "family": "aesopkoreanocean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-C/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "28dfdaf8d3ae059b7319e066562882196cba7e9057f59815d80b91f2535175d8",
+          "model_version": "grid-options-v1-banded__spearman__aesopkoreanocean"
+        },
+        "fluency": {
+          "file": "old/3RB-C/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "ad0df409efaf69db2e76941ec00e40967740e1bc4ffaa6ec6451219dba064050",
+          "model_version": "grid-options-v1-banded__spearman__aesopkoreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-A__speechocean",
+      "representation": "old",
+      "family": "speechocean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-A/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+          "model_version": "grid-options-v1-banded__accuracy_mae__speechocean"
+        },
+        "fluency": {
+          "file": "old/3RB-A/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "886781a631969a4f2742f97353925c042fffc6b5fc4017a1fac63f6d4b38a40b",
+          "model_version": "grid-options-v1-banded__accuracy_mae__speechocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-A__korean",
+      "representation": "old",
+      "family": "korean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-A/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "edc786c170913dc326c7149899e09f23c8b5df127921c8640b3071e867726e95",
+          "model_version": "grid-options-v1-banded__accuracy_mae__korean"
+        },
+        "fluency": {
+          "file": "old/3RB-A/korean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "2f2f62c8e604809395f47e55106ed077f2c980a7054daafff4c7adecc0e7f717",
+          "model_version": "grid-options-v1-banded__accuracy_mae__korean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-A__aesop",
+      "representation": "old",
+      "family": "aesop",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-A/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "27e300d5766f9d5e91a2966b786ec3be45a411c023b42d8a752505048e68f38a",
+          "model_version": "grid-options-v1-banded__accuracy_mae__aesop"
+        },
+        "fluency": {
+          "file": "old/3RB-A/aesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "d5e8fb280fd77e60d1ac045ed1c325b5f224e610760265f6e5529750365c23c1",
+          "model_version": "grid-options-v1-banded__accuracy_mae__aesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-A__koreanocean",
+      "representation": "old",
+      "family": "koreanocean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-A/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "7076d7d92438caf27b5f879cda50a86895075f889bddde2af8444dcd8666b29c",
+          "model_version": "grid-options-v1-banded__accuracy_mae__koreanocean"
+        },
+        "fluency": {
+          "file": "old/3RB-A/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "9c118f237cbf4cead1ffb79363bd2fc395a5ccf3287e2eb3a228ad584fd52274",
+          "model_version": "grid-options-v1-banded__accuracy_mae__koreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-A__aesopocean",
+      "representation": "old",
+      "family": "aesopocean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-A/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "f26fb9cdb89b42c74e82d8e6652d60eefb2c097a5b860d3e9acaec04d958ddc8",
+          "model_version": "grid-options-v1-banded__accuracy_mae__aesopocean"
+        },
+        "fluency": {
+          "file": "old/3RB-A/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "b145f03d7b2bebdc40c1ec5c4439c5c1e8886f568fe032c7b78217c4e2d95ac9",
+          "model_version": "grid-options-v1-banded__accuracy_mae__aesopocean"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-A__koreanaesop",
+      "representation": "old",
+      "family": "koreanaesop",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-A/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "8ab2aa1230c8caaa877b9a47dd99abe6c35ea5dcf1bc346a6cdaa4ed0e023101",
+          "model_version": "grid-options-v1-banded__accuracy_mae__koreanaesop"
+        },
+        "fluency": {
+          "file": "old/3RB-A/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "0dcfaa2f51786982dacb2d63b6d37e65465c112d688f57b2a108cc2f379c4023",
+          "model_version": "grid-options-v1-banded__accuracy_mae__koreanaesop"
+        }
+      }
+    },
+    {
+      "configuration": "old__3RB-A__aesopkoreanocean",
+      "representation": "old",
+      "family": "aesopkoreanocean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "old/3RB-A/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "phoneticxeus:baseline",
+            "ipa"
+          ],
+          "checkpoint_sha256": "c47d135bca9350832b836fda740e716483b6af83d6d7a1f01868f3cad63a0514",
+          "model_version": "grid-options-v1-banded__accuracy_mae__aesopkoreanocean"
+        },
+        "fluency": {
+          "file": "old/3RB-A/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:baseline"
+          ],
+          "checkpoint_sha256": "2be0cb67847e476c903bf3ac7c1949e273e17ac0e6c5f4b943836ab6a32865dc",
+          "model_version": "grid-options-v1-banded__accuracy_mae__aesopkoreanocean"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-S__speechocean",
+      "representation": "new",
+      "family": "speechocean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-S/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "5947bfbf0e325fd83480b79d25e1edc045aebabb17abbcc28aa9c944a03e6a1b",
+          "model_version": "layer-family-v1__1G-S__speechocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-S/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "b97e74b134af411737ddfc488abeb21a8ebfa085ad4c304e25df3ddee8b84e37",
+          "model_version": "layer-family-v1__1G-S__speechocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-S__korean",
+      "representation": "new",
+      "family": "korean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-S/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "4e23711938da58a1caded87e1213368d20633be8121c661a33329ffd3f3b9d03",
+          "model_version": "layer-family-v1__1G-S__korean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-S/korean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "d55661566613b1f30472fbd975534781528cbf03d0d8c6bc5ae68e0cf4d1810d",
+          "model_version": "layer-family-v1__1G-S__korean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-S__aesop",
+      "representation": "new",
+      "family": "aesop",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-S/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "784c540c6c6265b2657cb6aedf3768911dc88a29039350e41af1030aee4a32d5",
+          "model_version": "layer-family-v1__1G-S__aesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-S/aesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "9d1896785d51a956211ca1b25d6866c2af1d59c668271d04f627132bdf99ff24",
+          "model_version": "layer-family-v1__1G-S__aesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-S__koreanocean",
+      "representation": "new",
+      "family": "koreanocean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-S/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "95820a93b368fda563cd00335375ca5d847db5ea71977ab9ff8ea301f920c389",
+          "model_version": "layer-family-v1__1G-S__koreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-S/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "0c85e538b33d352e83653f0ff8e5b63d2ed4a860d7a0be036fda73852f3a8234",
+          "model_version": "layer-family-v1__1G-S__koreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-S__aesopocean",
+      "representation": "new",
+      "family": "aesopocean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-S/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "b4e1d2008cacca9ffe2e3b01050de2e3c4acff5008322d0b893700a36b743cac",
+          "model_version": "layer-family-v1__1G-S__aesopocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-S/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "3ba3fa6a44ce2c7e4594beab529b0d1bb0346c841713eb6a24908402b347a538",
+          "model_version": "layer-family-v1__1G-S__aesopocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-S__koreanaesop",
+      "representation": "new",
+      "family": "koreanaesop",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-S/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "73b90442ccf480a3837dda446447780a9051fc10f407323bceb3480c61f56b25",
+          "model_version": "layer-family-v1__1G-S__koreanaesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-S/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "5fdcd1fe735582fbdc4afad3be29d6863078c9f4e5668e6a6df0c27a089c4452",
+          "model_version": "layer-family-v1__1G-S__koreanaesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-S__aesopkoreanocean",
+      "representation": "new",
+      "family": "aesopkoreanocean",
+      "method": "1G-S",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-S/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "d8613d7ab3517f7a4163d3e4b8c822f2fc144fdcb6a31ee4c8f4a8d69ac2ee70",
+          "model_version": "layer-family-v1__1G-S__aesopkoreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-S/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "d1c7764f0d69c508ce4cc23210b6e52deaa0c82f5146447616e0b3c1108c2e6d",
+          "model_version": "layer-family-v1__1G-S__aesopkoreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-AMAE__speechocean",
+      "representation": "new",
+      "family": "speechocean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-AMAE/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "5947bfbf0e325fd83480b79d25e1edc045aebabb17abbcc28aa9c944a03e6a1b",
+          "model_version": "layer-family-v1__1G-AMAE__speechocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-AMAE/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "b97e74b134af411737ddfc488abeb21a8ebfa085ad4c304e25df3ddee8b84e37",
+          "model_version": "layer-family-v1__1G-AMAE__speechocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-AMAE__korean",
+      "representation": "new",
+      "family": "korean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-AMAE/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "4e23711938da58a1caded87e1213368d20633be8121c661a33329ffd3f3b9d03",
+          "model_version": "layer-family-v1__1G-AMAE__korean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-AMAE/korean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "d55661566613b1f30472fbd975534781528cbf03d0d8c6bc5ae68e0cf4d1810d",
+          "model_version": "layer-family-v1__1G-AMAE__korean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-AMAE__aesop",
+      "representation": "new",
+      "family": "aesop",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-AMAE/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "394a419a4803a47a7b31cbb201f974882d224fc8edc41b2b4fe8b54edb87444c",
+          "model_version": "layer-family-v1__1G-AMAE__aesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-AMAE/aesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "445e15ad2b5ba80ef65b87155ec446206d258bc2a37314dee2f3021efde92dc3",
+          "model_version": "layer-family-v1__1G-AMAE__aesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-AMAE__koreanocean",
+      "representation": "new",
+      "family": "koreanocean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-AMAE/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "8d9db5459b770adaa36fead4a9bc645b03cfcb69624b789e555e57a355c49cd1",
+          "model_version": "layer-family-v1__1G-AMAE__koreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-AMAE/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "8cac8ac5bd7dee8cc1e2bafa8b4a9d259a3b6d572dad3f9a48cb468897fd18c4",
+          "model_version": "layer-family-v1__1G-AMAE__koreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-AMAE__aesopocean",
+      "representation": "new",
+      "family": "aesopocean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-AMAE/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "7f656da97ed5e79b34df5b4ab03040cf0fd5899a5875297de2dc760707c573d0",
+          "model_version": "layer-family-v1__1G-AMAE__aesopocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-AMAE/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "3ba3fa6a44ce2c7e4594beab529b0d1bb0346c841713eb6a24908402b347a538",
+          "model_version": "layer-family-v1__1G-AMAE__aesopocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-AMAE__koreanaesop",
+      "representation": "new",
+      "family": "koreanaesop",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-AMAE/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "73b90442ccf480a3837dda446447780a9051fc10f407323bceb3480c61f56b25",
+          "model_version": "layer-family-v1__1G-AMAE__koreanaesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-AMAE/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "5fdcd1fe735582fbdc4afad3be29d6863078c9f4e5668e6a6df0c27a089c4452",
+          "model_version": "layer-family-v1__1G-AMAE__koreanaesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__1G-AMAE__aesopkoreanocean",
+      "representation": "new",
+      "family": "aesopkoreanocean",
+      "method": "1G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/1G-AMAE/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "79706929983963c56ef3cd1c30b94052ac7f81356b49d407460eb25b4123d94b",
+          "model_version": "layer-family-v1__1G-AMAE__aesopkoreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/1G-AMAE/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "d7578f9836e0e4072682e095785c905b8d54f5c03145044df7ba3eab36701e5e",
+          "model_version": "layer-family-v1__1G-AMAE__aesopkoreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__5G-AMAE__speechocean",
+      "representation": "new",
+      "family": "speechocean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/5G-AMAE/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "5546301ce9ecc0764a86799ce6be05ed201c99b64fbfdb96b17d4b68f1603068",
+          "model_version": "layer-family-v1__5G-AMAE__speechocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/5G-AMAE/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "d02721c8e337bc0ecae26d4ab8fbaef7f7d3a4db426f2ea6d7546bfe5876eef9",
+          "model_version": "layer-family-v1__5G-AMAE__speechocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__5G-AMAE__korean",
+      "representation": "new",
+      "family": "korean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/5G-AMAE/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "79b7f0941787348dc5f33893fc454629dfa19f3a18d4676ded909863ba4b99fe",
+          "model_version": "layer-family-v1__5G-AMAE__korean__accuracy"
+        },
+        "fluency": {
+          "file": "new/5G-AMAE/korean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "8414c4272a8d73b832de2128ed00f63c06dffa236679afb59bb84cda6c281b10",
+          "model_version": "layer-family-v1__5G-AMAE__korean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__5G-AMAE__aesop",
+      "representation": "new",
+      "family": "aesop",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/5G-AMAE/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "4818370f2d6363940d07d9367aba91dbcb3c1ed8769067b2bcb4eaeff1ed6cf7",
+          "model_version": "layer-family-v1__5G-AMAE__aesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/5G-AMAE/aesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "523888c99ddae73059a3fe8b4e2f92842e5a8acd233cf62a44832c508cd77d92",
+          "model_version": "layer-family-v1__5G-AMAE__aesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__5G-AMAE__koreanocean",
+      "representation": "new",
+      "family": "koreanocean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/5G-AMAE/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "6377ad8d0ef1216d4626d41e6533a4d0b2287b96c7e504c35613f02f5f499366",
+          "model_version": "layer-family-v1__5G-AMAE__koreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/5G-AMAE/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "35984bfb2a4dab4fc77a4f4ea3dd7470caf859479bcec41a0877d0dd1f13288b",
+          "model_version": "layer-family-v1__5G-AMAE__koreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__5G-AMAE__aesopocean",
+      "representation": "new",
+      "family": "aesopocean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/5G-AMAE/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "c12878e1a85df9d72e70464dd48ce2d90a9389e7a5265f0041810577aac4c94e",
+          "model_version": "layer-family-v1__5G-AMAE__aesopocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/5G-AMAE/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "d5efea038b756da1078f9f9fe053c644fb3399290bc5a0f536c75145343d6fe3",
+          "model_version": "layer-family-v1__5G-AMAE__aesopocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__5G-AMAE__koreanaesop",
+      "representation": "new",
+      "family": "koreanaesop",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/5G-AMAE/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "62dc4c7b50170d80f90d55b3c9b9b604221fdcc0d63c73b9101618f9ff6398fe",
+          "model_version": "layer-family-v1__5G-AMAE__koreanaesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/5G-AMAE/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "ecdb6b38b26d99fda462c8634fd0696470126968dd415169789ec054c9b2c4db",
+          "model_version": "layer-family-v1__5G-AMAE__koreanaesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__5G-AMAE__aesopkoreanocean",
+      "representation": "new",
+      "family": "aesopkoreanocean",
+      "method": "5G-AMAE",
+      "heads": {
+        "accuracy": {
+          "file": "new/5G-AMAE/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "3c38da80b912f9d51d0ce1de2e57549c9d2fb9a2b2d2e2b7fc9ab71ddb31cd25",
+          "model_version": "layer-family-v1__5G-AMAE__aesopkoreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/5G-AMAE/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "c92b1a93937c681504124ec231e97efe73dd90b60f9b1e7624e82ae226286048",
+          "model_version": "layer-family-v1__5G-AMAE__aesopkoreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-C__speechocean",
+      "representation": "new",
+      "family": "speechocean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-C/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "5947bfbf0e325fd83480b79d25e1edc045aebabb17abbcc28aa9c944a03e6a1b",
+          "model_version": "layer-family-v1__3RB-C__speechocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-C/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "d02721c8e337bc0ecae26d4ab8fbaef7f7d3a4db426f2ea6d7546bfe5876eef9",
+          "model_version": "layer-family-v1__3RB-C__speechocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-C__korean",
+      "representation": "new",
+      "family": "korean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-C/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "2cf7daff9378bbc7e9908563ffcc8fbb7342d438798f2311527300be4d891b18",
+          "model_version": "layer-family-v1__3RB-C__korean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-C/korean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "c152a5a8d43b437c6fdbb3427f7ea1140f96b1c08afe259c521853f1f5420b66",
+          "model_version": "layer-family-v1__3RB-C__korean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-C__aesop",
+      "representation": "new",
+      "family": "aesop",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-C/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "784c540c6c6265b2657cb6aedf3768911dc88a29039350e41af1030aee4a32d5",
+          "model_version": "layer-family-v1__3RB-C__aesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-C/aesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "0ef16e22f6e7865e0249f7abf0dd67b27ccaaf1a5cf43e5198ed71ba6fd356e4",
+          "model_version": "layer-family-v1__3RB-C__aesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-C__koreanocean",
+      "representation": "new",
+      "family": "koreanocean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-C/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "5b56fdfa946ae3c7bda41674189807be6524bb7e92c0fafa9efe1eabee02f4c5",
+          "model_version": "layer-family-v1__3RB-C__koreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-C/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "b284fdb94545450121a6a8ace298b4f6b7f3a6c636e22c746873e25f203d886f",
+          "model_version": "layer-family-v1__3RB-C__koreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-C__aesopocean",
+      "representation": "new",
+      "family": "aesopocean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-C/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "7b16f9d779c579d8a14d6e96628c2e2775f420190b8c87618170372043662967",
+          "model_version": "layer-family-v1__3RB-C__aesopocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-C/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "49830d85fb8e31b50db39e84c26917649487aeb469a06e711a11e0cc2c0816e5",
+          "model_version": "layer-family-v1__3RB-C__aesopocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-C__koreanaesop",
+      "representation": "new",
+      "family": "koreanaesop",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-C/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "cf8993812aa331025d9e9debd39dcdcd4197acd7274bd03835b07859668ced3e",
+          "model_version": "layer-family-v1__3RB-C__koreanaesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-C/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "25005a4855fac37fb2454a326b6a2d9d041acbb8ab7195210ac421c323c15e48",
+          "model_version": "layer-family-v1__3RB-C__koreanaesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-C__aesopkoreanocean",
+      "representation": "new",
+      "family": "aesopkoreanocean",
+      "method": "3RB-C",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-C/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "41fd67d1950b34e0da2ae5b62e168204792771c0ae546bfdcead26d18e2a788b",
+          "model_version": "layer-family-v1__3RB-C__aesopkoreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-C/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "2fb113f907be4bfe502441a0f517ef32df3d425e72b4be634c731f100c68e19a",
+          "model_version": "layer-family-v1__3RB-C__aesopkoreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-A__speechocean",
+      "representation": "new",
+      "family": "speechocean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-A/speechocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "7ac738547f89137e6cd1d8dcd370f08237c79e3e2c642573c19e4a7eae777948",
+          "model_version": "layer-family-v1__3RB-A__speechocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-A/speechocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "a01c4ad380dd6950638e2307c37718a9cc7a8c16234a45c960eed1de89707a58",
+          "model_version": "layer-family-v1__3RB-A__speechocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-A__korean",
+      "representation": "new",
+      "family": "korean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-A/korean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "53dfd3c8b62d04e360fa86fda8a2bbbc66c046d91f901aca7955655a43414b72",
+          "model_version": "layer-family-v1__3RB-A__korean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-A/korean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "8414c4272a8d73b832de2128ed00f63c06dffa236679afb59bb84cda6c281b10",
+          "model_version": "layer-family-v1__3RB-A__korean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-A__aesop",
+      "representation": "new",
+      "family": "aesop",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-A/aesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "81ce23f6f9589e789495a31b24bfaa7d835f1acf75f7328e8e7ead9cce946114",
+          "model_version": "layer-family-v1__3RB-A__aesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-A/aesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "896f4164f5bd631d215c01a5d4d657dc90cb99a7bf32b679fc68aac66d980da9",
+          "model_version": "layer-family-v1__3RB-A__aesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-A__koreanocean",
+      "representation": "new",
+      "family": "koreanocean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-A/koreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "ad8432786086f676ad7c612d3e1678e0b9174348dbe5e56663b0243f0be864c2",
+          "model_version": "layer-family-v1__3RB-A__koreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-A/koreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "5faf0f8db126a02d3d4d3c4d7340646777003b01e5530d6545abe338efa1a7e0",
+          "model_version": "layer-family-v1__3RB-A__koreanocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-A__aesopocean",
+      "representation": "new",
+      "family": "aesopocean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-A/aesopocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "1020f703577ca069640228f518267fa32288f76274ae2a5e895f25a2bf01a581",
+          "model_version": "layer-family-v1__3RB-A__aesopocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-A/aesopocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "3ba3fa6a44ce2c7e4594beab529b0d1bb0346c841713eb6a24908402b347a538",
+          "model_version": "layer-family-v1__3RB-A__aesopocean__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-A__koreanaesop",
+      "representation": "new",
+      "family": "koreanaesop",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-A/koreanaesop/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "a188569dbf03fa160c1d4be87259587a270d424a51bd256e359f2d3e9b7cba99",
+          "model_version": "layer-family-v1__3RB-A__koreanaesop__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-A/koreanaesop/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "c3039c271827d986d2a4880d651455a860582d7f661f407894345340b0cbe3fd",
+          "model_version": "layer-family-v1__3RB-A__koreanaesop__fluency"
+        }
+      }
+    },
+    {
+      "configuration": "new__3RB-A__aesopkoreanocean",
+      "representation": "new",
+      "family": "aesopkoreanocean",
+      "method": "3RB-A",
+      "heads": {
+        "accuracy": {
+          "file": "new/3RB-A/aesopkoreanocean/accuracy.npz",
+          "blocks": [
+            "xeus:baseline",
+            "xlsr:block16",
+            "phoneticxeus:block17",
+            "ipa"
+          ],
+          "checkpoint_sha256": "e2556957f443fea1a4c59509b2e56afe439519183444c85c17c493e38616b2de",
+          "model_version": "layer-family-v1__3RB-A__aesopkoreanocean__accuracy"
+        },
+        "fluency": {
+          "file": "new/3RB-A/aesopkoreanocean/fluency.npz",
+          "blocks": [
+            "xeus:block17",
+            "xlsr:block16"
+          ],
+          "checkpoint_sha256": "9b77f0d887b9a1c298ccb13babe4c7e9d0a31703c8df7b3486151205f397c8e0",
+          "model_version": "layer-family-v1__3RB-A__aesopkoreanocean__fluency"
+        }
+      }
+    }
+  ],
+  "files": {
+    "old/1G-S/speechocean/accuracy.npz": "4d8e4985c059e9d5bc4cb656b28bed3ce3b5deb0a713d3982fedc16668a28c7f",
+    "old/1G-S/speechocean/accuracy.json": "e36f39992ed30c44a90c519740ca863d0ba5c59c494f02363d6978692ce0edf4",
+    "old/1G-S/speechocean/fluency.npz": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+    "old/1G-S/speechocean/fluency.json": "f3ab25b0b264b4d4d6c7835ecddf878fbea33f4f20e5204abd9afcb8f9b6bdb0",
+    "old/1G-S/korean/accuracy.npz": "0969149a5ddfecea757c80c312a5434305b59d46383f9708c14de22dfee77374",
+    "old/1G-S/korean/accuracy.json": "4612e7937227e072fbb07fe783ec287be0a439cef7d51fc4b964c08f12ca45e1",
+    "old/1G-S/korean/fluency.npz": "7279b37ad49d928518c9ab5410471a9544afff5c92251c55d2115c01c855cba5",
+    "old/1G-S/korean/fluency.json": "a78b8c722a1f56e57ff69959a3afdda0735a9509daf6f14a934cb0490fba6408",
+    "old/1G-S/aesop/accuracy.npz": "03b539fabf487362b591526b620109c76a9d6c3a08d4acce092aa323cdb36784",
+    "old/1G-S/aesop/accuracy.json": "a101e4a2aa7f151fe29f688909e6facedd06a76ec2cca94a21af65680910214c",
+    "old/1G-S/aesop/fluency.npz": "fbc4e6b94296c679bf68463084e266d2eeac29b6121dedae5edf310f56e9a070",
+    "old/1G-S/aesop/fluency.json": "9a265bedb6dcd5bcd54485008f39a87cfd709a30e3402d513c250bdc42f1b939",
+    "old/1G-S/koreanocean/accuracy.npz": "3b616fd5b319f97dc105205931c2b660af61e0e3ebc6e0fa7ff7ced229b41b8b",
+    "old/1G-S/koreanocean/accuracy.json": "32d978871d9dcb0ebc3191a97508d0987ed6c2a72623d1332649773a35f0ed0c",
+    "old/1G-S/koreanocean/fluency.npz": "e700aa9c0d1d091ee0f2aef2787490aeafc5729b5e5be316917cb9268882b8c3",
+    "old/1G-S/koreanocean/fluency.json": "f34b59e0959db015b1f5af9dbb1786e6a8438954de480c797a4c226cafbc297f",
+    "old/1G-S/aesopocean/accuracy.npz": "f03b04c363919f0b73d904e493dfe2ebbeaf74419dad45cf8b7cd0fc69e4f12b",
+    "old/1G-S/aesopocean/accuracy.json": "99cad3b7ff117e77df1d874da21c34a8233d48e60cda2ff56a423feb6f945f4b",
+    "old/1G-S/aesopocean/fluency.npz": "e48a8fd056d0213e1fa920d6cbede68bb937bc40ac32522843bcf00623ce2676",
+    "old/1G-S/aesopocean/fluency.json": "862e66b3c78d162bbcdd196488b63805f43b1c3112bc3f1210eb4606c4fac265",
+    "old/1G-S/koreanaesop/accuracy.npz": "4b6de82a7c1914a8349ceff4876b8057603cd27d15aed5e507d43b15334cc9c9",
+    "old/1G-S/koreanaesop/accuracy.json": "59fe667a8666927177cc4beeb1a9004c04a714a6bc66b624e0739984a70152da",
+    "old/1G-S/koreanaesop/fluency.npz": "615445fd7ee470dc6f77cd95d671484386726c7c1c92b56b1a4c899d4069ab44",
+    "old/1G-S/koreanaesop/fluency.json": "56b4c3185b11ad8b0b5f1d6043ab3390bf41fdf665165406ca5a133708651923",
+    "old/1G-S/aesopkoreanocean/accuracy.npz": "2e04ae6d665609676cc59120b27ea4be48a3b3fce214d0673ab466e5dd89fb5a",
+    "old/1G-S/aesopkoreanocean/accuracy.json": "8de37f01a617e4c285e52433d8b72087381479bcb0d2ef2403b79f61535d36ca",
+    "old/1G-S/aesopkoreanocean/fluency.npz": "7827317d9aa835530c9161925c70e3819079597eb3b153b9bd8d30cd0251efcb",
+    "old/1G-S/aesopkoreanocean/fluency.json": "04714632c59a07a1e693d654c6ffec5d0e4a2537a8f327375f4eb3117ca24b1b",
+    "old/1G-AMAE/speechocean/accuracy.npz": "352953b009203d8dace4de791be9f3ea8dbda419de955d204c819d1a28e1573e",
+    "old/1G-AMAE/speechocean/accuracy.json": "d42832abc0b3bc5709c23464d8730497073a913e70fb3dfb2eb824f7368d8ba7",
+    "old/1G-AMAE/speechocean/fluency.npz": "def158fedba5e19e51fd9b55e9b5249b54d3fe3b4fe26cea2a48f3186e182676",
+    "old/1G-AMAE/speechocean/fluency.json": "f99f03c33bdce167ba626041c39d23dd0d72e92469c033b1348871345bc1a049",
+    "old/1G-AMAE/korean/accuracy.npz": "f97fe5bc1791ec618d5a785bd08d39141dfc6212dd9d71280f9c9c7a3fcf1d94",
+    "old/1G-AMAE/korean/accuracy.json": "d6a59a6cfa7466fe945784d12807fa8ba87da134d390563b99edfc68a5a83516",
+    "old/1G-AMAE/korean/fluency.npz": "c33b4f60a2ee65287bdca3fb390003b968b8a0a2cae2f4ea293f65ae6d8684ae",
+    "old/1G-AMAE/korean/fluency.json": "163c8083d10da6cb3232e3890cf3177d2bfed3e51050f34ac48e9fa6cdbc4179",
+    "old/1G-AMAE/aesop/accuracy.npz": "8bf466898aa87ab97e6f398ad781dece547b9a499aa63370e07449e65a9225fa",
+    "old/1G-AMAE/aesop/accuracy.json": "b7b9214e04bbe7f17478f811c550b1a5395e9862109b1bc992beb1dbc0ab6c6e",
+    "old/1G-AMAE/aesop/fluency.npz": "d65ac83e9bf72f4beef5a4ff415ff51d55cafdcffb060e202af621bf9ca3d55c",
+    "old/1G-AMAE/aesop/fluency.json": "607e1fe12daee3e68d047fa533d6751e211fc777000f99c0b9b26edeb692c37b",
+    "old/1G-AMAE/koreanocean/accuracy.npz": "de87237443840dfd35e9179977d91781aadbdfcc833168b4ebe3b5ed5f51d88e",
+    "old/1G-AMAE/koreanocean/accuracy.json": "f6dd8a3e96d6295607cf10152c47dbbd29382ce83f72a2fd9afa3f0656372c30",
+    "old/1G-AMAE/koreanocean/fluency.npz": "e8cd606de093d05cc1ac25ffab8f41eb15f77d2eac24be0c758afb33c8cbd173",
+    "old/1G-AMAE/koreanocean/fluency.json": "8d46b33d01cd8214478515c70b5eb1fb15931d49ed756b37766bfa494caec90d",
+    "old/1G-AMAE/aesopocean/accuracy.npz": "0bb60915426e006d441d38d3cfb3e1e94e242e5cccc6c22cbe481d0dd03ab83f",
+    "old/1G-AMAE/aesopocean/accuracy.json": "f41a8c5a3a4e5c35c736b2c05cfed0c2ee321632763c6c6316bc6ad7e30e8f8d",
+    "old/1G-AMAE/aesopocean/fluency.npz": "5c1c0e7f5eed65c74f89829ef3cd74317de67762391ebe7490b2f7b7902ed70b",
+    "old/1G-AMAE/aesopocean/fluency.json": "fbbc4ce13b5f2d7e556377509cccfd331d3a4f3287a1d0e98238f7cd12e0d714",
+    "old/1G-AMAE/koreanaesop/accuracy.npz": "73a633e22bbab0a5b22393bf00019131b02d7f4e4bd61d44324efe66d517f5ab",
+    "old/1G-AMAE/koreanaesop/accuracy.json": "03e272ddc7c982af01eacccd807d9b06f5c64143e4c076711fe97a7b1dea1296",
+    "old/1G-AMAE/koreanaesop/fluency.npz": "24069f332d246dc6ecde32406bd69190292353bfdc67a30cfe36074b4a8f4ebe",
+    "old/1G-AMAE/koreanaesop/fluency.json": "7678f1f7b770f086d80ca3438c05fa769075f9e61341115667f911d6bee38156",
+    "old/1G-AMAE/aesopkoreanocean/accuracy.npz": "821f03e2e566478bcc3ca56cb532abdb443483edda5345b0e66337f41aa5b451",
+    "old/1G-AMAE/aesopkoreanocean/accuracy.json": "b47fa5622048995eab47896985f87bb5f5f8f37f088d208817c932251f7c1b53",
+    "old/1G-AMAE/aesopkoreanocean/fluency.npz": "2be0cb67847e476c903bf3ac7c1949e273e17ac0e6c5f4b943836ab6a32865dc",
+    "old/1G-AMAE/aesopkoreanocean/fluency.json": "326d55350bd06ced3050ee91174f47672ea44b14481460bf996e68a84f772231",
+    "old/5G-AMAE/speechocean/accuracy.npz": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+    "old/5G-AMAE/speechocean/accuracy.json": "d787bd36ce32ed08c08cadb31d3bc459950c59c0b8a58845a233c7268f528f56",
+    "old/5G-AMAE/speechocean/fluency.npz": "a4c861db27dda964606d2836b2c28f0c1ff6321306a0dee4c7707b2424252431",
+    "old/5G-AMAE/speechocean/fluency.json": "e45f2e8d8ff2637087a5942e9c5c361fc00d534a3d2e8b819a347c5ae43267e1",
+    "old/5G-AMAE/korean/accuracy.npz": "8739418b9ea968a93c4d3353bb833a930591d53d8fd6e65add68a2c28128365f",
+    "old/5G-AMAE/korean/accuracy.json": "addf67cf9412361055c2335de8cea81501d8190a75c5a9190cbe5bee154adb83",
+    "old/5G-AMAE/korean/fluency.npz": "c2a5c9e8e2c7950079f2499603dd2211470c0440afd1d264908ba7e1347988d6",
+    "old/5G-AMAE/korean/fluency.json": "56a81162638b8dc9f9c0b766e71ac0ed35433e31b5aacdebbc4a467eecf1b5ee",
+    "old/5G-AMAE/aesop/accuracy.npz": "25cbdf94501aeca3db70e358cbe4959eab61fe936361e2143f3d9d8845142500",
+    "old/5G-AMAE/aesop/accuracy.json": "bcb2ec66b3cbec35495b402065d62b910d1aa6b61fa565137ba382488cf502e8",
+    "old/5G-AMAE/aesop/fluency.npz": "50a6481188ab3054c48dc422d127a9cb8c65b7eb90dfb5304da43c35c19fe147",
+    "old/5G-AMAE/aesop/fluency.json": "2db1fba3ff175926887ca7f2cc4c916d2f496142fd930edcb5e52ef77b15474d",
+    "old/5G-AMAE/koreanocean/accuracy.npz": "d5c13b15870a1fe0488d7cd59af2338569b1c75aa05d86926826e00390bb5ed6",
+    "old/5G-AMAE/koreanocean/accuracy.json": "e3c8e434152eb4120a8b90cfcc81e4895c813d65fe09c74828f58029c0e05a14",
+    "old/5G-AMAE/koreanocean/fluency.npz": "fb1ea2b78a76f00182b8c424f3c8f753c43e84ce39248a99fd5364900246a037",
+    "old/5G-AMAE/koreanocean/fluency.json": "9f7485004c7d725bc772ff3cfaaa50c980b9516d198801d02d4809d294877f78",
+    "old/5G-AMAE/aesopocean/accuracy.npz": "b0afe2dc6171596faef319cce8d2ee33286a495a8bbd0b54f6f7807578676c10",
+    "old/5G-AMAE/aesopocean/accuracy.json": "3b38bb3d6cdb26d05b5bbe5ee9966e2e49dabfa286746342703ddbd6b3e74f9f",
+    "old/5G-AMAE/aesopocean/fluency.npz": "c80e72dfd0f37d682e42ea03458d45bd7283a7615478fbded8d8f21bf8ca19ae",
+    "old/5G-AMAE/aesopocean/fluency.json": "09d9e843cf466b12fde8892a7874bee9be8e0f6e9248007986db58ed9dad0eba",
+    "old/5G-AMAE/koreanaesop/accuracy.npz": "0db174142dc011153e54302a3942e6995a1fdda3eb0b3543fdf1481887b11765",
+    "old/5G-AMAE/koreanaesop/accuracy.json": "d95c274f72b1d986be870f110a5f410749950b0ee0fb98948dd9eefde81a662c",
+    "old/5G-AMAE/koreanaesop/fluency.npz": "6c2162091f2a50ef18fa009e455f0b4aff32a9504742da31bdcf433bdbaa2999",
+    "old/5G-AMAE/koreanaesop/fluency.json": "f02787222d5e07f6b2bbaa55a2c189e582a3e0827c9a80e44db6d0c93c797600",
+    "old/5G-AMAE/aesopkoreanocean/accuracy.npz": "523d0080478608ef643ef2f43c589f4225aef22c7ecf771d3a99c8fbde4cb414",
+    "old/5G-AMAE/aesopkoreanocean/accuracy.json": "f7da20514fa3eafaa7515e5d20e57e2dcf6c189ee2d050068d67e84777fee724",
+    "old/5G-AMAE/aesopkoreanocean/fluency.npz": "683a05aff64cc65f39534b07ff68508dbc710274ec51f35f57c91539a81be7a8",
+    "old/5G-AMAE/aesopkoreanocean/fluency.json": "cf440a9cb24d3e5dc78224fa1c1ec55da1fe831c0f395fa7262da2dd05db8801",
+    "old/3RB-C/speechocean/accuracy.npz": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+    "old/3RB-C/speechocean/accuracy.json": "79e41cd28d6677ff9e712d252ecd98d29ed21fa665f64a9c64f454a4146fb86b",
+    "old/3RB-C/speechocean/fluency.npz": "059d9f4f9e942bf30a4a601eabd2538ea71221109f7981d59060a9055a96ce66",
+    "old/3RB-C/speechocean/fluency.json": "cf61f4953e67cf24f4c8180d1a4159ca4e07f363864d3213ce4f565ef404e645",
+    "old/3RB-C/korean/accuracy.npz": "f1a77f0759d31608a7644126c894d115599278a429b72b9d8e945a1836409d17",
+    "old/3RB-C/korean/accuracy.json": "db6cdfbb3efecc5375482dc20cb27d349e07641831a6a6b4eea28f787ae099fb",
+    "old/3RB-C/korean/fluency.npz": "05768d81cbc104d0269a428bc170a3a555ec268f17ccbc9ac6410cb0416c96da",
+    "old/3RB-C/korean/fluency.json": "745b1ea9ba761824e0dc080b02440d2ec1eced2560a45b98dbe2e397e2746093",
+    "old/3RB-C/aesop/accuracy.npz": "3b7f06eadab3d0d1db48601c10333a28fa33f9da1221dee95b5e7aaaaaf5ce80",
+    "old/3RB-C/aesop/accuracy.json": "8da4be4c3fa5e09f1382167d0707b0f821fe933583f671d7757315ba43ede42b",
+    "old/3RB-C/aesop/fluency.npz": "d5bc0a7a48de4ed901f3f2b81a3e50b5aa0a87eb14a0c36bc7187e1bb85b5fe7",
+    "old/3RB-C/aesop/fluency.json": "2bfb86774e7cd69cdce071e75d3d0005808ff2cce5605ca3c97e6ddd10dfb2e2",
+    "old/3RB-C/koreanocean/accuracy.npz": "7371151003ebed6920cbc3755dbac28c5136c0423a66a99170762496873d59fe",
+    "old/3RB-C/koreanocean/accuracy.json": "2adff24ad7511c0dace181c33359d28880cefacf4ccabf36fad4af357cda73a5",
+    "old/3RB-C/koreanocean/fluency.npz": "ee532c6d7574957b8721522c530e9dba2181a7203b2711e16fe17a9d2215555f",
+    "old/3RB-C/koreanocean/fluency.json": "387d03671028536f70b0e7fcb53c6f45324bb27277d9088766b78d1bae69aeef",
+    "old/3RB-C/aesopocean/accuracy.npz": "1ce17f884e7ea75e40ff6658f5db875e0ea9476826b5ce8b32c01bc89ea68c08",
+    "old/3RB-C/aesopocean/accuracy.json": "d047b9bd3d3d92960bcb90760ed495c0346beee807125b9ef1e1176a6f8c48f2",
+    "old/3RB-C/aesopocean/fluency.npz": "568332d6a7c0eea63782c248a82e60c4ac21847a6e0ac6d4a2aad99336306461",
+    "old/3RB-C/aesopocean/fluency.json": "9f646dd2799ba44185c4d1e841688b9238a8cdbf2a6774146d83c1acba41a465",
+    "old/3RB-C/koreanaesop/accuracy.npz": "0a10bcf8875112ef2cace7854abcda462c72dff27fa73b84c12ec375d253ba5f",
+    "old/3RB-C/koreanaesop/accuracy.json": "b07a39502f2684e6ce43088f939d01c104b0f900ca87e490a9618ed363f2a62e",
+    "old/3RB-C/koreanaesop/fluency.npz": "051605846342c51ebba6241566a0822fa827e9cdfa519e316d6c35812fd0b10a",
+    "old/3RB-C/koreanaesop/fluency.json": "d6ec9625a6e9195a826618c5020037db854a3fa6b10635f9a409fc54dd82d508",
+    "old/3RB-C/aesopkoreanocean/accuracy.npz": "28dfdaf8d3ae059b7319e066562882196cba7e9057f59815d80b91f2535175d8",
+    "old/3RB-C/aesopkoreanocean/accuracy.json": "61deeb522b313c250750766b6801ff3feae4b6bd7fdcf5355c01ce135f85dda3",
+    "old/3RB-C/aesopkoreanocean/fluency.npz": "ad0df409efaf69db2e76941ec00e40967740e1bc4ffaa6ec6451219dba064050",
+    "old/3RB-C/aesopkoreanocean/fluency.json": "341b2efc036a409af536bb0f904b20f73ca45388f3164f934b9d06aaa1ec2023",
+    "old/3RB-A/speechocean/accuracy.npz": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+    "old/3RB-A/speechocean/accuracy.json": "5245ded65219d8e9a5821dbac5fba3c0d8f0ac1fb509d0be18e3827176bad1b1",
+    "old/3RB-A/speechocean/fluency.npz": "886781a631969a4f2742f97353925c042fffc6b5fc4017a1fac63f6d4b38a40b",
+    "old/3RB-A/speechocean/fluency.json": "a1d010aef0d999ab365893eae0302fe29c3935673baf393ac37e33083d8b4c9a",
+    "old/3RB-A/korean/accuracy.npz": "edc786c170913dc326c7149899e09f23c8b5df127921c8640b3071e867726e95",
+    "old/3RB-A/korean/accuracy.json": "502c867d1940a145be3db4da49fdead48f06f75eaa2c812373f7f372dffb8bf4",
+    "old/3RB-A/korean/fluency.npz": "2f2f62c8e604809395f47e55106ed077f2c980a7054daafff4c7adecc0e7f717",
+    "old/3RB-A/korean/fluency.json": "136bf115798fd137d8d6a082465c2074bc0a0168e7a5ddea81916675274425c6",
+    "old/3RB-A/aesop/accuracy.npz": "27e300d5766f9d5e91a2966b786ec3be45a411c023b42d8a752505048e68f38a",
+    "old/3RB-A/aesop/accuracy.json": "c1d898e8baf61f47101cda25c7e522a63da77cd823e194e503ae8fb12352fe30",
+    "old/3RB-A/aesop/fluency.npz": "d5e8fb280fd77e60d1ac045ed1c325b5f224e610760265f6e5529750365c23c1",
+    "old/3RB-A/aesop/fluency.json": "4cecfe694faff71880e99e2861c2f61cc7f69ea46ff20696978ebde19d92f0ed",
+    "old/3RB-A/koreanocean/accuracy.npz": "7076d7d92438caf27b5f879cda50a86895075f889bddde2af8444dcd8666b29c",
+    "old/3RB-A/koreanocean/accuracy.json": "e4edbdd22959b81d76198facf57489241e50d14a9b4a81f138f18b29332519ff",
+    "old/3RB-A/koreanocean/fluency.npz": "9c118f237cbf4cead1ffb79363bd2fc395a5ccf3287e2eb3a228ad584fd52274",
+    "old/3RB-A/koreanocean/fluency.json": "4b252a476fb00cf96af77e11116095b4cf2331a8235d52b6cadf0c884e6e0104",
+    "old/3RB-A/aesopocean/accuracy.npz": "f26fb9cdb89b42c74e82d8e6652d60eefb2c097a5b860d3e9acaec04d958ddc8",
+    "old/3RB-A/aesopocean/accuracy.json": "564daa5bcac29188445f1412ac9d9b62320847ccbf4e4ef10199c448f225d298",
+    "old/3RB-A/aesopocean/fluency.npz": "b145f03d7b2bebdc40c1ec5c4439c5c1e8886f568fe032c7b78217c4e2d95ac9",
+    "old/3RB-A/aesopocean/fluency.json": "22870ab8f6a1f0103ca410e13e261a841ca2ce20554b5fbf8da05e321b12a134",
+    "old/3RB-A/koreanaesop/accuracy.npz": "8ab2aa1230c8caaa877b9a47dd99abe6c35ea5dcf1bc346a6cdaa4ed0e023101",
+    "old/3RB-A/koreanaesop/accuracy.json": "6c01776e70d341aee2f960dde53c2452be428bc12ff46e3c95bded9ec845e643",
+    "old/3RB-A/koreanaesop/fluency.npz": "0dcfaa2f51786982dacb2d63b6d37e65465c112d688f57b2a108cc2f379c4023",
+    "old/3RB-A/koreanaesop/fluency.json": "4531b393c4f17adc4f797dc440bd461cf7305d1417a457502b82e917a1c1f60a",
+    "old/3RB-A/aesopkoreanocean/accuracy.npz": "c47d135bca9350832b836fda740e716483b6af83d6d7a1f01868f3cad63a0514",
+    "old/3RB-A/aesopkoreanocean/accuracy.json": "ba4eea76e12764fdf921d14f8b92bf21729b50cc104b344c747aa4da681d4b3c",
+    "old/3RB-A/aesopkoreanocean/fluency.npz": "2be0cb67847e476c903bf3ac7c1949e273e17ac0e6c5f4b943836ab6a32865dc",
+    "old/3RB-A/aesopkoreanocean/fluency.json": "d8ec6fd37a3384e58aad47f9a92353391709137de916219e6f0461c8a43b14fc",
+    "new/1G-S/speechocean/accuracy.npz": "5947bfbf0e325fd83480b79d25e1edc045aebabb17abbcc28aa9c944a03e6a1b",
+    "new/1G-S/speechocean/accuracy.json": "ff8b04c916a82a66f056bdad06a4be4df8824cdfe3060cafa301737a0fe2ab3a",
+    "new/1G-S/speechocean/fluency.npz": "b97e74b134af411737ddfc488abeb21a8ebfa085ad4c304e25df3ddee8b84e37",
+    "new/1G-S/speechocean/fluency.json": "735c032fc3801ef7bb049b5d6505b52e641ca5d0285340a64eefc4c3b7186b8e",
+    "new/1G-S/korean/accuracy.npz": "4e23711938da58a1caded87e1213368d20633be8121c661a33329ffd3f3b9d03",
+    "new/1G-S/korean/accuracy.json": "e66ce25952241c96239c8f14ed3e2528b603cfaa770ca0650f69f9968aa04750",
+    "new/1G-S/korean/fluency.npz": "d55661566613b1f30472fbd975534781528cbf03d0d8c6bc5ae68e0cf4d1810d",
+    "new/1G-S/korean/fluency.json": "a8111804c35d0293d038ae78f57f5090eb35cc447680b26bc6b1103b145419b4",
+    "new/1G-S/aesop/accuracy.npz": "784c540c6c6265b2657cb6aedf3768911dc88a29039350e41af1030aee4a32d5",
+    "new/1G-S/aesop/accuracy.json": "054686378490bda1e8261fb5b9847973477c7a79e82bc63e0e920f60db153b11",
+    "new/1G-S/aesop/fluency.npz": "9d1896785d51a956211ca1b25d6866c2af1d59c668271d04f627132bdf99ff24",
+    "new/1G-S/aesop/fluency.json": "d63c4191941e52b1cc9e381155995c900ba78902f14f54ca906df35e90d07f34",
+    "new/1G-S/koreanocean/accuracy.npz": "95820a93b368fda563cd00335375ca5d847db5ea71977ab9ff8ea301f920c389",
+    "new/1G-S/koreanocean/accuracy.json": "052b4ec49d5fcf031b0d037242f2e3c1cb6b932ad8e77078686e6f3fc413de12",
+    "new/1G-S/koreanocean/fluency.npz": "0c85e538b33d352e83653f0ff8e5b63d2ed4a860d7a0be036fda73852f3a8234",
+    "new/1G-S/koreanocean/fluency.json": "03745a8996a0a68c287f1198be08587f9da352d9f5e059f5a6656cfe36621ccb",
+    "new/1G-S/aesopocean/accuracy.npz": "b4e1d2008cacca9ffe2e3b01050de2e3c4acff5008322d0b893700a36b743cac",
+    "new/1G-S/aesopocean/accuracy.json": "1ffa9a2209252093cf273226f593f0dc17cdefd7e0bbce37c80c10b98b38a78c",
+    "new/1G-S/aesopocean/fluency.npz": "3ba3fa6a44ce2c7e4594beab529b0d1bb0346c841713eb6a24908402b347a538",
+    "new/1G-S/aesopocean/fluency.json": "f62e9c26c453932b66804b47ce103b3ed37f3ccb12e0c33d7c66d60780dfcfdd",
+    "new/1G-S/koreanaesop/accuracy.npz": "73b90442ccf480a3837dda446447780a9051fc10f407323bceb3480c61f56b25",
+    "new/1G-S/koreanaesop/accuracy.json": "4f3cf2a89283021ff1835e682168afbb48e42ce099036034988b11cc726c0546",
+    "new/1G-S/koreanaesop/fluency.npz": "5fdcd1fe735582fbdc4afad3be29d6863078c9f4e5668e6a6df0c27a089c4452",
+    "new/1G-S/koreanaesop/fluency.json": "fa607c43e4de38e8428c097c0c492c829d031c93f7c69391a26a8f240d6150ef",
+    "new/1G-S/aesopkoreanocean/accuracy.npz": "d8613d7ab3517f7a4163d3e4b8c822f2fc144fdcb6a31ee4c8f4a8d69ac2ee70",
+    "new/1G-S/aesopkoreanocean/accuracy.json": "fde20c0363995b03de403fc368f1ca3b31c306fbc2f2aab37f1cd5268b144c0d",
+    "new/1G-S/aesopkoreanocean/fluency.npz": "d1c7764f0d69c508ce4cc23210b6e52deaa0c82f5146447616e0b3c1108c2e6d",
+    "new/1G-S/aesopkoreanocean/fluency.json": "14fa56ef9d9e17ed41e2ff97b85a95186250fd48ae7304d051d60e3df0bd716d",
+    "new/1G-AMAE/speechocean/accuracy.npz": "5947bfbf0e325fd83480b79d25e1edc045aebabb17abbcc28aa9c944a03e6a1b",
+    "new/1G-AMAE/speechocean/accuracy.json": "a3952cc9b2e96eb6cba0c97474a556b7fd7b62dd9d201c73d22780c38a649d14",
+    "new/1G-AMAE/speechocean/fluency.npz": "b97e74b134af411737ddfc488abeb21a8ebfa085ad4c304e25df3ddee8b84e37",
+    "new/1G-AMAE/speechocean/fluency.json": "3286010b004086bb1cb0f03da4de8df6bb192f455c3f1435912d87b64ca46757",
+    "new/1G-AMAE/korean/accuracy.npz": "4e23711938da58a1caded87e1213368d20633be8121c661a33329ffd3f3b9d03",
+    "new/1G-AMAE/korean/accuracy.json": "e47eadebedf42dd50d92b5380e71dc6a01b29bc8f542876a966ddf66b419de17",
+    "new/1G-AMAE/korean/fluency.npz": "d55661566613b1f30472fbd975534781528cbf03d0d8c6bc5ae68e0cf4d1810d",
+    "new/1G-AMAE/korean/fluency.json": "d9f10b4eb9b1456d7104de31622bb2f97feee494f05fe2a872b01d3be398dbd1",
+    "new/1G-AMAE/aesop/accuracy.npz": "394a419a4803a47a7b31cbb201f974882d224fc8edc41b2b4fe8b54edb87444c",
+    "new/1G-AMAE/aesop/accuracy.json": "1c60277af13c6e3458ecb4eca62453c5b4f76db874a0ed4c94603247c566041b",
+    "new/1G-AMAE/aesop/fluency.npz": "445e15ad2b5ba80ef65b87155ec446206d258bc2a37314dee2f3021efde92dc3",
+    "new/1G-AMAE/aesop/fluency.json": "084b5f4e002de74c1a3fb65e5a3a8afdffe58e907710ad4f05eff4ab565280f9",
+    "new/1G-AMAE/koreanocean/accuracy.npz": "8d9db5459b770adaa36fead4a9bc645b03cfcb69624b789e555e57a355c49cd1",
+    "new/1G-AMAE/koreanocean/accuracy.json": "aeef6c40ee8a06e2cd85ce2c35851982c995da7c902c456db1add2b895ecdfe1",
+    "new/1G-AMAE/koreanocean/fluency.npz": "8cac8ac5bd7dee8cc1e2bafa8b4a9d259a3b6d572dad3f9a48cb468897fd18c4",
+    "new/1G-AMAE/koreanocean/fluency.json": "5eb382e708d9ab84b1a36f61848e2e8999beee31293216d43e4860550e5de6ab",
+    "new/1G-AMAE/aesopocean/accuracy.npz": "7f656da97ed5e79b34df5b4ab03040cf0fd5899a5875297de2dc760707c573d0",
+    "new/1G-AMAE/aesopocean/accuracy.json": "8680ef588475f25ee8cf0592f37cd0880a6d876039f6a430f46fb85864de5507",
+    "new/1G-AMAE/aesopocean/fluency.npz": "3ba3fa6a44ce2c7e4594beab529b0d1bb0346c841713eb6a24908402b347a538",
+    "new/1G-AMAE/aesopocean/fluency.json": "565ab7debcbaaf4b8001bd545865ac4222022e809d1c6d2a3e59d1e32b7c613a",
+    "new/1G-AMAE/koreanaesop/accuracy.npz": "73b90442ccf480a3837dda446447780a9051fc10f407323bceb3480c61f56b25",
+    "new/1G-AMAE/koreanaesop/accuracy.json": "cc5666fda1781d45b673b5621ff328dde8f9408865dbc8922a51f14095e69b8e",
+    "new/1G-AMAE/koreanaesop/fluency.npz": "5fdcd1fe735582fbdc4afad3be29d6863078c9f4e5668e6a6df0c27a089c4452",
+    "new/1G-AMAE/koreanaesop/fluency.json": "7093c2f891a05bb951dda79a6e12c7579458a1d89bcc47ccf0c891a3f70b7ae9",
+    "new/1G-AMAE/aesopkoreanocean/accuracy.npz": "79706929983963c56ef3cd1c30b94052ac7f81356b49d407460eb25b4123d94b",
+    "new/1G-AMAE/aesopkoreanocean/accuracy.json": "46489d84f2e8021ba3e314a9d9085afc4d96d76ce93a70770b3e18377d43148b",
+    "new/1G-AMAE/aesopkoreanocean/fluency.npz": "d7578f9836e0e4072682e095785c905b8d54f5c03145044df7ba3eab36701e5e",
+    "new/1G-AMAE/aesopkoreanocean/fluency.json": "30300eec661a0b827c8cf09eab8447c94f0bd8f845f5df0dfef7b9ddf969a926",
+    "new/5G-AMAE/speechocean/accuracy.npz": "5546301ce9ecc0764a86799ce6be05ed201c99b64fbfdb96b17d4b68f1603068",
+    "new/5G-AMAE/speechocean/accuracy.json": "d248b9caf1d3e539c4b56794a80b00ccd990939f6497dcbeaa6f4adaa0f0ad22",
+    "new/5G-AMAE/speechocean/fluency.npz": "d02721c8e337bc0ecae26d4ab8fbaef7f7d3a4db426f2ea6d7546bfe5876eef9",
+    "new/5G-AMAE/speechocean/fluency.json": "f468edf69113f0e80fec68b0b5fc091ff2c68807be188f44a357d8d820dd87bf",
+    "new/5G-AMAE/korean/accuracy.npz": "79b7f0941787348dc5f33893fc454629dfa19f3a18d4676ded909863ba4b99fe",
+    "new/5G-AMAE/korean/accuracy.json": "78cab620e189c1a6f09710e27a3b688aca348428c548d92029640f94e8b8eebb",
+    "new/5G-AMAE/korean/fluency.npz": "8414c4272a8d73b832de2128ed00f63c06dffa236679afb59bb84cda6c281b10",
+    "new/5G-AMAE/korean/fluency.json": "3310770e854e6cf7bfbc01ac4c2c38f3f837362901c1c05e383c27435881f17b",
+    "new/5G-AMAE/aesop/accuracy.npz": "4818370f2d6363940d07d9367aba91dbcb3c1ed8769067b2bcb4eaeff1ed6cf7",
+    "new/5G-AMAE/aesop/accuracy.json": "f76ca41f611f46f8f49fb5726ff857101a9fc66d27af42e260cc3a7d02068156",
+    "new/5G-AMAE/aesop/fluency.npz": "523888c99ddae73059a3fe8b4e2f92842e5a8acd233cf62a44832c508cd77d92",
+    "new/5G-AMAE/aesop/fluency.json": "8bcfed0e49a20cbd633444dbf906ae502dede63c1e85d64755892a6d0afcb582",
+    "new/5G-AMAE/koreanocean/accuracy.npz": "6377ad8d0ef1216d4626d41e6533a4d0b2287b96c7e504c35613f02f5f499366",
+    "new/5G-AMAE/koreanocean/accuracy.json": "6d9ca127a38fdeade166fa3a11418b431a9c4cb412f51ddf1ba74902f767235e",
+    "new/5G-AMAE/koreanocean/fluency.npz": "35984bfb2a4dab4fc77a4f4ea3dd7470caf859479bcec41a0877d0dd1f13288b",
+    "new/5G-AMAE/koreanocean/fluency.json": "1db09516c7bf1c88aefb2baf83643d14ef6e1aab7ff6a87c0f0b5b0e149dc012",
+    "new/5G-AMAE/aesopocean/accuracy.npz": "c12878e1a85df9d72e70464dd48ce2d90a9389e7a5265f0041810577aac4c94e",
+    "new/5G-AMAE/aesopocean/accuracy.json": "5d20a3d8a664f66258b77b231ace968f9a39b45166c7e2419885a2134e9113ba",
+    "new/5G-AMAE/aesopocean/fluency.npz": "d5efea038b756da1078f9f9fe053c644fb3399290bc5a0f536c75145343d6fe3",
+    "new/5G-AMAE/aesopocean/fluency.json": "d4a8c227f857e381712a24f7ff5858599d229ba279755021e9c7e5b0c3626abb",
+    "new/5G-AMAE/koreanaesop/accuracy.npz": "62dc4c7b50170d80f90d55b3c9b9b604221fdcc0d63c73b9101618f9ff6398fe",
+    "new/5G-AMAE/koreanaesop/accuracy.json": "7784c4f62f6b9bf17e674a09ffc56f432ef92ebf7c00adb9b7e2804ca0b19758",
+    "new/5G-AMAE/koreanaesop/fluency.npz": "ecdb6b38b26d99fda462c8634fd0696470126968dd415169789ec054c9b2c4db",
+    "new/5G-AMAE/koreanaesop/fluency.json": "c5cc76b17235ea610d371b8789474be9cb20249d876a7dc8937deef8065dabb2",
+    "new/5G-AMAE/aesopkoreanocean/accuracy.npz": "3c38da80b912f9d51d0ce1de2e57549c9d2fb9a2b2d2e2b7fc9ab71ddb31cd25",
+    "new/5G-AMAE/aesopkoreanocean/accuracy.json": "ac63278edf3cb2673f74ab26e343ce8e3361f39c65b1b6eaa0e488c0bb1f3c99",
+    "new/5G-AMAE/aesopkoreanocean/fluency.npz": "c92b1a93937c681504124ec231e97efe73dd90b60f9b1e7624e82ae226286048",
+    "new/5G-AMAE/aesopkoreanocean/fluency.json": "c650e151b0158447a9a222b50e9c3ca9710b1514b0715535cb6cb80be4ed9b56",
+    "new/3RB-C/speechocean/accuracy.npz": "5947bfbf0e325fd83480b79d25e1edc045aebabb17abbcc28aa9c944a03e6a1b",
+    "new/3RB-C/speechocean/accuracy.json": "ccadf4f14f4e239d7ccc2df061bec96ae05cac8d4d33ffc855f55acd2ef96229",
+    "new/3RB-C/speechocean/fluency.npz": "d02721c8e337bc0ecae26d4ab8fbaef7f7d3a4db426f2ea6d7546bfe5876eef9",
+    "new/3RB-C/speechocean/fluency.json": "ffba4cf7a5a820b8a6d8baa772e4e6250709f2d325f4429655a1bee14bdef527",
+    "new/3RB-C/korean/accuracy.npz": "2cf7daff9378bbc7e9908563ffcc8fbb7342d438798f2311527300be4d891b18",
+    "new/3RB-C/korean/accuracy.json": "9e16fa9b3dd2bd24c73186f201faab77d23e7354aa7f98351f58491f88561f15",
+    "new/3RB-C/korean/fluency.npz": "c152a5a8d43b437c6fdbb3427f7ea1140f96b1c08afe259c521853f1f5420b66",
+    "new/3RB-C/korean/fluency.json": "c01504822e2acf5cd3995b79f37315b4987acb917008d582c95b3ca0469675b0",
+    "new/3RB-C/aesop/accuracy.npz": "784c540c6c6265b2657cb6aedf3768911dc88a29039350e41af1030aee4a32d5",
+    "new/3RB-C/aesop/accuracy.json": "baa97c3e86bf8893cfb86ee16ff0848d3dfc9423d8dc4db53605c0cd5579e90c",
+    "new/3RB-C/aesop/fluency.npz": "0ef16e22f6e7865e0249f7abf0dd67b27ccaaf1a5cf43e5198ed71ba6fd356e4",
+    "new/3RB-C/aesop/fluency.json": "4127b661e53ec62872e0c08436ceef79f6704865824454c1bbb326b4048d83de",
+    "new/3RB-C/koreanocean/accuracy.npz": "5b56fdfa946ae3c7bda41674189807be6524bb7e92c0fafa9efe1eabee02f4c5",
+    "new/3RB-C/koreanocean/accuracy.json": "c3a3075d3a27b2768bf5ec32b06683ab17f09c1e0abd8a600fb7693aa5648d3d",
+    "new/3RB-C/koreanocean/fluency.npz": "b284fdb94545450121a6a8ace298b4f6b7f3a6c636e22c746873e25f203d886f",
+    "new/3RB-C/koreanocean/fluency.json": "886b6cce649e6afc09d9f51cdf1c3220b92fea7f00ed9316f6b63f5efda2bfda",
+    "new/3RB-C/aesopocean/accuracy.npz": "7b16f9d779c579d8a14d6e96628c2e2775f420190b8c87618170372043662967",
+    "new/3RB-C/aesopocean/accuracy.json": "239311aad94474187f167c2ecda7449f5311cf40aec91dd833eb1e6a1fe4f58b",
+    "new/3RB-C/aesopocean/fluency.npz": "49830d85fb8e31b50db39e84c26917649487aeb469a06e711a11e0cc2c0816e5",
+    "new/3RB-C/aesopocean/fluency.json": "8ad592a850a0a6861a692a98ddbdea40cca8a2bd1d55e4a052ba10d20c4fd4de",
+    "new/3RB-C/koreanaesop/accuracy.npz": "cf8993812aa331025d9e9debd39dcdcd4197acd7274bd03835b07859668ced3e",
+    "new/3RB-C/koreanaesop/accuracy.json": "ab6b6af72f1f6846779bf1c96b06f2206c8ddd63e369950a11dfd6e784f67871",
+    "new/3RB-C/koreanaesop/fluency.npz": "25005a4855fac37fb2454a326b6a2d9d041acbb8ab7195210ac421c323c15e48",
+    "new/3RB-C/koreanaesop/fluency.json": "4e4db1cac4ac6da68d1ce3788e4d0d2f2c116301d084adac8273e4bf4dbe4889",
+    "new/3RB-C/aesopkoreanocean/accuracy.npz": "41fd67d1950b34e0da2ae5b62e168204792771c0ae546bfdcead26d18e2a788b",
+    "new/3RB-C/aesopkoreanocean/accuracy.json": "51d3e27d89984b84625d8411927256a14f644a9ac07254dbc68b788b0efd4389",
+    "new/3RB-C/aesopkoreanocean/fluency.npz": "2fb113f907be4bfe502441a0f517ef32df3d425e72b4be634c731f100c68e19a",
+    "new/3RB-C/aesopkoreanocean/fluency.json": "da706f6812dd50a31042bc7c87ca395d2de6306c23032a703a9d11e4d3168696",
+    "new/3RB-A/speechocean/accuracy.npz": "7ac738547f89137e6cd1d8dcd370f08237c79e3e2c642573c19e4a7eae777948",
+    "new/3RB-A/speechocean/accuracy.json": "a2911440cb2c208fc66cfff8320c62b1dd8c94b57995a759f85200a3656509f4",
+    "new/3RB-A/speechocean/fluency.npz": "a01c4ad380dd6950638e2307c37718a9cc7a8c16234a45c960eed1de89707a58",
+    "new/3RB-A/speechocean/fluency.json": "707ba9712b05a6907bca68e0e0a71f90b5e8c8c83bcd8f61b2e3c1b26072375e",
+    "new/3RB-A/korean/accuracy.npz": "53dfd3c8b62d04e360fa86fda8a2bbbc66c046d91f901aca7955655a43414b72",
+    "new/3RB-A/korean/accuracy.json": "b3a448b0cde77ae4a1d763571f89e1a42fa8ff2185b8bdfdd9c192400de8706e",
+    "new/3RB-A/korean/fluency.npz": "8414c4272a8d73b832de2128ed00f63c06dffa236679afb59bb84cda6c281b10",
+    "new/3RB-A/korean/fluency.json": "3731992554b8346bb2c306dbfe2270b7993d0bcc722273b8cc2f1fe8b10a334c",
+    "new/3RB-A/aesop/accuracy.npz": "81ce23f6f9589e789495a31b24bfaa7d835f1acf75f7328e8e7ead9cce946114",
+    "new/3RB-A/aesop/accuracy.json": "e4bc998a6fcbd0f7fe41952e3b0f334d0cbb15dde9e6e1c7b8a516c931ff44d5",
+    "new/3RB-A/aesop/fluency.npz": "896f4164f5bd631d215c01a5d4d657dc90cb99a7bf32b679fc68aac66d980da9",
+    "new/3RB-A/aesop/fluency.json": "08124e3ea34e083c32667cb17e0f91184f056c522a6daf75ce8383cb6a934d29",
+    "new/3RB-A/koreanocean/accuracy.npz": "ad8432786086f676ad7c612d3e1678e0b9174348dbe5e56663b0243f0be864c2",
+    "new/3RB-A/koreanocean/accuracy.json": "5599910f9378c352b081e174dfa7cf649363db4edeaa116a5dbfd5825bb19fdd",
+    "new/3RB-A/koreanocean/fluency.npz": "5faf0f8db126a02d3d4d3c4d7340646777003b01e5530d6545abe338efa1a7e0",
+    "new/3RB-A/koreanocean/fluency.json": "6db50809af76024a98b28d931071c56672311ad72294593724a2654efcd71d40",
+    "new/3RB-A/aesopocean/accuracy.npz": "1020f703577ca069640228f518267fa32288f76274ae2a5e895f25a2bf01a581",
+    "new/3RB-A/aesopocean/accuracy.json": "9cdd492481d6b1f3bad33e22e6b56871a506f6f173ee87224f10a17af796901a",
+    "new/3RB-A/aesopocean/fluency.npz": "3ba3fa6a44ce2c7e4594beab529b0d1bb0346c841713eb6a24908402b347a538",
+    "new/3RB-A/aesopocean/fluency.json": "272edceba705ccabcdae94285f67de3de09a0cbf0bd493928b3e21321f58d9a9",
+    "new/3RB-A/koreanaesop/accuracy.npz": "a188569dbf03fa160c1d4be87259587a270d424a51bd256e359f2d3e9b7cba99",
+    "new/3RB-A/koreanaesop/accuracy.json": "26c5f30d0b446f6d28571e90cb29db31155ec972163447e841aede5258171b0f",
+    "new/3RB-A/koreanaesop/fluency.npz": "c3039c271827d986d2a4880d651455a860582d7f661f407894345340b0cbe3fd",
+    "new/3RB-A/koreanaesop/fluency.json": "27f02f8cb2778fa7a9dd98c57c358b900fcccd482c1d299f73dbf71b6376c1b6",
+    "new/3RB-A/aesopkoreanocean/accuracy.npz": "e2556957f443fea1a4c59509b2e56afe439519183444c85c17c493e38616b2de",
+    "new/3RB-A/aesopkoreanocean/accuracy.json": "03ef7ea0537240d0c7539a773e07b28d48d845ee5981d46637047e5661dad63f",
+    "new/3RB-A/aesopkoreanocean/fluency.npz": "9b77f0d887b9a1c298ccb13babe4c7e9d0a31703c8df7b3486151205f397c8e0",
+    "new/3RB-A/aesopkoreanocean/fluency.json": "87add647bfc99a0c04818b75872a3408f728c835992f1e1b6282b87943f28591"
+  },
+  "training_protocol_sha256": "81ed4a3c5482471195ef86a108f7d5eafc4ce21970e2fabc494528ddd0e8f9dd",
+  "private_used": false
+}

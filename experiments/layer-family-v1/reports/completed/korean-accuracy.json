@@ -1,0 +1,152 @@
+{
+  "files": {
+    "new/1G-S/korean/accuracy.npz": "4e23711938da58a1caded87e1213368d20633be8121c661a33329ffd3f3b9d03",
+    "new/1G-S/korean/accuracy.json": "e66ce25952241c96239c8f14ed3e2528b603cfaa770ca0650f69f9968aa04750",
+    "new/1G-AMAE/korean/accuracy.npz": "4e23711938da58a1caded87e1213368d20633be8121c661a33329ffd3f3b9d03",
+    "new/1G-AMAE/korean/accuracy.json": "e47eadebedf42dd50d92b5380e71dc6a01b29bc8f542876a966ddf66b419de17",
+    "new/5G-AMAE/korean/accuracy.npz": "79b7f0941787348dc5f33893fc454629dfa19f3a18d4676ded909863ba4b99fe",
+    "new/5G-AMAE/korean/accuracy.json": "78cab620e189c1a6f09710e27a3b688aca348428c548d92029640f94e8b8eebb",
+    "new/3RB-C/korean/accuracy.npz": "2cf7daff9378bbc7e9908563ffcc8fbb7342d438798f2311527300be4d891b18",
+    "new/3RB-C/korean/accuracy.json": "9e16fa9b3dd2bd24c73186f201faab77d23e7354aa7f98351f58491f88561f15",
+    "new/3RB-A/korean/accuracy.npz": "53dfd3c8b62d04e360fa86fda8a2bbbc66c046d91f901aca7955655a43414b72",
+    "new/3RB-A/korean/accuracy.json": "b3a448b0cde77ae4a1d763571f89e1a42fa8ff2185b8bdfdd9c192400de8706e"
+  },
+  "metrics": [
+    {
+      "family": "korean",
+      "method": "1G-S",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.7889252216290843,
+      "mae": 2.4433812675027267,
+      "n": 500
+    },
+    {
+      "family": "korean",
+      "method": "1G-S",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.7606896807531471,
+      "mae": 1.2076861627804045,
+      "n": 636
+    },
+    {
+      "family": "korean",
+      "method": "1G-S",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9619047619047619,
+      "mae": 1.3149421328063553,
+      "n": 36
+    },
+    {
+      "family": "korean",
+      "method": "1G-AMAE",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.7889252216290843,
+      "mae": 2.4433812675027267,
+      "n": 500
+    },
+    {
+      "family": "korean",
+      "method": "1G-AMAE",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.7606896807531471,
+      "mae": 1.2076861627804045,
+      "n": 636
+    },
+    {
+      "family": "korean",
+      "method": "1G-AMAE",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9619047619047619,
+      "mae": 1.3149421328063553,
+      "n": 36
+    },
+    {
+      "family": "korean",
+      "method": "5G-AMAE",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.786195598657216,
+      "mae": 2.561840557865749,
+      "n": 500
+    },
+    {
+      "family": "korean",
+      "method": "5G-AMAE",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.7568793480007208,
+      "mae": 1.2089554877246627,
+      "n": 636
+    },
+    {
+      "family": "korean",
+      "method": "5G-AMAE",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9590733590733591,
+      "mae": 1.4176626292578263,
+      "n": 36
+    },
+    {
+      "family": "korean",
+      "method": "3RB-C",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.7878988418237993,
+      "mae": 2.4081140747729264,
+      "n": 500
+    },
+    {
+      "family": "korean",
+      "method": "3RB-C",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.7612441571316394,
+      "mae": 1.2114637728003854,
+      "n": 636
+    },
+    {
+      "family": "korean",
+      "method": "3RB-C",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.964993564993565,
+      "mae": 1.2872358392440182,
+      "n": 36
+    },
+    {
+      "family": "korean",
+      "method": "3RB-A",
+      "construct": "accuracy",
+      "corpus": "speechocean",
+      "spearman": 0.7884631255574507,
+      "mae": 2.4863386577864546,
+      "n": 500
+    },
+    {
+      "family": "korean",
+      "method": "3RB-A",
+      "construct": "accuracy",
+      "corpus": "korean",
+      "spearman": 0.7599211117993141,
+      "mae": 1.206327591682331,
+      "n": 636
+    },
+    {
+      "family": "korean",
+      "method": "3RB-A",
+      "construct": "accuracy",
+      "corpus": "aesop",
+      "spearman": 0.9611325611325612,
+      "mae": 1.3521441099539735,
+      "n": 36
+    }
+  ],
+  "seconds": 4.8635613009973895
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "speechocean",
+  "selection": "3RB-A",
+  "model_version": "layer-options-v1-new-3RB-A-speechocean",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "7ac738547f89137e6cd1d8dcd370f08237c79e3e2c642573c19e4a7eae777948",
+    "accuracy.json": "8607973b3ecf758698bcaf9b487806c55099a91f1a67e6eff61c8820bfcc374f",
+    "fluency.npz": "a01c4ad380dd6950638e2307c37718a9cc7a8c16234a45c960eed1de89707a58",
+    "fluency.json": "3355753d99c235a3a58565a639de8babaf9a1c195113307a457fa7d804feea2f",
+    "prosody.npz": "886781a631969a4f2742f97353925c042fffc6b5fc4017a1fac63f6d4b38a40b",
+    "prosody.json": "19cef7398a02fb418aaf17fc26e171966f054ea973bff499ca2217912dd0c686"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "speechocean",
+      "method": "3RB-A",
+      "layers": "intermediate"
+    },
+    "fluency": {
+      "family": "speechocean",
+      "method": "3RB-A",
+      "layers": "intermediate"
+    },
+    "prosody": {
+      "family": "speechocean",
+      "method": "3RB-A",
+      "layers": "final"
+    }
+  }
+}

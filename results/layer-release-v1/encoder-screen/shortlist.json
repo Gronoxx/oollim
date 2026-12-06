@@ -1,0 +1,598 @@
+{
+  "selection_uses": "training speakers only",
+  "layers": {
+    "xlsr": {
+      "accuracy": "block16",
+      "fluency": "block16",
+      "prosody": "block16"
+    },
+    "xeus": {
+      "accuracy": "block19",
+      "fluency": "block17",
+      "prosody": "block17"
+    },
+    "phoneticxeus": {
+      "accuracy": "block17",
+      "fluency": "block17",
+      "prosody": "block15"
+    }
+  },
+  "scores": [
+    {
+      "encoder": "xlsr",
+      "construct": "accuracy",
+      "layer": "baseline",
+      "alpha": 1.0,
+      "spearman": 0.5915953312165159,
+      "mae": 0.9063765002452456
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "accuracy",
+      "layer": "block8",
+      "alpha": 10.0,
+      "spearman": 0.5643729767392505,
+      "mae": 0.91063484273395
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "accuracy",
+      "layer": "block12",
+      "alpha": 10.0,
+      "spearman": 0.626785266609699,
+      "mae": 0.8792781760793907
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "accuracy",
+      "layer": "block14",
+      "alpha": 10.0,
+      "spearman": 0.6387814056167581,
+      "mae": 0.8645791795381504
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "accuracy",
+      "layer": "block16",
+      "alpha": 10.0,
+      "spearman": 0.652679323895029,
+      "mae": 0.8539052971157224
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "accuracy",
+      "layer": "block19",
+      "alpha": 10.0,
+      "spearman": 0.606069886615094,
+      "mae": 0.8929366332125994
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "accuracy",
+      "layer": "block22",
+      "alpha": 1.0,
+      "spearman": 0.5912667459589153,
+      "mae": 0.9078325619507094
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "accuracy",
+      "layer": "block24",
+      "alpha": 1.0,
+      "spearman": 0.5915953312165159,
+      "mae": 0.9063765002452456
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "fluency",
+      "layer": "baseline",
+      "alpha": 1.0,
+      "spearman": 0.7152712986227784,
+      "mae": 0.7169033640864176
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "fluency",
+      "layer": "block8",
+      "alpha": 10.0,
+      "spearman": 0.7066911693346859,
+      "mae": 0.7214511732807614
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "fluency",
+      "layer": "block12",
+      "alpha": 10.0,
+      "spearman": 0.7452163125643599,
+      "mae": 0.6841622772797091
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "fluency",
+      "layer": "block14",
+      "alpha": 10.0,
+      "spearman": 0.7510045694788857,
+      "mae": 0.6773995025719839
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "fluency",
+      "layer": "block16",
+      "alpha": 10.0,
+      "spearman": 0.7640484954193946,
+      "mae": 0.6657650175470816
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "fluency",
+      "layer": "block19",
+      "alpha": 10.0,
+      "spearman": 0.7315324420725918,
+      "mae": 0.7090457463943989
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "fluency",
+      "layer": "block22",
+      "alpha": 1.0,
+      "spearman": 0.7207533299598358,
+      "mae": 0.7099203829635922
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "fluency",
+      "layer": "block24",
+      "alpha": 1.0,
+      "spearman": 0.7152712986227784,
+      "mae": 0.7169033640864176
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "prosody",
+      "layer": "baseline",
+      "alpha": 1.0,
+      "spearman": 0.7223506932555074,
+      "mae": 0.6944238069978086
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "prosody",
+      "layer": "block8",
+      "alpha": 1.0,
+      "spearman": 0.7167182507107629,
+      "mae": 0.6947367756063182
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "prosody",
+      "layer": "block12",
+      "alpha": 10.0,
+      "spearman": 0.7503351718348504,
+      "mae": 0.6620938762573019
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "prosody",
+      "layer": "block14",
+      "alpha": 10.0,
+      "spearman": 0.7544790897561963,
+      "mae": 0.6602585965957138
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "prosody",
+      "layer": "block16",
+      "alpha": 10.0,
+      "spearman": 0.767672943505482,
+      "mae": 0.6428055406167461
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "prosody",
+      "layer": "block19",
+      "alpha": 1.0,
+      "spearman": 0.7468854439554856,
+      "mae": 0.6660763074355197
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "prosody",
+      "layer": "block22",
+      "alpha": 1.0,
+      "spearman": 0.7274888462086814,
+      "mae": 0.683546907572075
+    },
+    {
+      "encoder": "xlsr",
+      "construct": "prosody",
+      "layer": "block24",
+      "alpha": 1.0,
+      "spearman": 0.7223506932555074,
+      "mae": 0.6944238069978086
+    },
+    {
+      "encoder": "xeus",
+      "construct": "accuracy",
+      "layer": "baseline",
+      "alpha": 10.0,
+      "spearman": 0.6774911967197328,
+      "mae": 0.8313082739123825
+    },
+    {
+      "encoder": "xeus",
+      "construct": "accuracy",
+      "layer": "block6",
+      "alpha": 1.0,
+      "spearman": 0.5294207123813625,
+      "mae": 0.9571309570522762
+    },
+    {
+      "encoder": "xeus",
+      "construct": "accuracy",
+      "layer": "block10",
+      "alpha": 10.0,
+      "spearman": 0.5830127993020741,
+      "mae": 0.9060424607080365
+    },
+    {
+      "encoder": "xeus",
+      "construct": "accuracy",
+      "layer": "block11",
+      "alpha": 10.0,
+      "spearman": 0.6178279469879194,
+      "mae": 0.8800530020096072
+    },
+    {
+      "encoder": "xeus",
+      "construct": "accuracy",
+      "layer": "block13",
+      "alpha": 10.0,
+      "spearman": 0.6317972799430858,
+      "mae": 0.8642360276127604
+    },
+    {
+      "encoder": "xeus",
+      "construct": "accuracy",
+      "layer": "block15",
+      "alpha": 10.0,
+      "spearman": 0.6480964037699226,
+      "mae": 0.8506230704626514
+    },
+    {
+      "encoder": "xeus",
+      "construct": "accuracy",
+      "layer": "block17",
+      "alpha": 10.0,
+      "spearman": 0.6732858880105272,
+      "mae": 0.8326756792513509
+    },
+    {
+      "encoder": "xeus",
+      "construct": "accuracy",
+      "layer": "block19",
+      "alpha": 10.0,
+      "spearman": 0.6774911967197328,
+      "mae": 0.8313082739123825
+    },
+    {
+      "encoder": "xeus",
+      "construct": "fluency",
+      "layer": "baseline",
+      "alpha": 10.0,
+      "spearman": 0.7830564390271908,
+      "mae": 0.6443631904596524
+    },
+    {
+      "encoder": "xeus",
+      "construct": "fluency",
+      "layer": "block6",
+      "alpha": 1.0,
+      "spearman": 0.6756961346640381,
+      "mae": 0.7676068699778537
+    },
+    {
+      "encoder": "xeus",
+      "construct": "fluency",
+      "layer": "block10",
+      "alpha": 10.0,
+      "spearman": 0.7100517737689996,
+      "mae": 0.7339334107225554
+    },
+    {
+      "encoder": "xeus",
+      "construct": "fluency",
+      "layer": "block11",
+      "alpha": 10.0,
+      "spearman": 0.7398912003393887,
+      "mae": 0.7057171045895565
+    },
+    {
+      "encoder": "xeus",
+      "construct": "fluency",
+      "layer": "block13",
+      "alpha": 1.0,
+      "spearman": 0.7660332058771139,
+      "mae": 0.6677760812467409
+    },
+    {
+      "encoder": "xeus",
+      "construct": "fluency",
+      "layer": "block15",
+      "alpha": 10.0,
+      "spearman": 0.7769057619817522,
+      "mae": 0.6530723561475121
+    },
+    {
+      "encoder": "xeus",
+      "construct": "fluency",
+      "layer": "block17",
+      "alpha": 10.0,
+      "spearman": 0.7854618549442091,
+      "mae": 0.641230232237754
+    },
+    {
+      "encoder": "xeus",
+      "construct": "fluency",
+      "layer": "block19",
+      "alpha": 10.0,
+      "spearman": 0.7830564390271908,
+      "mae": 0.6443631904596524
+    },
+    {
+      "encoder": "xeus",
+      "construct": "prosody",
+      "layer": "baseline",
+      "alpha": 10.0,
+      "spearman": 0.7764012350988071,
+      "mae": 0.6326129468691483
+    },
+    {
+      "encoder": "xeus",
+      "construct": "prosody",
+      "layer": "block6",
+      "alpha": 1.0,
+      "spearman": 0.6788698605325942,
+      "mae": 0.7239608136108179
+    },
+    {
+      "encoder": "xeus",
+      "construct": "prosody",
+      "layer": "block10",
+      "alpha": 1.0,
+      "spearman": 0.7114426097960763,
+      "mae": 0.699517393431787
+    },
+    {
+      "encoder": "xeus",
+      "construct": "prosody",
+      "layer": "block11",
+      "alpha": 1.0,
+      "spearman": 0.743589822951438,
+      "mae": 0.6672971577146759
+    },
+    {
+      "encoder": "xeus",
+      "construct": "prosody",
+      "layer": "block13",
+      "alpha": 10.0,
+      "spearman": 0.7586530791014047,
+      "mae": 0.6551449702862401
+    },
+    {
+      "encoder": "xeus",
+      "construct": "prosody",
+      "layer": "block15",
+      "alpha": 10.0,
+      "spearman": 0.7720569284452193,
+      "mae": 0.638368764438177
+    },
+    {
+      "encoder": "xeus",
+      "construct": "prosody",
+      "layer": "block17",
+      "alpha": 10.0,
+      "spearman": 0.7777440815878157,
+      "mae": 0.6327555512201278
+    },
+    {
+      "encoder": "xeus",
+      "construct": "prosody",
+      "layer": "block19",
+      "alpha": 10.0,
+      "spearman": 0.7764012350988071,
+      "mae": 0.6326129468691483
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "accuracy",
+      "layer": "baseline",
+      "alpha": 1.0,
+      "spearman": 0.652702313935475,
+      "mae": 0.8550423187052227
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "accuracy",
+      "layer": "block6",
+      "alpha": 10.0,
+      "spearman": 0.590198221037869,
+      "mae": 0.8723173778420478
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "accuracy",
+      "layer": "block10",
+      "alpha": 10.0,
+      "spearman": 0.631508902368978,
+      "mae": 0.8492285520437611
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "accuracy",
+      "layer": "block11",
+      "alpha": 100.0,
+      "spearman": 0.6436291800329085,
+      "mae": 0.925352061958244
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "accuracy",
+      "layer": "block13",
+      "alpha": 10.0,
+      "spearman": 0.6318196742312044,
+      "mae": 0.8563255823154293
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "accuracy",
+      "layer": "block15",
+      "alpha": 10.0,
+      "spearman": 0.6472808416386681,
+      "mae": 0.8512714990242861
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "accuracy",
+      "layer": "block17",
+      "alpha": 10.0,
+      "spearman": 0.6558760547537483,
+      "mae": 0.8468253102160929
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "accuracy",
+      "layer": "block19",
+      "alpha": 10.0,
+      "spearman": 0.6501782462497011,
+      "mae": 0.8700711061123004
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "fluency",
+      "layer": "baseline",
+      "alpha": 1.0,
+      "spearman": 0.7855419103059117,
+      "mae": 0.6338875470752505
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "fluency",
+      "layer": "block6",
+      "alpha": 10.0,
+      "spearman": 0.7260290749046397,
+      "mae": 0.6925192652409938
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "fluency",
+      "layer": "block10",
+      "alpha": 10.0,
+      "spearman": 0.7564029962829232,
+      "mae": 0.664033553340568
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "fluency",
+      "layer": "block11",
+      "alpha": 10.0,
+      "spearman": 0.7650297765765167,
+      "mae": 0.6552043649022822
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "fluency",
+      "layer": "block13",
+      "alpha": 10.0,
+      "spearman": 0.7662615662787539,
+      "mae": 0.6562228841134851
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "fluency",
+      "layer": "block15",
+      "alpha": 1.0,
+      "spearman": 0.7846396984439293,
+      "mae": 0.6391542600410798
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "fluency",
+      "layer": "block17",
+      "alpha": 1.0,
+      "spearman": 0.7847472243173258,
+      "mae": 0.6357672550873911
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "fluency",
+      "layer": "block19",
+      "alpha": 1.0,
+      "spearman": 0.7840732628528798,
+      "mae": 0.6351220685720818
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "prosody",
+      "layer": "baseline",
+      "alpha": 1.0,
+      "spearman": 0.763550332664371,
+      "mae": 0.6413241635210732
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "prosody",
+      "layer": "block6",
+      "alpha": 1.0,
+      "spearman": 0.7200759094247314,
+      "mae": 0.6677250957623911
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "prosody",
+      "layer": "block10",
+      "alpha": 10.0,
+      "spearman": 0.7511646892801038,
+      "mae": 0.6500772631942854
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "prosody",
+      "layer": "block11",
+      "alpha": 10.0,
+      "spearman": 0.764492723779081,
+      "mae": 0.63793711440667
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "prosody",
+      "layer": "block13",
+      "alpha": 10.0,
+      "spearman": 0.7630986865702751,
+      "mae": 0.6447397692926335
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "prosody",
+      "layer": "block15",
+      "alpha": 1.0,
+      "spearman": 0.7774669112246632,
+      "mae": 0.6291750698401268
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "prosody",
+      "layer": "block17",
+      "alpha": 1.0,
+      "spearman": 0.775226829872646,
+      "mae": 0.633530689218664
+    },
+    {
+      "encoder": "phoneticxeus",
+      "construct": "prosody",
+      "layer": "block19",
+      "alpha": 1.0,
+      "spearman": 0.7618820292964772,
+      "mae": 0.6417129096897184
+    }
+  ]
+}

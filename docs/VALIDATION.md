@@ -1,5 +1,7 @@
 # Release verification
 
+For version 0.5.0, see [current validation](VALIDATION-0.5.0.md). The dated records below document earlier releases and their original defaults.
+
 ## Checked locally
 
 Current local test run: **22 passed** (3.17 seconds), fresh Python 3.11 ARM64 environment. Source syntax compilation and a targeted credential/private-path scan also passed.

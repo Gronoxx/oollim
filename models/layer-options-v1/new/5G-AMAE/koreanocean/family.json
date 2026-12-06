@@ -1,0 +1,39 @@
+{
+  "schema_version": "oollim-family-v2",
+  "feature_protocol": "pinned-layers-v1",
+  "family": "koreanocean",
+  "selection": "5G-AMAE",
+  "model_version": "layer-options-v1-new-5G-AMAE-koreanocean",
+  "heads": {
+    "accuracy": "accuracy.npz",
+    "fluency": "fluency.npz",
+    "prosody": "prosody.npz"
+  },
+  "files": {
+    "accuracy.npz": "6377ad8d0ef1216d4626d41e6533a4d0b2287b96c7e504c35613f02f5f499366",
+    "accuracy.json": "9baa9a915b915b501dffa9ad9a1746b18ae1959c7ac9452dce8e0f6b830ab724",
+    "fluency.npz": "35984bfb2a4dab4fc77a4f4ea3dd7470caf859479bcec41a0877d0dd1f13288b",
+    "fluency.json": "2c2eb27b7e1a529d2544ea61af0e2c813fa817a2e22c23a2ae8daab5c648bef0",
+    "prosody.npz": "fb1ea2b78a76f00182b8c424f3c8f753c43e84ce39248a99fd5364900246a037",
+    "prosody.json": "ad0aa96ccb8cf87087f8741f33b66c17566f8805b66515ebf661b8b1f3cb6ff0"
+  },
+  "reference_required": true,
+  "max_duration_seconds": 120,
+  "construct_sources": {
+    "accuracy": {
+      "family": "koreanocean",
+      "method": "5G-AMAE",
+      "layers": "intermediate"
+    },
+    "fluency": {
+      "family": "koreanocean",
+      "method": "5G-AMAE",
+      "layers": "intermediate"
+    },
+    "prosody": {
+      "family": "koreanocean",
+      "method": "5G-AMAE",
+      "layers": "final"
+    }
+  }
+}

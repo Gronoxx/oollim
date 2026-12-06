@@ -56,18 +56,36 @@ def main(argv=None, event_callback=None, cancel_event=None):
  p=argparse.ArgumentParser(description='oollim: local whole-utterance pronunciation scoring')
  source=p.add_mutually_exclusive_group();source.add_argument('--audio',type=Path);source.add_argument('--folder',type=Path)
  p.add_argument('--transcript',type=Path,help='Common reference text; otherwise use a .txt beside each audio file')
- p.add_argument('--family',choices=FAMILIES,default='speechocean');p.add_argument('--verify-install',action='store_true');p.add_argument('--recursive',action='store_true');p.add_argument('--model',type=Path,default=None)
+ p.add_argument('--family',choices=FAMILIES,default=None);p.add_argument('--verify-install',action='store_true');p.add_argument('--recursive',action='store_true');p.add_argument('--model',type=Path,default=None)
  p.add_argument('--output',type=Path,default=Path('scores.csv'));p.add_argument('--threads',type=int,default=4);p.add_argument('--timeout',type=float,default=3600)
  p.add_argument('--retry-failed',action='store_true');p.add_argument('--no-live',action='store_true');p.add_argument('--doctor',action='store_true');p.add_argument('--runtime-only',action='store_true');p.add_argument('--download-models',action='store_true')
- p.add_argument('--selection',choices=tuple(SELECTIONS),default=DEFAULT_SELECTION,help='Public-development tuning rule; default: matched Spearman. --model overrides both selectors.')
+ p.add_argument('--selection',choices=tuple(SELECTIONS),default=None,help='Legacy public-development tuning rule; explicit --family defaults to matched Spearman. With no selectors, use current leaders.')
+ from .profiles import METHODS, LAYER_LABELS, CURRENT_LEADERS, construct_bundle_path
+ for construct in ('accuracy','fluency','prosody'):
+  p.add_argument('--'+construct+'-family',choices=FAMILIES,help='Override the current leader family for this construct.')
+  p.add_argument('--'+construct+'-method',choices=METHODS,help='Override the ridge method for this construct.')
+  p.add_argument('--'+construct+'-layers',choices=tuple('final' if key=='old' else 'intermediate' for key in LAYER_LABELS[construct]),help='Select final layers or the trained intermediate-layer configuration and its associated NN grouping.')
+  p.add_argument('--'+construct+'-model',type=Path,help='Use this family.json for the '+construct+' head; supply all three construct models.')
  p.add_argument('--granular',action='store_true',help='Experimental sentence construct scores and word phone-support scores')
  a=p.parse_args(argv)
  if a.verify_install:
   if not a.audio or not a.transcript:p.error('--verify-install requires --audio and --transcript')
   from .acceptance import main as verify
   return verify(['--audio',str(a.audio),'--transcript',str(a.transcript)])
- custom_model=a.model is not None
- a.model=a.model or bundle_path(a.family,a.selection)
+ custom_sources={name:getattr(a,name+'_model') for name in ('accuracy','fluency','prosody')}
+ named_options=any(getattr(a,name+'_'+field) is not None for name in CURRENT_LEADERS for field in ('family','method','layers'))
+ if named_options:
+  if any(custom_sources.values()) or a.model or a.family or a.selection:p.error('Per-construct flags cannot be combined with model paths or global --family/--selection.')
+  for name,defaults in CURRENT_LEADERS.items():
+   values=[getattr(a,name+'_'+field) or default for field,default in zip(('family','method','layers'),defaults)]
+   values[2]={'final':'old','intermediate':'new'}.get(values[2],values[2])
+   custom_sources[name]=construct_bundle_path(name,*values)
+ if any(custom_sources.values()) and not all(custom_sources.values()):p.error('Supply all three: --accuracy-model, --fluency-model, and --prosody-model.')
+ if any(custom_sources.values()) and (a.model or a.family or a.selection):p.error('Per-construct models cannot be combined with --model, --family, or --selection.')
+ custom_model=a.model is not None or any(custom_sources.values())
+ from .profiles import current_leaders_path
+ a.model=a.model or (bundle_path(a.family or 'speechocean',a.selection or DEFAULT_SELECTION) if a.family or a.selection else current_leaders_path())
+ model_temp=None
  try:
   from .common import platform_check
   platform_check()
@@ -76,6 +94,10 @@ def main(argv=None, event_callback=None, cancel_event=None):
    from .assets import setup
    setup();return 0
   from .engine import runtime_check,verify_resources,load_bundle
+  if all(custom_sources.values()):
+   from .profiles import compose_profile
+   model_temp=tempfile.TemporaryDirectory(prefix='oollim-profile-')
+   a.model=compose_profile(custom_sources,model_temp.name)
   if a.doctor:
    print(json.dumps(runtime_check(),indent=2))
    if not a.runtime_only:verify_resources();load_bundle(a.model)
@@ -109,7 +131,7 @@ def main(argv=None, event_callback=None, cancel_event=None):
    if set(records)-{str(f) for f in files}:raise OollimError('E_RESUME_INPUT','This output contains recordings outside the selected input set.','Use a new output path for a different folder or recording selection.')
    save(output,records)  # Rebuild CSV if the previous run stopped between atomic writes.
    logs=output.parent/(output.stem+'_logs');logs.mkdir(exist_ok=True)
-   view=dict(mode='Batch' if a.folder else 'Single file',current='',family=a.model.parent.name if custom_model else f'{a.family} / {a.selection}',threads=a.threads,done=0,failed=0,skipped=0,processed=0,total=len(files),stages=[],scores={},activity=[],output=str(output))
+   view=dict(mode='Batch' if a.folder else 'Single file',current='',family='Custom per-construct profile' if all(custom_sources.values()) else a.model.parent.name if custom_model else f'{a.family or "speechocean"} / {a.selection or DEFAULT_SELECTION}' if a.family or a.selection else 'Current leaders',threads=a.threads,done=0,failed=0,skipped=0,processed=0,total=len(files),stages=[],scores={},activity=[],output=str(output))
    with _Live(Live,console,a.no_live) as live:
     def publish():
      if event_callback:event_callback(view)
@@ -175,6 +197,8 @@ def main(argv=None, event_callback=None, cancel_event=None):
  except Exception as exc:
   if event_callback:event_callback({'error':{'message':str(exc)}})
   print(str(exc),file=sys.stderr);return 1
+ finally:
+  if model_temp:model_temp.cleanup()
 
 class _Live:
  def __init__(self,cls,console,disabled):self.live=None if disabled or not console.is_terminal else cls(console=console,auto_refresh=False)

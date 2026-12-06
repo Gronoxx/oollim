@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "public_recording": "000010011",
+  "configurations": 70,
+  "scores": 140,
+  "max_live_cached_error_0_100": 6.0610726961840555e-05,
+  "selected_v3_coefficient_max_difference": {
+    "accuracy": 0.0,
+    "fluency": 0.0
+  },
+  "csv_rows": 70,
+  "authentication_checked": true,
+  "inputs_removed": true,
+  "bundle_sha256": "af03f07434f4c83659ab8fa27d87a42146f2ca9132ef0e36a30c47ad13516d77",
+  "smoke_jobs_deleted": true,
+  "client_resume_verified": true,
+  "local_statistics_export_verified": true,
+  "local_regression_tests": 17
+}

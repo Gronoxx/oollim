@@ -1,0 +1,50 @@
+[
+  {
+    "construct": "accuracy",
+    "family": "koreanocean",
+    "corpus": "speechocean",
+    "spearman": 0.8188943143930814,
+    "mae": 0.8207800308970591,
+    "n": 500
+  },
+  {
+    "construct": "accuracy",
+    "family": "koreanocean",
+    "corpus": "korean",
+    "spearman": 0.7612472051332088,
+    "mae": 1.2637286818612947,
+    "n": 636
+  },
+  {
+    "construct": "accuracy",
+    "family": "koreanocean",
+    "corpus": "aesop",
+    "spearman": 0.9644787644787646,
+    "mae": 1.6794245217605572,
+    "n": 36
+  },
+  {
+    "construct": "fluency",
+    "family": "aesopocean",
+    "corpus": "speechocean",
+    "spearman": 0.8866364846098094,
+    "mae": 0.5998983960373286,
+    "n": 500
+  },
+  {
+    "construct": "fluency",
+    "family": "aesopocean",
+    "corpus": "korean",
+    "spearman": 0.7530721022981148,
+    "mae": 1.398887047727549,
+    "n": 636
+  },
+  {
+    "construct": "fluency",
+    "family": "aesopocean",
+    "corpus": "aesop",
+    "spearman": 0.9636305616588738,
+    "mae": 0.45681113605286555,
+    "n": 36
+  }
+]

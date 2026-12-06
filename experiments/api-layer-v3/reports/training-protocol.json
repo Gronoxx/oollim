@@ -1,0 +1,7 @@
+{
+  "version": "layer-leaders-v3",
+  "source": "4f89bcdbcb1cf2036505279a5a8328615ede2a67f76b010b96a9a1d3709bce68",
+  "family_cache_protocol": "5daf324ee673d4c699121f7cf5e73eec0ccff0dab5862578390582992b6081b8",
+  "selection": "same included-corpus development Spearman recipe as v2; accuracy1G-S; fluency3RB-C",
+  "private_used": false
+}

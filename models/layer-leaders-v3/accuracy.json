@@ -1,0 +1,19 @@
+{
+  "version": "layer-leaders-v3",
+  "construct": "accuracy",
+  "family": "koreanocean",
+  "selection": "spearman",
+  "blocks": [
+    "xeus:baseline",
+    "xlsr:block16",
+    "phoneticxeus:block17",
+    "ipa"
+  ],
+  "selected": {
+    "alpha": 10.0,
+    "ratio": 1,
+    "spearman": 0.7900707597631451,
+    "mae": 1.0422543563791768
+  },
+  "checkpoint_sha256": "95820a93b368fda563cd00335375ca5d847db5ea71977ab9ff8ea301f920c389"
+}

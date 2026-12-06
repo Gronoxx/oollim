@@ -1,0 +1,99 @@
+{
+  "unauthorized_rejected": true,
+  "health": {
+    "schema_version": "oollim-utterance-assessment-v1",
+    "status": "ready",
+    "profile": "layer-leaders-v3",
+    "queue_depth": 0,
+    "max_audio_bytes": 419430400,
+    "max_duration_seconds": 120
+  },
+  "old_profile_rejected": true,
+  "idempotency_conflict_rejected": true,
+  "completed": true,
+  "one_csv_row": true,
+  "inputs_removed": true,
+  "result": {
+    "schema_version": "oollim-utterance-assessment-v1",
+    "provider": "oollim",
+    "profile": "layer-leaders-v3",
+    "state": "completed",
+    "granularity": "utterance",
+    "segmentation": "none",
+    "duration_seconds": 2.58,
+    "utterance": {
+      "accuracy_raw_score": 78.34221209953877,
+      "accuracy_score": 78.34221209953877,
+      "accuracy_clipped": false,
+      "fluency_raw_score": 84.18118614679213,
+      "fluency_score": 84.18118614679213,
+      "fluency_clipped": false,
+      "prosody_raw_score": 75.20553847769082,
+      "prosody_score": 75.20553847769082,
+      "prosody_clipped": false
+    },
+    "models": {
+      "accuracy": {
+        "version": "layer-leaders-v3",
+        "construct": "accuracy",
+        "family": "koreanocean",
+        "selection": "spearman",
+        "blocks": [
+          "xeus:baseline",
+          "xlsr:block16",
+          "phoneticxeus:block17",
+          "ipa"
+        ],
+        "selected": {
+          "alpha": 10.0,
+          "ratio": 1,
+          "spearman": 0.7900707597631451,
+          "mae": 1.0422543563791768
+        },
+        "checkpoint_sha256": "95820a93b368fda563cd00335375ca5d847db5ea71977ab9ff8ea301f920c389",
+        "model_version": "layer-leaders-v3-accuracy"
+      },
+      "fluency": {
+        "version": "layer-leaders-v3",
+        "construct": "fluency",
+        "family": "aesopocean",
+        "selection": "banded_3ratio_spearman",
+        "blocks": [
+          "xeus:block17",
+          "xlsr:block16"
+        ],
+        "selected": {
+          "alpha": 2.371373705661655,
+          "ratio": 1,
+          "spearman": 0.9251335231343416,
+          "mae": 0.5283547660450971
+        },
+        "checkpoint_sha256": "49830d85fb8e31b50db39e84c26917649487aeb469a06e711a11e0cc2c0816e5",
+        "model_version": "layer-leaders-v3-fluency"
+      },
+      "prosody": {
+        "family": "koreanocean",
+        "selection": "historical_grid_damae",
+        "model_version": "tuning-rule-v1-historical_grid_damae__koreanocean",
+        "checkpoint_sha256": "fb1ea2b78a76f00182b8c424f3c8f753c43e84ce39248a99fd5364900246a037",
+        "blocks": [
+          "xeus:baseline",
+          "xlsr:baseline"
+        ]
+      }
+    },
+    "score_scale": {
+      "minimum": 0,
+      "maximum": 100,
+      "display": "clipped to 0..100",
+      "raw": "unclipped ridge prediction multiplied by 10"
+    },
+    "method": "whole_supplied_audio_with_supplied_reference",
+    "warnings": [
+      "Raw ridge predictions can exceed the display range.",
+      "No sentence splitting or word scores.",
+      "This layer profile has public-development validation; prior private evaluation results do not transfer automatically."
+    ]
+  },
+  "delete_confirmed": true
+}

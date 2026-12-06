@@ -1,0 +1,32 @@
+{
+  "version": "0.4.1",
+  "public_fixture_seconds": 8.21,
+  "heads_compared_per_input": 126,
+  "checksum_only_scores_exact": true,
+  "short_max_score_difference": 6.617550751819579e-07,
+  "stress_seconds": 120,
+  "stress_description": "Repeated public speech fixture; numerical stress test, not an accuracy evaluation",
+  "stress_max_score_difference": 1.3070305126205994e-05,
+  "sdpa_calls_per_input": 38,
+  "acceptance_max_score_difference": 0.0001,
+  "score_scale": "0\u201310",
+  "app_focused_tests_passed": 57,
+  "mac_gui": "Offscreen Qt controller, real public audio, sentence/word scoring and PDF export passed",
+  "private_data_used": false,
+  "timing_claim": "No speed benchmark: runs were not controlled for concurrent load.",
+  "full_repository_tests_passed": 89,
+  "windows_checksum_reuse": true,
+  "windows_checksum_policy": "Inference-scoped read handles deny write/delete sharing; cache discarded on scope exit; full rehash outside inference.",
+  "windows_cache_probe": "Passed reuse, normal-reader compatibility, blocked mutation/replacement, release and invalidation, exception/nested cleanup, installer rename, 128-handle bound",
+  "windows": {
+    "platform": "Windows Server 2022 amd64",
+    "installer": "NSIS; fresh version and dependency/model setup passed",
+    "gui": "Native windows Qt platform in active desktop; controller-driven public audio, sentence/word scores and PDF export passed; file-picker clicks not manually tested",
+    "heads_compared": 126,
+    "max_score_difference": 1.6015832939864083e-06,
+    "sdpa_calls": 38,
+    "readlock_acceptance_passed": true,
+    "runtime_matches_release": true,
+    "windows_11_tested": false
+  }
+}

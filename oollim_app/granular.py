@@ -46,7 +46,7 @@ def align_ctc(logp, tokens, blank):
     return [np.flatnonzero(path == 2*i+1) for i in range(len(tokens))]
 
 
-def assess_segments(decoded, reference, bundle_path, temp, event):
+def _assess_segments(decoded, reference, bundle_path, temp, event):
     from .common import ROOT, RESOURCES, imports_path
     imports_path()
     import torch
@@ -109,10 +109,15 @@ def assess_segments(decoded, reference, bundle_path, temp, event):
                 if b-a<.25: raise ValueError('Aligned sentence is shorter than 0.25 seconds.')
                 sf.write(clip,waveform[int(a*16000):int(b*16000)].numpy(),16000,subtype='FLOAT')
                 event(5,'running',f'Scoring accuracy, fluency and prosody for sentence {i+1}/{len(spans)}')
-                features,_=extractor.extract(clip,sentence['text'],RESOURCES)
-                blocks={};offset=0
-                for name in extractor.blocks:
-                    blocks[name]=features[:,offset:offset+extractor.widths[name]];offset+=extractor.widths[name]
+                if cfg['schema_version']=='oollim-family-v2':
+                    from .layer_features import extract_blocks
+                    needed=set(b for head in heads.values() for b in head.blocks)
+                    blocks=extract_blocks(clip,sentence['text'],needed,RESOURCES)
+                else:
+                    features,_=extractor.extract(clip,sentence['text'],RESOURCES)
+                    blocks={};offset=0
+                    for name in extractor.blocks:
+                        blocks[name]=features[:,offset:offset+extractor.widths[name]];offset+=extractor.widths[name]
                 for name,head in heads.items():
                     values=np.concatenate([blocks[block] for block in head.blocks],axis=1)
                     sentence[name]=float(head.predict_features(values)[0,DIMENSIONS.index(name)])
@@ -125,3 +130,15 @@ def assess_segments(decoded, reference, bundle_path, temp, event):
                     word_score_status='Experimental phone-support scores, not calibrated human word-accuracy predictions.',
                     sentence_score_status='Utterance accuracy, fluency and prosody ridges applied to automatically aligned sentence audio; segment validation pending.')
     finally: cleanup.remove()
+
+
+def assess_segments(decoded, reference, bundle_path, temp, event):
+    import os
+    from contextlib import nullcontext
+    from .attention_runtime import AttentionRuntime
+    from .verification import install_encoder_cache, inference_verification
+    from .common import imports_path
+    imports_path(); install_encoder_cache()
+    context = AttentionRuntime() if os.environ.get('OOLLIM_ATTENTION', 'sdpa') == 'sdpa' else nullcontext()
+    with inference_verification(), context:
+        return _assess_segments(decoded, reference, bundle_path, temp, event)

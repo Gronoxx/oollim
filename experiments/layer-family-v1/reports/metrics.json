@@ -1,0 +1,1892 @@
+[
+  {
+    "family": "speechocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.820946727604797,
+    "mae": 0.7685098858906968,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6947160175776698,
+    "mae": 1.6557344053499068,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9436293436293436,
+    "mae": 2.196255565323384,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.820946727604797,
+    "mae": 0.7685098858906968,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6947160175776698,
+    "mae": 1.6557344053499068,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9436293436293436,
+    "mae": 2.196255565323384,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8180931928141912,
+    "mae": 0.7607418136791512,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6814209418955643,
+    "mae": 1.6530614855182073,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9423423423423424,
+    "mae": 2.209272832114389,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.820946727604797,
+    "mae": 0.7685098858906968,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6947160175776698,
+    "mae": 1.6557344053499068,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9436293436293436,
+    "mae": 2.196255565323384,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8165482539240221,
+    "mae": 0.7604255021550461,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6741666509049189,
+    "mae": 1.656508734324151,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9405405405405406,
+    "mae": 2.2258623080556976,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8925284705836694,
+    "mae": 0.6165278722640434,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.728179289113231,
+    "mae": 1.604112258075727,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9037657371870799,
+    "mae": 1.381126171352549,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8925284705836694,
+    "mae": 0.6165278722640434,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.728179289113231,
+    "mae": 1.604112258075727,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9037657371870799,
+    "mae": 1.381126171352549,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8928512254043092,
+    "mae": 0.604291946056581,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7244723352895833,
+    "mae": 1.5874349533156598,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.899903490446964,
+    "mae": 1.3823652114982306,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8928512254043092,
+    "mae": 0.604291946056581,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7244723352895833,
+    "mae": 1.5874349533156598,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.899903490446964,
+    "mae": 1.3823652114982306,
+    "n": 36
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.892309477721533,
+    "mae": 0.6004251401193578,
+    "n": 500
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7059064049675711,
+    "mae": 1.5615291086781886,
+    "n": 636
+  },
+  {
+    "family": "speechocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.874798886636212,
+    "mae": 1.1949425789828867,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7889252216290843,
+    "mae": 2.4433812675027267,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7606896807531471,
+    "mae": 1.2076861627804045,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9619047619047619,
+    "mae": 1.3149421328063553,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7889252216290843,
+    "mae": 2.4433812675027267,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7606896807531471,
+    "mae": 1.2076861627804045,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9619047619047619,
+    "mae": 1.3149421328063553,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.786195598657216,
+    "mae": 2.561840557865749,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7568793480007208,
+    "mae": 1.2089554877246627,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9590733590733591,
+    "mae": 1.4176626292578263,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7878988418237993,
+    "mae": 2.4081140747729264,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7612441571316394,
+    "mae": 1.2114637728003854,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.964993564993565,
+    "mae": 1.2872358392440182,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7884631255574507,
+    "mae": 2.4863386577864546,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7599211117993141,
+    "mae": 1.206327591682331,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9611325611325612,
+    "mae": 1.3521441099539735,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8573288012953736,
+    "mae": 2.4455022821954526,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.77648156652646,
+    "mae": 1.2069430444554834,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9435468786102721,
+    "mae": 0.5662396485376492,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8573288012953736,
+    "mae": 2.4455022821954526,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.77648156652646,
+    "mae": 1.2069430444554834,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9435468786102721,
+    "mae": 0.5662396485376492,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8552254558262924,
+    "mae": 2.5507061903020603,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7756432403023457,
+    "mae": 1.1965007949948903,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.936208609804052,
+    "mae": 0.5982634186863436,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8513998488932232,
+    "mae": 2.543145614058859,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7775195561541123,
+    "mae": 1.1955273823470478,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.94715164223438,
+    "mae": 0.6250474619193984,
+    "n": 36
+  },
+  {
+    "family": "korean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8552254558262924,
+    "mae": 2.5507061903020603,
+    "n": 500
+  },
+  {
+    "family": "korean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7756432403023457,
+    "mae": 1.1965007949948903,
+    "n": 636
+  },
+  {
+    "family": "korean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.936208609804052,
+    "mae": 0.5982634186863436,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.6810635463777708,
+    "mae": 5.0232136082337755,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6573045627817058,
+    "mae": 2.3524322760657888,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9884169884169884,
+    "mae": 0.30018331430535466,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7095366414611559,
+    "mae": 4.741618585941718,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.679275219674572,
+    "mae": 2.092529458936368,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9842985842985844,
+    "mae": 0.25456271232181704,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7111045416468099,
+    "mae": 4.708924772662827,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6791560168225036,
+    "mae": 2.0497130692713594,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9850707850707852,
+    "mae": 0.25657574087323964,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.6810635463777708,
+    "mae": 5.0232136082337755,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6573045627817058,
+    "mae": 2.3524322760657888,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9884169884169884,
+    "mae": 0.30018331430535466,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7072770322490194,
+    "mae": 4.782486047344342,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6788321725627509,
+    "mae": 2.1390116917896234,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9835263835263834,
+    "mae": 0.25136380867845926,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.6991064830134432,
+    "mae": 5.308683480274271,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.5954414743739779,
+    "mae": 2.734369554778524,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9728999538351514,
+    "mae": 0.3180063533922228,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.698664707122755,
+    "mae": 5.327966203650749,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.5960050003921338,
+    "mae": 2.7363565080144054,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.971612538255113,
+    "mae": 0.3236328895860029,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.6989961744038574,
+    "mae": 5.318584824627637,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.5960560215436831,
+    "mae": 2.735225555957723,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.97251372916114,
+    "mae": 0.3209302381788433,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.6991064830134432,
+    "mae": 5.30866305873393,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.5954386135957863,
+    "mae": 2.734368159824092,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9728999538351514,
+    "mae": 0.3180002445326817,
+    "n": 36
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.6984208566756831,
+    "mae": 5.333953441831138,
+    "n": 500
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.5965571542259079,
+    "mae": 2.737247631099167,
+    "n": 636
+  },
+  {
+    "family": "aesop",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.971612538255113,
+    "mae": 0.3253247165458929,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8188943143930814,
+    "mae": 0.8207800308970591,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7612472051332088,
+    "mae": 1.2637286818612947,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9644787644787646,
+    "mae": 1.6794245217605572,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8010084549213593,
+    "mae": 0.8489873440028345,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7470571275019444,
+    "mae": 1.2311352042229442,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9405405405405406,
+    "mae": 2.2743520091415808,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.817321465652366,
+    "mae": 0.8171306426411415,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7613003443233578,
+    "mae": 1.2388451763386892,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9567567567567569,
+    "mae": 1.8080810741129048,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.820301732938094,
+    "mae": 0.8254518892542839,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.760587088328235,
+    "mae": 1.296725584240644,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9665379665379665,
+    "mae": 1.6377365137597861,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.815541767310084,
+    "mae": 0.8186506133086543,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7591838970941817,
+    "mae": 1.229880786662047,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9567567567567569,
+    "mae": 1.9279147273053272,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8915517889989295,
+    "mae": 0.5949826194178999,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7764532188152888,
+    "mae": 1.270918119621607,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9333762955279672,
+    "mae": 0.9287507784428267,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8749132045476852,
+    "mae": 0.623617816209278,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7769994146647301,
+    "mae": 1.20187015444241,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9219182968656239,
+    "mae": 1.2728442282298245,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8893210053369802,
+    "mae": 0.596913267841001,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7790481810630221,
+    "mae": 1.2330534879991948,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9337625202019788,
+    "mae": 0.9544246266105163,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.890239899189612,
+    "mae": 0.5946399614269374,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7782949925436016,
+    "mae": 1.246040265055285,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9337625202019788,
+    "mae": 0.9360283744439335,
+    "n": 36
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8816813588618515,
+    "mae": 0.6113220239664309,
+    "n": 500
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7796471003452509,
+    "mae": 1.2065600893825006,
+    "n": 636
+  },
+  {
+    "family": "koreanocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9269392176277742,
+    "mae": 1.1184814752564458,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8170704254541011,
+    "mae": 0.8344764198921238,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7178078192337978,
+    "mae": 1.4246984412684938,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9750321750321751,
+    "mae": 0.3777030686932059,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8103294542639112,
+    "mae": 0.806973276006854,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6961127347618781,
+    "mae": 1.452939733081409,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9732303732303732,
+    "mae": 0.33138107284760143,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8026150033220427,
+    "mae": 0.8204166489960733,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.6809860227879277,
+    "mae": 1.4797711775904816,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9665379665379665,
+    "mae": 0.3407926890379981,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8170199007069242,
+    "mae": 0.842611276847575,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7177176314664349,
+    "mae": 1.4248156179126603,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9758043758043758,
+    "mae": 0.4213884753997092,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8121339943526014,
+    "mae": 0.8055899668883735,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.700730315371772,
+    "mae": 1.44501165660196,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9734877734877735,
+    "mae": 0.3305309684446629,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8841922210550561,
+    "mae": 0.6068613164333327,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7461649070326574,
+    "mae": 1.3868447752806594,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9635018201008698,
+    "mae": 0.43249435880731507,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8841922210550561,
+    "mae": 0.6068613164333327,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7461649070326574,
+    "mae": 1.3868447752806594,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9635018201008698,
+    "mae": 0.43249435880731507,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8801261600578072,
+    "mae": 0.6167907334317196,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7367978680927312,
+    "mae": 1.3865391386571209,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9644030110068967,
+    "mae": 0.4218951150912027,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8866364846098094,
+    "mae": 0.5998983960373286,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7530721022981148,
+    "mae": 1.398887047727549,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9636305616588738,
+    "mae": 0.45681113605286555,
+    "n": 36
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8841922210550561,
+    "mae": 0.6068613164333327,
+    "n": 500
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7461649070326574,
+    "mae": 1.3868447752806594,
+    "n": 636
+  },
+  {
+    "family": "aesopocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9635018201008698,
+    "mae": 0.43249435880731507,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7640182532651466,
+    "mae": 2.4364554911344776,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7590580311689153,
+    "mae": 1.2138839123466365,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9791505791505792,
+    "mae": 0.2734540415479978,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7640182532651466,
+    "mae": 2.4364554911344776,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7590580311689153,
+    "mae": 1.2138839123466365,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9791505791505792,
+    "mae": 0.2734540415479978,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7655883803005782,
+    "mae": 2.5285849750701326,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7581956593760908,
+    "mae": 1.2112757212088112,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9786357786357787,
+    "mae": 0.2809412906668048,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.762089009588909,
+    "mae": 2.415781396432372,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7576954326999472,
+    "mae": 1.2186606737630996,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9814671814671815,
+    "mae": 0.2718058909285247,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.7655180613331557,
+    "mae": 2.466722947432346,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7589556513952753,
+    "mae": 1.2110246712130006,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.978893178893179,
+    "mae": 0.27534643930510555,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8461756705526747,
+    "mae": 2.569675968147387,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7759634346746503,
+    "mae": 1.2058488816706687,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9647892356809085,
+    "mae": 0.39833370487859404,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8461756705526747,
+    "mae": 2.569675968147387,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7759634346746503,
+    "mae": 1.2058488816706687,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9647892356809085,
+    "mae": 0.39833370487859404,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8494973822441865,
+    "mae": 2.5775472084408424,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7772876439782329,
+    "mae": 1.1909200208321333,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9613132136148043,
+    "mae": 0.37918871445302915,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8479156030522903,
+    "mae": 2.5697273076338356,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7768777961273945,
+    "mae": 1.1988840624245645,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.968780223979028,
+    "mae": 0.3886722743711706,
+    "n": 36
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8443351755856856,
+    "mae": 2.649716273127126,
+    "n": 500
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7773521651657112,
+    "mae": 1.1834442828055682,
+    "n": 636
+  },
+  {
+    "family": "koreanaesop",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9596395733607541,
+    "mae": 0.3721961102408966,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8159447281487338,
+    "mae": 0.8642325685928252,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7545032299401802,
+    "mae": 1.253768329625932,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-S",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9760617760617762,
+    "mae": 0.3569653437922995,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8079196564056612,
+    "mae": 0.8566796542527815,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7512816576769203,
+    "mae": 1.2287661865154245,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9711711711711712,
+    "mae": 0.3374181934101108,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.81477177214253,
+    "mae": 0.856276428995563,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7563637395492161,
+    "mae": 1.2366839141293087,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "5G-AMAE",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9737451737451738,
+    "mae": 0.3396049687318598,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8160239545152667,
+    "mae": 0.8670709684295117,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7537629436055595,
+    "mae": 1.26307506536073,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-C",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.976833976833977,
+    "mae": 0.3771002182138401,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "speechocean",
+    "spearman": 0.8117215817737844,
+    "mae": 0.8486900614237006,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "korean",
+    "spearman": 0.7550507360825258,
+    "mae": 1.2266659302665373,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-A",
+    "construct": "accuracy",
+    "corpus": "aesop",
+    "spearman": 0.9714285714285714,
+    "mae": 0.32751676870331636,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8882637950216374,
+    "mae": 0.60298204620345,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7756567403382746,
+    "mae": 1.2541141467455077,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-S",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9546186525986037,
+    "mae": 0.5255448264735129,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8803865001899355,
+    "mae": 0.6159462659503729,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7790088394521888,
+    "mae": 1.1914705446850673,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "1G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9582234162227117,
+    "mae": 0.4566520005457456,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8710986235532803,
+    "mae": 0.6342957944219734,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.7732520316616802,
+    "mae": 1.1917020032867829,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "5G-AMAE",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.952558787670542,
+    "mae": 0.4747188398648464,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8837004346568538,
+    "mae": 0.6099860658268398,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.780659059255639,
+    "mae": 1.19599969257225,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-C",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9596395733607541,
+    "mae": 0.4542164241181065,
+    "n": 36
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "speechocean",
+    "spearman": 0.8827457065035622,
+    "mae": 0.6120347047228466,
+    "n": 500
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "korean",
+    "spearman": 0.779771579660778,
+    "mae": 1.1938768740380918,
+    "n": 636
+  },
+  {
+    "family": "aesopkoreanocean",
+    "method": "3RB-A",
+    "construct": "fluency",
+    "corpus": "aesop",
+    "spearman": 0.9565497759686616,
+    "mae": 0.45419223457807434,
+    "n": 36
+  }
+]
