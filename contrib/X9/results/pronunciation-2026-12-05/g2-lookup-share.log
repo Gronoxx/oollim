@@ -1,0 +1,5 @@
+read at 08:48:27, from the dictionary sha256 81917843c7f44ce2 and the G1 model sha256 efa895f4b71489e9
+g2p_en would look up 6131 of the 6303 held-out words, 97.3 per cent, and predict 172
+G1 on those 172: phone error rate 0.0806, word error rate 0.3372
+G2 on those 172: phone error rate 0.2114, word error rate 0.6395
+written: g2-lookup-share.json

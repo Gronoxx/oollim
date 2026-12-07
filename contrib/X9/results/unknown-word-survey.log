@@ -1,0 +1,31 @@
+dictionary sha256 81917843c7f4, 126052 entries, normalization cmudict-first-entry-text-v1
+  test         2500 references,   17 with a word outside the dictionary,  2483 covered
+  train        2000 references,   21 with a word outside the dictionary,  1979 covered
+  validation    500 references,    1 with a word outside the dictionary,   499 covered
+  26 distinct unknown words
+
+against the figures PROTOCOL.md records:
+  affected_train           recorded    21 found    21  agrees
+  affected_dev             recorded     1 found     1  agrees
+  affected_train_and_dev   recorded    22 found    22  agrees
+  affected_test            recorded    17 found    17  agrees
+  covered_test             recorded  2483 found  2483  agrees
+  affected_everywhere      recorded    39 found    39  agrees
+written: contrib/X9/results/unknown-word-survey.json
+
+######## Corrected at 21:57 on 6 December 2026 ########
+
+The dictionary line above gave the first twelve characters of the sha256 of
+the pinned dictionary without the word sha256 in it. Twelve
+hex digits beside a file name is indistinguishable from a commit of a history
+the reader of a published branch cannot fetch, so the line has to say what the
+digits are: a reader cannot tell provenance of a file they have from a pointer
+into something they cannot reach.
+
+######## Note of 02:43 on 7 December 2026 ########
+
+The block above carried that paragraph twice. The duplicate was deleted at
+23:45 on 6 December 2026, which left the surviving copy with a clause whose
+subject had been the name of a check that means nothing outside the working
+repository, and the clause was rewritten at 02:43 on 7 December 2026. No line the
+program printed was touched by either edit.

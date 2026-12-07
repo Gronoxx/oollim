@@ -1,0 +1,32 @@
+started 03:21:32
+dictionary sha256 81917843c7f4, 126052 entries
+the copied tokenizer agrees with the release on all 5020 references
+G1 trains on 119749 words and is asked about 6303
+  g1-held-out.fst  given 119749, aligner refused  27, trained on 119722
+  g1-full.fst      given 126052, aligner refused  28, trained on 126024
+  G1 held out  PER 0.0653  WER 0.2667
+  G2 held out  PER 0.0084  WER 0.0286  (descriptive)
+44 occurrences of 26 words outside the dictionary
+  G1 on the corpus words  PER 0.0784  WER 0.3409
+  G2 on the corpus words  PER 0.0833  WER 0.3636
+the corpus gives more than one canonical form for henny, so no pronunciation matches every occurrence
+
+written: <repo>/work/x9-products/pronounce-2026-12-05/pronunciation.json
+exit 0, ended 03:26:01
+
+######## Corrected at 21:57 on 6 December 2026 ########
+
+The dictionary line above gave the first twelve characters of the sha256 of
+the pinned dictionary without the word sha256 in it. Twelve
+hex digits beside a file name is indistinguishable from a commit of a history
+the reader of a published branch cannot fetch, so the line has to say what the
+digits are: a reader cannot tell provenance of a file they have from a pointer
+into something they cannot reach.
+
+######## Note of 02:43 on 7 December 2026 ########
+
+The block above carried that paragraph twice. The duplicate was deleted at
+23:45 on 6 December 2026, which left the surviving copy with a clause whose
+subject had been the name of a check that means nothing outside the working
+repository, and the clause was rewritten at 02:43 on 7 December 2026. No line the
+program printed was touched by either edit.

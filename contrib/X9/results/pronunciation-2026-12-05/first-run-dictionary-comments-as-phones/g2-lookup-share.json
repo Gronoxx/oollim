@@ -1,0 +1,41 @@
+{
+ "dictionary": {
+  "distinct_words": 126052,
+  "path": "cmudict.dict",
+  "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+ },
+ "draw": {
+  "fraction": 0.05,
+  "held_out": 6303,
+  "seed": 42,
+  "trained_on": 119749
+ },
+ "g2p_en_would": {
+  "look_up_in_its_own_cmudict": 6131,
+  "predict": 172,
+  "resolve_as_a_homograph": 10,
+  "share_it_looks_up": 0.9727114072663811,
+  "share_it_predicts": 0.027288592733618913
+ },
+ "on_the_words_it_predicts": {
+  "G1": {
+   "phone_edits": 98,
+   "phone_error_rate": 0.0829805249788315,
+   "reference_phones": 1181,
+   "word_error_rate": 0.3372093023255814,
+   "words": 172,
+   "words_with_any_phone_wrong": 58
+  },
+  "G2": {
+   "phone_edits": 252,
+   "phone_error_rate": 0.21337849280270957,
+   "reference_phones": 1181,
+   "word_error_rate": 0.6395348837209303,
+   "words": 172,
+   "words_with_any_phone_wrong": 110
+  },
+  "G2_rate_over_G1_rate": 2.571428571428571
+ },
+ "schema_version": 1,
+ "what_this_is": "the share of the G2 held-out rate that is a lookup in the dictionary g2p_en ships, and both models read on the words it actually predicts"
+}

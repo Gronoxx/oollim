@@ -1,0 +1,287 @@
+{
+ "affected_rows": 22,
+ "manifest_sha256": "0b2eef8554b88ef33261a38aa57d9e72517ead66ea7b467a09e444684f808963",
+ "text_phone_sha256": "39ee4fc8719775c082e2ce563d3818306eb1c1a98f97077241cdc110a57c319d",
+ "what": "the canonical forms the corpus gives each word the pinned dictionary lacks, counted inside the 22 affected rows and over the whole corpus. R1 and R2 differ only where a word has more than one form, so the count that matters to the refit is the one inside the rows",
+ "words": {
+  "balt": {
+   "forms_here": {
+    "B_B AO0_I L_I T_E": 1
+   },
+   "forms_in_corpus": {
+    "B_B AO0_I L_I T_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "deeps": {
+   "forms_here": {
+    "D_B IY0_I P_I S_E": 1
+   },
+   "forms_in_corpus": {
+    "D_B IY0_I P_I S_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "dora's": {
+   "forms_here": {
+    "D_B AO1_I R_I AH0_I S_E": 1
+   },
+   "forms_in_corpus": {
+    "D_B AO1_I R_I AH0_I S_E": 2
+   },
+   "occurrences_by_partition": {
+    "test": 1,
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 2,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "hadi": {
+   "forms_here": {
+    "HH_B AA1_I D_I IY0_E": 1
+   },
+   "forms_in_corpus": {
+    "HH_B AA1_I D_I IY0_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "hazarded": {
+   "forms_here": {
+    "HH_B AE1_I Z_I ER0_I D_E": 1
+   },
+   "forms_in_corpus": {
+    "HH_B AE1_I Z_I ER0_I D_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "henny": {
+   "forms_here": {
+    "HH_B EH1_I N_I IH0_E": 3,
+    "HH_B EH1_I N_I IY0_E": 3
+   },
+   "forms_in_corpus": {
+    "HH_B EH1_I N_I IH0_E": 5,
+    "HH_B EH1_I N_I IY0_E": 5
+   },
+   "occurrences_by_partition": {
+    "test": 4,
+    "train": 6
+   },
+   "occurrences_here": 6,
+   "occurrences_in_corpus": 10,
+   "rows_by_split": {
+    "train": 5,
+    "validation": 1
+   },
+   "rows_here": 6
+  },
+  "jayme's": {
+   "forms_here": {
+    "JH_B EY1_I M_I IY0_I Z_E": 1
+   },
+   "forms_in_corpus": {
+    "JH_B EY1_I M_I IY0_I Z_E": 3
+   },
+   "occurrences_by_partition": {
+    "test": 2,
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 3,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "jumpped": {
+   "forms_here": {
+    "JH_B AH0_I M_I P_I T_E": 1
+   },
+   "forms_in_corpus": {
+    "JH_B AH0_I M_I P_I T_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "layla's": {
+   "forms_here": {
+    "L_B EY1_I L_I AH0_I Z_E": 1
+   },
+   "forms_in_corpus": {
+    "L_B EY1_I L_I AH0_I Z_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "liya": {
+   "forms_here": {
+    "L_B IY1_I AH0_E": 1
+   },
+   "forms_in_corpus": {
+    "L_B IY1_I AH0_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "mandy's": {
+   "forms_here": {
+    "M_B AE1_I N_I D_I IY0_I S_E": 1
+   },
+   "forms_in_corpus": {
+    "M_B AE1_I N_I D_I IY0_I S_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "nacy's": {
+   "forms_here": {
+    "N_B AA1_I S_I IY0_I Z_E": 1
+   },
+   "forms_in_corpus": {
+    "N_B AA1_I S_I IY0_I Z_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "steeven": {
+   "forms_here": {
+    "S_B T_I IY1_I V_I AH0_I N_E": 2
+   },
+   "forms_in_corpus": {
+    "S_B T_I IY1_I V_I AH0_I N_E": 2
+   },
+   "occurrences_by_partition": {
+    "train": 2
+   },
+   "occurrences_here": 2,
+   "occurrences_in_corpus": 2,
+   "rows_by_split": {
+    "train": 2
+   },
+   "rows_here": 2
+  },
+  "stoped": {
+   "forms_here": {
+    "S_B T_I OW0_I P_I T_E": 1
+   },
+   "forms_in_corpus": {
+    "S_B T_I OW0_I P_I T_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "viewings": {
+   "forms_here": {
+    "V_B Y_I UW1_I IH0_I NG_I S_E": 1
+   },
+   "forms_in_corpus": {
+    "V_B Y_I UW1_I IH0_I NG_I S_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  },
+  "wolfs": {
+   "forms_here": {
+    "W_B UH0_I L_I F_I S_E": 1
+   },
+   "forms_in_corpus": {
+    "W_B UH0_I L_I F_I S_E": 1
+   },
+   "occurrences_by_partition": {
+    "train": 1
+   },
+   "occurrences_here": 1,
+   "occurrences_in_corpus": 1,
+   "rows_by_split": {
+    "train": 1
+   },
+   "rows_here": 1
+  }
+ },
+ "written_on": "2026-12-07"
+}

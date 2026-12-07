@@ -1,0 +1,50 @@
+started 03:31:33
+Two manifests, train and test, which is what the unknown word survey used.
+The first run of this measurement passed three, adding work/X4/validate
+whose 20 rows are all inside train, so 5020 references held 5000 distinct
+ids and five affected references were counted twice: balt, liya, doras,
+hadi and deeps. The corpus word table of that run is wrong because of it.
+dictionary sha256 81917843c7f4, 126052 entries
+the copied tokenizer agrees with the release on all 5000 references
+G1 trains on 119749 words and is asked about 6303
+  g1-held-out.fst  given 119749, aligner refused  27, trained on 119722
+  g1-full.fst      given 126052, aligner refused  28, trained on 126024
+  G1 held out  PER 0.0653  WER 0.2667
+  G2 held out  PER 0.0084  WER 0.0286  (descriptive)
+39 occurrences of 26 words outside the dictionary
+  G1 on the corpus words  PER 0.0815  WER 0.3590
+  G2 on the corpus words  PER 0.0815  WER 0.3590
+the corpus gives more than one canonical form for henny, so no pronunciation matches every occurrence
+
+written: <repo>/work/x9-products/pronounce-2026-12-05-two-manifests/pronunciation.json
+exit 0, ended 03:35:51
+
+######## Corrected at 21:57 on 6 December 2026 ########
+
+The dictionary line above gave the first twelve characters of the sha256 of the
+pinned dictionary without the word sha256 in it. Twelve hex digits beside a
+file name read the same as a commit of a history a reader of this branch cannot
+fetch, and a reader cannot tell the provenance of a file they hold from a
+pointer into something they cannot reach, so the line has to say what the
+digits are. The word sha256 is the only thing added to it: the digest, the
+entry count and every other line of this file are exactly what the program
+printed, and the full 64 characters are in configs/extractor.json under
+reference_sha256. The programs print the label themselves now, so a later run
+needs no correction.
+
+######## Note of 02:43 on 7 December 2026 ########
+
+The block above carried its first paragraph twice. The two were merged into one
+at 23:45 on 6 December 2026, and the merged paragraph dropped the name of a
+check that means nothing outside the working repository. No line the program
+printed was touched.
+
+######## correction appended 7 December 2026 ########
+This file says above that the word sha256 is the only thing added to it and
+that every other line is exactly what the program printed. That is wrong about
+its own opening: lines 2 to 6, the paragraph about the first run of this
+measurement passing three manifests, were written by hand as the wrapper of the
+run and the program printed none of them. The figures and every line from
+"dictionary sha256" onwards are the program's output.
+The program prints its own invocation now, as of 7 December 2026, so a later
+log says which files were read without a wrapper paragraph explaining it.

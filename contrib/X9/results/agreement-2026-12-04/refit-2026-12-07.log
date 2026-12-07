@@ -1,0 +1,43 @@
+######## X9: agreement, refit of 7 December 2026, fourth run ########
+start 2026-12-07T07:03:23-03:00
+agreement.py as this branch carries it
+three runs of today reproduced the figures of the reading of 4 December field for field, and this one is the record installed, and it is the first whose log carries no path of this machine: the store is identified by the digest of its manifest and every path printed is written against the repository root.
+
+self-check ok: 19 cases
+argv: --store <elsewhere>/train-features --dictionary <elsewhere>/cmudict.dict --corpus <elsewhere>/text-phone --pronunciations contrib/X9/results/pronunciation-2026-12-05/pronunciation.json --output <elsewhere>/agreement.json
+R0 reproduces the stored ipa block on all 22 affected rows, largest difference 0.000e+00
+2500 rows, 22 with a word outside the dictionary of 126052 entries
+  affected by split: {'train': 21, 'validation': 1}
+  fitting on 2000 train rows, reading 500 validation rows of which 1 are affected
+  alpha 0.001: R0 fitted on 22 recomputed rows
+  alpha 0.001: R1 fitted on 22 recomputed rows
+  alpha 0.001: R2 fitted on 22 recomputed rows
+  alpha 0.001: accuracy Spearman on all validation rows R0 0.5862  R1 0.5848  R2 0.5852
+  alpha 0.01: R0 fitted on 22 recomputed rows
+  alpha 0.01: R1 fitted on 22 recomputed rows
+  alpha 0.01: R2 fitted on 22 recomputed rows
+  alpha 0.01: accuracy Spearman on all validation rows R0 0.6199  R1 0.6190  R2 0.6199
+  alpha 0.1: R0 fitted on 22 recomputed rows
+  alpha 0.1: R1 fitted on 22 recomputed rows
+  alpha 0.1: R2 fitted on 22 recomputed rows
+  alpha 0.1: accuracy Spearman on all validation rows R0 0.7243  R1 0.7239  R2 0.7245
+  alpha 1.0: R0 fitted on 22 recomputed rows
+  alpha 1.0: R1 fitted on 22 recomputed rows
+  alpha 1.0: R2 fitted on 22 recomputed rows
+  alpha 1.0: accuracy Spearman on all validation rows R0 0.8033  R1 0.8031  R2 0.8034
+  alpha 10.0: R0 fitted on 22 recomputed rows
+  alpha 10.0: R1 fitted on 22 recomputed rows
+  alpha 10.0: R2 fitted on 22 recomputed rows
+  alpha 10.0: accuracy Spearman on all validation rows R0 0.8163  R1 0.8168  R2 0.8169
+  alpha 100.0: R0 fitted on 22 recomputed rows
+  alpha 100.0: R1 fitted on 22 recomputed rows
+  alpha 100.0: R2 fitted on 22 recomputed rows
+  alpha 100.0: accuracy Spearman on all validation rows R0 0.7786  R1 0.7790  R2 0.7789
+written: <elsewhere>/agreement.json
+
+######## correction appended 7 December 2026 ########
+The wrapper line above named the program by a commit of a history a reader of
+this branch cannot fetch. It now says the program is the one this branch
+carries. The store, the dictionary and the corpus are identified in the record
+beside this file by digest rather than by path, which is what a reader can
+check.
