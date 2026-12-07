@@ -1,0 +1,6 @@
+{
+ "exit_code": 0,
+ "peak_resident_gib": 0.649,
+ "peak_resident_kb": 680388,
+ "what": "ru_maxrss of RUSAGE_CHILDREN after the child was waited for"
+}

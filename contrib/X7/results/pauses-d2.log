@@ -1,0 +1,5 @@
+=== x7 detector D2, confirmed by D1 start 2026-12-01T15:32:24-03:00, threads 4, MemAvailable 11.19 GiB ===
+utterances 2500  with features 2478  not alignable 22
+written: <repo>/work/x7-products/d2/d2/pause_block.npz and <repo>/work/x7-products/d2/d2/pauses.json
+peak 0.637 GiB, exit 0
+=== x7 detector D2, confirmed by D1 exit 0 at 2026-12-01T15:32:59-03:00, MemAvailable 10.42 GiB ===
