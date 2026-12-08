@@ -1,0 +1,28 @@
+{
+ "baseline": {
+  "keys": {
+   "accuracy": "A0-S2-damae|xeus+phoneticxeus+ipa|accuracy",
+   "fluency": "A0-S2-damae|xeus+xlsr|fluency",
+   "prosody": "A0-S2-damae|xeus+xlsr|prosody"
+  },
+  "rows": 2500,
+  "store": "baseline/refit_predictions.npz"
+ },
+ "note": "predictions that already existed, regrouped. No reading of the partition happened here",
+ "option": {
+  "keys": {
+   "accuracy": "A5w10-S2-damae|xeus+phoneticxeus+ipa|accuracy",
+   "fluency": "A5w10-S2-damae|xeus+xlsr|fluency",
+   "prosody": "A5w10-S2-damae|xeus+xlsr|prosody"
+  },
+  "rows": 2500,
+  "store": "option/refit_predictions.npz"
+ },
+ "read_from": {
+  "baseline": "results/predictions.npz",
+  "option": "window-10/predictions.npz"
+ },
+ "rule": "damae",
+ "schema_version": "x2-reading-store-v1",
+ "system": "S2"
+}

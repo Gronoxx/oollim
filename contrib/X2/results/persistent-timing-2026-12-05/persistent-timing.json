@@ -1,0 +1,135 @@
+{
+ "schema_version": "x2-persistent-timing-v1",
+ "utterances": 20,
+ "recording_ids": [
+  "000010011",
+  "000010035",
+  "000010053",
+  "000010063",
+  "000010069",
+  "000010075",
+  "000010089",
+  "000010095",
+  "000010106",
+  "000010113",
+  "000010115",
+  "000010121",
+  "000010122",
+  "000010133",
+  "000010135",
+  "000010140",
+  "000010145",
+  "000010149",
+  "000010168",
+  "000010173"
+ ],
+ "manifest": "train-features/manifest.json",
+ "first_utterance_seconds": 73.14650335199985,
+ "seconds_per_utterance_after_the_first": 7.533686521842594,
+ "seconds_per_utterance_including_the_first": 10.814327363350458,
+ "all_seconds": [
+  73.14650335199985,
+  8.144955545001721,
+  7.455606886000169,
+  7.484059898000851,
+  7.240488261999417,
+  7.163495554999827,
+  7.327032826000504,
+  7.232329480000772,
+  6.877774518998194,
+  7.206196652998187,
+  7.2048729690031905,
+  7.446419875999709,
+  8.521548363001784,
+  8.329270002999692,
+  7.369552710002608,
+  9.543579420998867,
+  7.811972815001354,
+  7.460867597001197,
+  6.58362282500093,
+  6.7363977120003256
+ ],
+ "persistent_record": {
+  "builds_avoided": 38,
+  "builds_done": 2,
+  "encoders_held": {},
+  "phonetic_builds_avoided": 19,
+  "phonetic_builds_done": 1
+ },
+ "threads": 4,
+ "scorer_blocks": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus",
+  "ipa"
+ ],
+ "scorer_width": 6161,
+ "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+ "machine_before": {
+  "swap_in_use_kb": 2267828,
+  "swap_in_use_mib": 2214.67578125,
+  "memory_available_kb": 11980460,
+  "memory_available_gib": 11.425457000732422,
+  "own_rss_kb": 21736,
+  "own_rss_gib": 0.02072906494140625,
+  "memory_available_without_us_kb": 12002196,
+  "memory_available_without_us_gib": 11.446186065673828,
+  "foreign_processes_above_1_gib": []
+ },
+ "machine_after": {
+  "swap_in_use_kb": 2921012,
+  "swap_in_use_mib": 2852.55078125,
+  "memory_available_kb": 9744876,
+  "memory_available_gib": 9.293437957763672,
+  "own_rss_kb": 3285800,
+  "own_rss_gib": 3.1335830688476562,
+  "memory_available_without_us_kb": 13030676,
+  "memory_available_without_us_gib": 12.427021026611328,
+  "foreign_processes_above_1_gib": []
+ },
+ "times_are_for_this_host": true,
+ "host": {
+  "schema_version": "host-facts-v1",
+  "kernel": "Linux 6.18.44-1-lts",
+  "cpu": {
+   "model": "Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz",
+   "sockets": 1,
+   "cores": 6,
+   "threads": 12,
+   "instruction_sets": {
+    "avx": true,
+    "avx2": true,
+    "avx512f": false,
+    "avx512_vnni": false,
+    "avx_vnni": false,
+    "f16c": true,
+    "fma": true
+   }
+  },
+  "memory": {
+   "total_gib": 15.52,
+   "swap_total_gib": 11.88
+  },
+  "gpu": {
+   "read": true,
+   "cards": [
+    {
+     "name": "NVIDIA GeForce GTX 1660 SUPER",
+     "memory_total_mib": 6144,
+     "driver": "610.57.04",
+     "compute_capability": "7.5"
+    }
+   ]
+  },
+  "digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6"
+ },
+ "host_block": "HOST.json",
+ "verify_once": {
+  "enabled": false,
+  "calls": 0,
+  "misses": 0,
+  "bytes": 0
+ },
+ "card_was_idle_before_and_after": true,
+ "note": "the first utterance carries the cold page cache and the two encoder builds this path does once, so it is reported separately rather than dropped, since dropping it would be a choice made inside the data"
+}

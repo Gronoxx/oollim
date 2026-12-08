@@ -1,0 +1,58 @@
+01:34:18 
+01:34:18 ######## retake on configuration 1, 2026-12-05T01:34:18-0300 ########
+01:34:18 host digest expected 6f52df75, machine:
+01:34:18   MemTotal 16271460 kB  swap 12456440 kB
+01:34:18 the other job on this machine's hourly event falls on the minute :00
+01:34:18 
+01:34:18 ######## confirmation-not-a-measurement  start 01:34:18 ########
+01:34:18 MemAvailable 11347756 kB   loadavg 1.57 1.68 1.49
+01:34:20 6 recordings verified against the record
+01:34:24 scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161, in 0.958 s
+01:34:34 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+01:34:34   WeightNorm.apply(module, name, dim)
+01:35:01 
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 422/422 [00:00<00:00, 26872.69it/s]
+01:35:01 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+01:35:01 Key                          | Status     |  | 
+01:35:01 -----------------------------+------------+--+-
+01:35:01 project_hid.weight           | UNEXPECTED |  | 
+01:35:01 project_q.bias               | UNEXPECTED |  | 
+01:35:01 quantizer.weight_proj.weight | UNEXPECTED |  | 
+01:35:01 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+01:35:01 project_q.weight             | UNEXPECTED |  | 
+01:35:01 project_hid.bias             | UNEXPECTED |  | 
+01:35:01 quantizer.codevectors        | UNEXPECTED |  | 
+01:35:01 
+01:35:01 Notes:
+01:35:01 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+01:35:38 warmed up on the 15 s recording in 74.0 s, discarded
+01:35:51 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+01:35:51   WeightNorm.apply(module, name, dim)
+01:36:02 
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24945.69it/s]
+01:36:02 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+01:36:02 Key                          | Status     |  | 
+01:36:02 -----------------------------+------------+--+-
+01:36:02 project_hid.weight           | UNEXPECTED |  | 
+01:36:02 project_q.bias               | UNEXPECTED |  | 
+01:36:02 quantizer.weight_proj.weight | UNEXPECTED |  | 
+01:36:02 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+01:36:02 project_q.weight             | UNEXPECTED |  | 
+01:36:02 project_hid.bias             | UNEXPECTED |  | 
+01:36:02 quantizer.codevectors        | UNEXPECTED |  | 
+01:36:02 
+01:36:02 Notes:
+01:36:02 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+01:36:21 A0  15 s  peak 5.155 GiB  40.8 s  163.2 s per minute
+01:36:21 
+01:36:21 written: <repo>/work/x2-products/retake-2026-12-05/cost-confirmation-not-a-measurement.json/cost-A0-not-a-measurement.json
+01:36:22 confirmation-not-a-measurement: exit 0 in 124 s, end 01:36:22
+01:36:22 
+01:36:22 ######## the confirmation pass wrote no record, so nothing below is attempted ########
+01:36:22 The reason is in the runner's own words above and is not guessed here. The
+01:36:22 first version of this message named the cleanliness guard as the likely cause,
+01:36:22 and the first refusal was the completeness guard instead, so the message was
+01:36:22 wrong about its own failure. Read the refusal, fix what it names, and run this
+01:36:22 again. No arm ran, so no figure of this retake exists.

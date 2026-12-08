@@ -1,0 +1,12 @@
+The two features files of this pass are 26 MB each and are not committed.
+They are on the measuring host at:
+
+28ddd73b74229b7ebc32358164539fe7c90a6e53bdb010bd4fbea7965fe53164  work/x2-products/dev500/per-utterance-A0/features-A0.npz
+0f9b7d7e3c84e0853fb0127cd154eaf4e93f9f11cd04af29a8f60ca39149862d  work/x2-products/dev500/per-utterance-A1/features-A1.npz
+
+The A0 half is the release and is bitwise identical to the xeus, xlsr,
+phoneticxeus and ipa blocks of X4/train-features for these rows, which the
+pass itself checked at eleven positions across the five hundred recordings
+and twenty five speakers, every reading exactly zero. The A1 half is
+reproducible from extract-A1.json, which records the manifest, the extractor
+digest and every argument of the run.

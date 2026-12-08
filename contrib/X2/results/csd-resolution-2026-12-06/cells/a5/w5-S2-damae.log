@@ -1,0 +1,14 @@
+w5-S2-damae, reference group fixed on the whole sample, with the exact p: not shown to be equivalent, 31 of the 81 cells not equivalent (4 over everybody, 27 by group), of which 22 also exclude zero
+    accuracy/overall/spearman: not shown, and excludes zero
+    accuracy/overall/pearson: not shown, and excludes zero
+    accuracy/age/under 18/spearman: not shown
+    accuracy/age/under 18/pearson: not shown
+    accuracy/age/18 and over/pearson: not shown, and excludes zero
+    accuracy/age/csd: not shown, and excludes zero
+    accuracy/gender/f/spearman: not shown, and excludes zero
+    accuracy/gender/f/pearson: not shown, and excludes zero
+    accuracy/gender/m/spearman: not shown
+    accuracy/gender/m/pearson: not shown
+    accuracy/gender/csd: not shown, and excludes zero
+    fluency/overall/pearson: not shown, and excludes zero
+written: <scratch>/x2-b20000/a5/w5-S2-damae/equivalence.json/equivalence.json

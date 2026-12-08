@@ -1,0 +1,40 @@
+{
+ "applied": {
+  "instances": 113,
+  "patched": 113,
+  "refused": 0
+ },
+ "applied_note": "the instance count proves the option was applied and is not a count of distinct layers, because module identities are reused across utterances",
+ "e1": {
+  "attention_forwards": 114,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_absent_note": null,
+ "e1_installed": true,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+ "failures": [],
+ "manifest": "<scratch>/x2cost/dev50-manifest.json",
+ "mechanism": "a run-time patch sets the flag on the vendored PhoneticXeus class and binds a replacement forward on the pinned ESPnet class. No checksummed file is edited.",
+ "option": "A1",
+ "schema_version": "x2-option-features-v1",
+ "seconds": 59.2,
+ "title": "Scaled dot product attention at inference",
+ "trim": false,
+ "utterances": 3,
+ "verify_once": {
+  "bytes": 5879927608,
+  "calls": 270,
+  "enabled": true,
+  "misses": 50
+ }
+}

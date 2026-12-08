@@ -1,0 +1,7 @@
+A3-test-S2-historical_grid_damae: not shown to be equivalent, 5 of the 81 cells not equivalent (0 over everybody, 5 by group), of which 1 also exclude zero
+    accuracy/age/under 18/spearman: not shown
+    accuracy/gender/f/spearman: not shown, and excludes zero
+    fluency/age/under 18/pearson: not shown
+    prosody/age/under 18/spearman: not shown
+    prosody/age/under 18/pearson: not shown
+written: <repo>/work/x2-products/test-equivalence-2026-12-05/all/S2-historical_grid_damae-A3/equivalence.json

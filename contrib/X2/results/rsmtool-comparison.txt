@@ -1,0 +1,53 @@
+{
+ "rsmtool_base_category": "18 and over",
+ "our_reference_group": "18 and over",
+ "coefficients": [
+  {
+   "measure": "osa",
+   "level": "under 18",
+   "ours": 0.3968792818705769,
+   "rsmtool": 0.3968792818705762,
+   "absolute_difference": 7.216449660063518e-16
+  },
+  {
+   "measure": "osd",
+   "level": "under 18",
+   "ours": -0.710669741019591,
+   "rsmtool": -0.7106697410195912,
+   "absolute_difference": 2.220446049250313e-16
+  },
+  {
+   "measure": "csd",
+   "level": "under 18",
+   "ours": -0.7061955737224844,
+   "rsmtool": -0.7061955737224841,
+   "absolute_difference": 3.3306690738754696e-16
+  }
+ ],
+ "worst_coefficient_difference": 7.216449660063518e-16,
+ "r2": [
+  {
+   "measure": "osa",
+   "ours": 0.009034214714986222,
+   "rsmtool": 0.009034214714985889,
+   "absolute_difference": 3.3306690738754696e-16
+  },
+  {
+   "measure": "osd",
+   "ours": 0.09972919310654094,
+   "rsmtool": 0.09972919310654094,
+   "absolute_difference": 0.0
+  },
+  {
+   "measure": "csd",
+   "ours": 0.09875305200942708,
+   "rsmtool": 0.09875305200942719,
+   "absolute_difference": 1.1102230246251565e-16
+  }
+ ],
+ "worst_r2_difference": 3.3306690738754696e-16,
+ "tolerance": 1e-08
+}
+
+RSMTool check ok: the group coefficients agree to 7.22e-16 and the adjusted figures to 3.33e-16, with the same reference group '18 and over'.
+rsmtool 12.0.0

@@ -1,0 +1,68 @@
+{
+ "audio_by_split": {
+  "test": {
+   "minutes": 161.47746666666657,
+   "utterances": 2500
+  },
+  "train": {
+   "minutes": 133.04160000000007,
+   "utterances": 2000
+  },
+  "validation": {
+   "minutes": 39.52689999999996,
+   "utterances": 500
+  }
+ },
+ "by_option": {
+  "A0": {
+   "derived_pass_seconds": {
+    "test": 24514.158892346233,
+    "train": 19677.650157936187,
+    "validation": 5027.094808131001
+   },
+   "derived_pass_seconds_without_the_first_utterance": {
+    "test": 21300.063819738156,
+    "train": 17193.54281863832,
+    "validation": 4547.595334231439
+   },
+   "fit": {
+    "fixed_seconds_per_utterance": 8.69574510510543,
+    "largest_residual_seconds": 47.64521822591075,
+    "points": 50,
+    "residual_as_share_of_the_mean": 4.749452710861105,
+    "seconds_per_second_of_audio": 0.28639662929055315,
+    "share_of_variance_explained": 0.009531581692110769
+   },
+   "fit_without_the_first_utterance": {
+    "fixed_seconds_per_utterance": 5.951335531744148,
+    "largest_residual_seconds": 0.3522262590065939,
+    "points": 49,
+    "residual_as_share_of_the_mean": 0.03882702007821742,
+    "seconds_per_second_of_audio": 0.6628091959144137,
+    "share_of_variance_explained": 0.9937338618317424
+   },
+   "measured": {
+    "seconds_per_utterance": 10.031728101420002,
+    "total_seconds": 502.5,
+    "trim": true,
+    "utterances": 50,
+    "verify_once": {
+     "bytes": 5879927608,
+     "calls": 4500,
+     "enabled": true,
+     "misses": 50
+    }
+   }
+  }
+ },
+ "everything_below_the_measured_block_is_derived": true,
+ "sample": {
+  "population_mean_seconds": 4.743227999999996,
+  "population_utterances": 500,
+  "relative_difference": -0.016534731199932904,
+  "sample_mean_seconds": 4.6648000000000005,
+  "sample_speakers": 25,
+  "sample_utterances": 50
+ },
+ "schema_version": "x2-pass-projection-v1"
+}

@@ -1,0 +1,71 @@
+{
+ "by_duration": {
+  "15": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.154609680175781,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "attention_forwards_at_start": 57,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.115047454833984,
+     "hwm_kb": 5363516,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 0.93304443359375,
+     "rss_before_kb": 978368
+    },
+    "xeus": {
+     "attention_forwards_at_start": 38,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.154609680175781,
+     "hwm_kb": 5405000,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 3.0151901245117188,
+     "rss_before_kb": 3161656
+    },
+    "xlsr": {
+     "attention_forwards_at_start": 57,
+     "attention_forwards_in_this_phase": 0,
+     "hwm_gib": 2.1648178100585938,
+     "hwm_kb": 2269976,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 1.6526527404785156,
+     "rss_before_kb": 1732932
+    }
+   }
+  }
+ },
+ "e1": {
+  "attention_forwards": 76,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_installed": true,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "option": "A0",
+ "option_record": {
+  "changed": "nothing",
+  "option": "A0"
+ },
+ "phase_order": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus"
+ ],
+ "replicates_per_duration": 1,
+ "schema_version": "x2-phase-peaks-v1",
+ "threads": 4,
+ "trim_at_every_boundary": false,
+ "warmup_seconds_discarded": 36.47790557300323
+}

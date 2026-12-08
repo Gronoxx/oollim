@@ -1,0 +1,132 @@
+{
+ "by_duration": {
+  "15": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.18304443359375,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "hwm_gib": 5.150382995605469,
+     "hwm_kb": 5400568,
+     "instances_patched_by_the_option_at_start": 922,
+     "instances_patched_by_the_option_in_this_phase": 212,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 3.1285934448242188,
+     "rss_after_trim_kb": 858100,
+     "rss_before_gib": 0.8200531005859375,
+     "rss_before_kb": 859888,
+     "rss_before_trim_kb": 4138668
+    },
+    "xeus": {
+     "hwm_gib": 5.18304443359375,
+     "hwm_kb": 5434816,
+     "instances_patched_by_the_option_at_start": 567,
+     "instances_patched_by_the_option_in_this_phase": 210,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 3.1246795654296875,
+     "rss_after_trim_kb": 860884,
+     "rss_before_gib": 0.8207855224609375,
+     "rss_before_kb": 860656,
+     "rss_before_trim_kb": 4137348
+    },
+    "xlsr": {
+     "hwm_gib": 3.9453506469726562,
+     "hwm_kb": 4137000,
+     "instances_patched_by_the_option_at_start": 777,
+     "instances_patched_by_the_option_in_this_phase": 145,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 0.9182624816894531,
+     "rss_after_trim_kb": 859888,
+     "rss_before_gib": 0.8210029602050781,
+     "rss_before_kb": 860884,
+     "rss_before_trim_kb": 1822756
+    }
+   },
+   "trim": {
+    "boundaries_where_glibc_said_it_released": 4,
+    "calls": 4,
+    "returned_in_total_gib": 7.171535491943359
+   }
+  },
+  "60": {
+   "boundaries_crossed": 4,
+   "peak_gib": 9.658958435058594,
+   "phase_that_sets_the_peak": "phoneticxeus",
+   "phases": {
+    "phoneticxeus": {
+     "hwm_gib": 9.658958435058594,
+     "hwm_kb": 10128152,
+     "instances_patched_by_the_option_at_start": 1489,
+     "instances_patched_by_the_option_in_this_phase": 212,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 3.0468711853027344,
+     "rss_after_trim_kb": 751616,
+     "rss_before_gib": 0.7242012023925781,
+     "rss_before_kb": 759380,
+     "rss_before_trim_kb": 3946492
+    },
+    "xeus": {
+     "hwm_gib": 7.971790313720703,
+     "hwm_kb": 8359028,
+     "instances_patched_by_the_option_at_start": 1134,
+     "instances_patched_by_the_option_in_this_phase": 210,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 2.007049560546875,
+     "rss_after_trim_kb": 752060,
+     "rss_before_gib": 0.8514137268066406,
+     "rss_before_kb": 892772,
+     "rss_before_trim_kb": 2856604
+    },
+    "xlsr": {
+     "hwm_gib": 3.9709091186523438,
+     "hwm_kb": 4163800,
+     "instances_patched_by_the_option_at_start": 1344,
+     "instances_patched_by_the_option_in_this_phase": 145,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 2.072052001953125,
+     "rss_after_trim_kb": 759380,
+     "rss_before_gib": 0.7172203063964844,
+     "rss_before_kb": 752060,
+     "rss_before_trim_kb": 2932084
+    }
+   },
+   "trim": {
+    "boundaries_where_glibc_said_it_released": 4,
+    "calls": 4,
+    "returned_in_total_gib": 7.125972747802734
+   }
+  }
+ },
+ "e1_installed": false,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "instances_patched_by_the_end": 1701,
+ "instances_patched_in_total": 1134,
+ "option": "A3",
+ "option_record": {
+  "already_converted": 702,
+  "engine": "fbgemm",
+  "engine_pinned_from": "x86",
+  "layers_replaced": 1701,
+  "linear_layers_named": 1701,
+  "linear_layers_quantized": 1701,
+  "modules_converted": 9
+ },
+ "phase_order": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus"
+ ],
+ "replicates_per_duration": 1,
+ "schema_version": "x2-phase-peaks-v1",
+ "threads": 4,
+ "trim_at_every_boundary": true,
+ "warmup_seconds_discarded": 75.02926769700025
+}

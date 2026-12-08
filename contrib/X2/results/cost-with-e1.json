@@ -1,0 +1,364 @@
+{
+ "arm": "the protocol measurement, release with E1 applied",
+ "basis": "The protocol cost measurement, with E1 installed and its guard at zero.\n\nPeak resident memory per duration, wall time per minute of audio, the disk\nfootprint of the weights and the scorer build time, on the fixed recordings of\nthe memory module verified against their sha256 values. Four threads, one\noption per process, one option at a time, each warmed up on a discarded call\nso no duration carries the cost of filling the page cache.\n\nThe fit separates a fixed part per call from a rate per second of audio, by\nleast squares over the durations, and the residuals are printed because the\nmodel is only worth what they say. It is reported twice, with and without the\nlongest duration, because the 120 second wall time does not replicate: a second\nmeasurement of A0 at that duration gave 196.2 s against 274.1 s, a difference\nof 40 per cent, while its peak gave 7.657 against 7.723 GiB, a difference of\n0.9 per cent. Near the memory ceiling of this host the peak is a stable\nmeasurement and the wall time is not.\n\nNothing here projects a cost over the corpus. A pass over the corpus goes\nthrough the extraction runner with its hashing economies, which is a different\nquantity, measured separately.",
+ "by_option": {
+  "A0": {
+   "durations": {
+    "120": {
+     "peak_resident_gib": 7.722557067871094,
+     "peak_saved_by_e1_gib": null,
+     "peak_without_e1_gib": null,
+     "seconds": 274.1098964410048,
+     "seconds_per_minute_of_audio": 137.0549482205024,
+     "without_e1_outcome": "terminated by SIGTERM before any figure was produced"
+    },
+    "15": {
+     "peak_resident_gib": 5.141735076904297,
+     "peak_saved_by_e1_gib": 0.02440643310546875,
+     "peak_without_e1_gib": 5.166141510009766,
+     "seconds": 33.111304346995894,
+     "seconds_per_minute_of_audio": 132.44521738798358,
+     "without_e1_outcome": null
+    },
+    "30": {
+     "peak_resident_gib": 5.156009674072266,
+     "peak_saved_by_e1_gib": 0.040721893310546875,
+     "peak_without_e1_gib": 5.1967315673828125,
+     "seconds": 46.43658862999291,
+     "seconds_per_minute_of_audio": 92.87317725998582,
+     "without_e1_outcome": null
+    },
+    "45": {
+     "peak_resident_gib": 5.254192352294922,
+     "peak_saved_by_e1_gib": 1.5232734680175781,
+     "peak_without_e1_gib": 6.7774658203125,
+     "seconds": 61.123178078007186,
+     "seconds_per_minute_of_audio": 81.49757077067625,
+     "without_e1_outcome": null
+    },
+    "60": {
+     "peak_resident_gib": 5.298194885253906,
+     "peak_saved_by_e1_gib": 3.915752410888672,
+     "peak_without_e1_gib": 9.213947296142578,
+     "seconds": 78.69090081499598,
+     "seconds_per_minute_of_audio": 78.69090081499598,
+     "without_e1_outcome": null
+    },
+    "90": {
+     "peak_resident_gib": 6.087482452392578,
+     "peak_saved_by_e1_gib": 6.971517547607421,
+     "peak_without_e1_gib": 13.059,
+     "seconds": 118.99302262700803,
+     "seconds_per_minute_of_audio": 79.32868175133869,
+     "without_e1_outcome": null
+    }
+   },
+   "e1_guard": {
+    "attention_forwards": 266,
+    "e1_active": true,
+    "retained_after_e1": 0
+   },
+   "scorer": {
+    "blocks": [
+     "xeus",
+     "xlsr",
+     "phoneticxeus",
+     "ipa"
+    ],
+    "build_seconds": 0.6332150130037917,
+    "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+    "width": 6161
+   },
+   "time_fit": {
+    "all six durations": {
+     "durations_used": [
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      90.0,
+      120.0
+     ],
+     "fixed_seconds_per_call": -25.11020789924092,
+     "largest_residual_s": 46.67830405711359,
+     "largest_residual_share": 0.7980534242552069,
+     "residuals_s": [
+      26.424589815676388,
+      7.952951668112981,
+      -9.157381314433167,
+      -23.386581008004796,
+      -46.67830405711359,
+      44.84472489576234
+     ],
+     "seconds_per_second_of_audio": 2.1197948287040282
+    },
+    "without 120 s": {
+     "durations_used": [
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      90.0
+     ],
+     "fixed_seconds_per_call": 12.462399445857193,
+     "largest_residual_s": 3.3962175719065613,
+     "largest_residual_share": 0.1025697307576677,
+     "residuals_s": [
+      3.3962175719065613,
+      -0.5311854743285664,
+      -3.0972833555464234,
+      -2.78224794778977,
+      3.014499205758
+     ],
+     "seconds_per_second_of_audio": 1.1501791552821428
+    }
+   },
+   "warmup_seconds_discarded": 35.14984468600596,
+   "weights_footprint_gib": 5.47300383169204
+  },
+  "A1": {
+   "durations": {
+    "120": {
+     "peak_resident_gib": 7.997718811035156,
+     "peak_saved_by_e1_gib": null,
+     "peak_without_e1_gib": null,
+     "seconds": 155.66457682799955,
+     "seconds_per_minute_of_audio": 77.83228841399978,
+     "without_e1_outcome": "terminated by SIGTERM before any figure was produced"
+    },
+    "15": {
+     "peak_resident_gib": 5.147125244140625,
+     "peak_saved_by_e1_gib": 0.01961517333984375,
+     "peak_without_e1_gib": 5.166740417480469,
+     "seconds": 32.4238041589997,
+     "seconds_per_minute_of_audio": 129.6952166359988,
+     "without_e1_outcome": null
+    },
+    "30": {
+     "peak_resident_gib": 5.1683197021484375,
+     "peak_saved_by_e1_gib": 0.0338287353515625,
+     "peak_without_e1_gib": 5.2021484375,
+     "seconds": 43.70853865498793,
+     "seconds_per_minute_of_audio": 87.41707730997587,
+     "without_e1_outcome": null
+    },
+    "45": {
+     "peak_resident_gib": 5.2491455078125,
+     "peak_saved_by_e1_gib": 1.4193954467773438,
+     "peak_without_e1_gib": 6.668540954589844,
+     "seconds": 57.66862419901008,
+     "seconds_per_minute_of_audio": 76.89149893201345,
+     "without_e1_outcome": null
+    },
+    "60": {
+     "peak_resident_gib": 5.286167144775391,
+     "peak_saved_by_e1_gib": 2.683399200439453,
+     "peak_without_e1_gib": 7.969566345214844,
+     "seconds": 72.91325273099937,
+     "seconds_per_minute_of_audio": 72.91325273099937,
+     "without_e1_outcome": null
+    },
+    "90": {
+     "peak_resident_gib": 6.0830841064453125,
+     "peak_saved_by_e1_gib": 7.626915893554688,
+     "peak_without_e1_gib": 13.71,
+     "seconds": 108.20841583400033,
+     "seconds_per_minute_of_audio": 72.13894388933356,
+     "without_e1_outcome": null
+    }
+   },
+   "e1_guard": {
+    "attention_forwards": 266,
+    "e1_active": true,
+    "retained_after_e1": 0
+   },
+   "scorer": {
+    "blocks": [
+     "xeus",
+     "xlsr",
+     "phoneticxeus",
+     "ipa"
+    ],
+    "build_seconds": 3.9342203039996093,
+    "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+    "width": 6161
+   },
+   "time_fit": {
+    "all six durations": {
+     "durations_used": [
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      90.0,
+      120.0
+     ],
+     "fixed_seconds_per_call": 8.22908148013515,
+     "largest_residual_s": 7.031254172802392,
+     "largest_residual_share": 0.20491711889820322,
+     "residuals_s": [
+      6.644192531981798,
+      0.3783968810872764,
+      -3.212047721773324,
+      -5.517949336666788,
+      -5.3238465274313285,
+      7.031254172802392
+     ],
+     "seconds_per_second_of_audio": 1.1700353431255168
+    },
+    "without 120 s": {
+     "durations_used": [
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      90.0
+     ],
+     "fixed_seconds_per_call": 14.120132273564083,
+     "largest_residual_s": 3.033548497299549,
+     "largest_residual_share": 0.09355930237006267,
+     "residuals_s": [
+      3.033548497299549,
+      -0.9518403948482899,
+      -2.261878238962204,
+      -2.2873730951089897,
+      2.4675432316198425
+     ],
+     "seconds_per_second_of_audio": 1.018008225875738
+    }
+   },
+   "warmup_seconds_discarded": 47.87570977098949,
+   "weights_footprint_gib": 5.47300383169204
+  },
+  "A3": {
+   "durations": {
+    "120": {
+     "peak_resident_gib": 8.504993438720703,
+     "peak_saved_by_e1_gib": null,
+     "peak_without_e1_gib": null,
+     "seconds": 169.50457383100002,
+     "seconds_per_minute_of_audio": 84.75228691550001,
+     "without_e1_outcome": "terminated by SIGTERM before any figure was produced"
+    },
+    "15": {
+     "peak_resident_gib": 5.413822174072266,
+     "peak_saved_by_e1_gib": 0.00592803955078125,
+     "peak_without_e1_gib": 5.419750213623047,
+     "seconds": 38.18878193899582,
+     "seconds_per_minute_of_audio": 152.75512775598327,
+     "without_e1_outcome": null
+    },
+    "30": {
+     "peak_resident_gib": 6.194026947021484,
+     "peak_saved_by_e1_gib": -0.006824493408203125,
+     "peak_without_e1_gib": 6.187202453613281,
+     "seconds": 48.454874333998305,
+     "seconds_per_minute_of_audio": 96.90974866799661,
+     "without_e1_outcome": null
+    },
+    "45": {
+     "peak_resident_gib": 6.222675323486328,
+     "peak_saved_by_e1_gib": 1.4345626831054688,
+     "peak_without_e1_gib": 7.657238006591797,
+     "seconds": 60.60996007399808,
+     "seconds_per_minute_of_audio": 80.81328009866411,
+     "without_e1_outcome": null
+    },
+    "60": {
+     "peak_resident_gib": 6.3360443115234375,
+     "peak_saved_by_e1_gib": 3.4836769104003906,
+     "peak_without_e1_gib": 9.819721221923828,
+     "seconds": 75.78326095899683,
+     "seconds_per_minute_of_audio": 75.78326095899683,
+     "without_e1_outcome": null
+    },
+    "90": {
+     "peak_resident_gib": 7.285503387451172,
+     "peak_saved_by_e1_gib": 6.519496612548828,
+     "peak_without_e1_gib": 13.805,
+     "seconds": 111.24389053300547,
+     "seconds_per_minute_of_audio": 74.16259368867031,
+     "without_e1_outcome": null
+    }
+   },
+   "e1_guard": {
+    "attention_forwards": 266,
+    "e1_active": true,
+    "retained_after_e1": 0
+   },
+   "scorer": {
+    "blocks": [
+     "xeus",
+     "xlsr",
+     "phoneticxeus",
+     "ipa"
+    ],
+    "build_seconds": 1.8752079459954984,
+    "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+    "width": 6161
+   },
+   "time_fit": {
+    "all six durations": {
+     "durations_used": [
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      90.0,
+      120.0
+     ],
+     "fixed_seconds_per_call": 10.03245633742705,
+     "largest_residual_s": 11.608582945095606,
+     "largest_residual_share": 0.2533043289639801,
+     "residuals_s": [
+      9.673383783009097,
+      1.456534359451915,
+      -4.871321719107982,
+      -8.180962652668896,
+      -9.686216715779608,
+      11.608582945095606
+     ],
+     "seconds_per_second_of_audio": 1.2321961212373114
+    },
+    "without 120 s": {
+     "durations_used": [
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      90.0
+     ],
+     "fixed_seconds_per_call": 19.758566372507133,
+     "largest_residual_s": 3.7122195679599983,
+     "largest_residual_share": 0.09720706918304009,
+     "residuals_s": [
+      3.7122195679599983,
+      -0.7396840355661993,
+      -3.3025942940951083,
+      -2.8472894076250412,
+      3.1773481693262227
+     ],
+     "seconds_per_second_of_audio": 0.9811997332352457
+    }
+   },
+   "warmup_seconds_discarded": 52.4553204249969,
+   "weights_footprint_gib": 5.47300383169204
+  }
+ },
+ "one_option_per_process": true,
+ "replicate_of_the_longest_duration": {
+  "duration_s": 120,
+  "first": {
+   "peak_resident_gib": 7.723,
+   "seconds": 274.1
+  },
+  "option": "A0",
+  "reading": "the peak replicates to 0.9 per cent and the wall time to 40 per cent, so at this duration the peak is a measurement and the time is an upper bound disturbed by whatever else is resident",
+  "second": {
+   "peak_resident_gib": 7.657,
+   "seconds": 196.2
+  }
+ },
+ "schema_version": "x2-cost-with-e1-v1",
+ "threads": 4
+}

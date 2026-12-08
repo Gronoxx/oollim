@@ -1,0 +1,25 @@
+=== x2 persistent timing start 2026-12-05T04:42:02-03:00 ===
+MemAvailable 11.43 GiB
+SwapTotal: 11.88 GiB
+SwapFree: 9.72 GiB
+loadavg 0.60 0.72 1.30 1/1326 621020
+argv: systemd-run --user --scope --quiet -p MemoryMax=11G -p MemorySwapMax=0 -- <repo>/.venv/bin/python contrib/X2/persistent_timing.py --features <repo>/work/X4/train-features --resources <repo>/speech/resources --limit 20 --threads 4 --output <repo>/contrib/X2/results/persistent-timing-2026-12-05
+<repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 23475.06it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+project_hid.bias             | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+20 utterances, first 73.15 s, 7.53 s each after it, 38 builds avoided
+written: <repo>/contrib/X2/results/persistent-timing-2026-12-05/persistent-timing.json
+=== exit 0 at 2026-12-05T04:45:50-03:00 ===

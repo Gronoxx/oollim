@@ -1,0 +1,14 @@
+w5-S2-banded_3ratio_accuracy_mae, reference group fixed on the whole sample, with the exact p: not shown to be equivalent, 24 of the 81 cells not equivalent (3 over everybody, 21 by group), of which 19 also exclude zero
+    accuracy/overall/pearson: not shown, and excludes zero
+    accuracy/age/under 18/spearman: not shown
+    accuracy/age/under 18/pearson: not shown, and excludes zero
+    accuracy/age/18 and over/pearson: not shown, and excludes zero
+    accuracy/gender/f/spearman: not shown, and excludes zero
+    accuracy/gender/f/pearson: not shown, and excludes zero
+    accuracy/gender/m/pearson: not shown
+    accuracy/gender/csd: not shown, and excludes zero
+    fluency/overall/pearson: not shown, and excludes zero
+    fluency/age/under 18/spearman: not shown
+    fluency/age/under 18/pearson: not shown, and excludes zero
+    fluency/age/csd: not shown, and excludes zero
+written: <scratch>/x2-b20000/a5/w5-S2-banded_3ratio_accuracy_mae/equivalence.json/equivalence.json

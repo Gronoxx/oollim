@@ -1,0 +1,89 @@
+{
+ "acceptance_rule": "a score change of at most 0.01 on the 0 to 10 scale and a Spearman change of at most 0.001 on the development utterances, with the heads unchanged",
+ "accepts_on": "scores, as the protocol does, not features",
+ "baseline": {
+  "environments": {},
+  "environments_compared": false,
+  "kind": "the assembled X4 store",
+  "path": "<repo>/work/X4/train-features",
+  "protocol_grade": false,
+  "store_threads": 4,
+  "store_threads_source": "notes C9 and C10 of the extraction protocol, one shard of four threads throughout. The manifest and the contract do not carry the environment, the module protocol does",
+  "why_not": "the protocol names A0, the release with E1 applied, as the baseline for every measure. The store came from another run with a different thread count, so run-to-run variation cannot be separated from the effect of the option"
+ },
+ "blocks": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus",
+  "ipa"
+ ],
+ "by_block": {
+  "ipa": {
+   "max_abs_difference": 3.274281819898306e-06,
+   "touched_by_the_option": true,
+   "width": 17
+  },
+  "phoneticxeus": {
+   "max_abs_difference": 1.2516975402832031e-06,
+   "touched_by_the_option": true,
+   "width": 2048
+  },
+  "xeus": {
+   "max_abs_difference": 5.0067901611328125e-06,
+   "touched_by_the_option": true,
+   "width": 2048
+  },
+  "xlsr": {
+   "max_abs_difference": 0.00032806396484375,
+   "touched_by_the_option": false,
+   "width": 2048
+  }
+ },
+ "by_head": [
+  {
+   "blocks": [
+    "xeus",
+    "phoneticxeus",
+    "ipa"
+   ],
+   "checkpoint_sha256": "4d8e4985c059e9d5bc4cb656b28bed3ce3b5deb0a713d3982fedc16668a28c7f",
+   "construct": "accuracy",
+   "difference_over_spread": 4.3090002095436006e-07,
+   "max_abs_difference": 5.51660566117107e-07,
+   "mean_abs_difference": 1.7851804972046638e-07,
+   "rule": "spearman",
+   "score_spread_of_the_release": 1.280251889742975
+  },
+  {
+   "blocks": [
+    "xeus",
+    "xlsr"
+   ],
+   "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+   "construct": "fluency",
+   "difference_over_spread": 1.7107662051558823e-06,
+   "max_abs_difference": 3.1032843708089786e-06,
+   "mean_abs_difference": 1.0123021586316837e-06,
+   "rule": "spearman",
+   "score_spread_of_the_release": 1.813973388915648
+  },
+  {
+   "blocks": [
+    "xeus",
+    "xlsr"
+   ],
+   "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+   "construct": "prosody",
+   "difference_over_spread": 2.6237329867769045e-06,
+   "max_abs_difference": 3.6262715088497544e-06,
+   "mean_abs_difference": 8.379643646971857e-07,
+   "rule": "spearman",
+   "score_spread_of_the_release": 1.3821038677050774
+  }
+ ],
+ "option": "A1",
+ "schema_version": "x2-score-check-v1",
+ "spearman_condition_measured": false,
+ "spearman_condition_note": "the second half of the acceptance is a Spearman change on the 500 development utterances. These rows are not that set, so this run answers the score half only",
+ "utterances": 20
+}

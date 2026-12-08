@@ -1,0 +1,17 @@
+=== w5 S2 banded_3ratio_spearman start 2026-11-18T21:19:06-03:00 ===
+S2 banded_3ratio_spearman: 2500 rows per side, written under <repo>/work/x2-products/a5-test-equivalence/w5-S2-banded_3ratio_spearman/stores
+A5 window 5 s, S2, banded_3ratio_spearman: not shown to be equivalent, 19 cell(s) not equivalent
+    accuracy/age/under 18/spearman: not shown
+    accuracy/age/under 18/pearson: not shown, and excludes zero
+    accuracy/age/18 and over/pearson: not shown, and excludes zero
+    accuracy/gender/f/spearman: not shown, and excludes zero
+    accuracy/gender/f/pearson: not shown, and excludes zero
+    accuracy/gender/m/pearson: not shown
+    accuracy/gender/csd: not shown
+    fluency/age/under 18/spearman: not shown
+    fluency/age/under 18/pearson: not shown, and excludes zero
+    fluency/age/csd: not shown
+    fluency/gender/f/pearson: not shown
+    fluency/gender/m/spearman: not shown
+written: <repo>/work/x2-products/a5-test-equivalence/w5-S2-banded_3ratio_spearman/equivalence.json
+=== w5 S2 banded_3ratio_spearman exit 0 at 2026-11-18T21:20:10-03:00 ===

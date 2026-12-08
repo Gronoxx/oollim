@@ -1,0 +1,148 @@
+{
+ "audio_by_split": {
+  "test": {
+   "minutes": 161.47746666666657,
+   "utterances": 2500
+  },
+  "train": {
+   "minutes": 133.04160000000007,
+   "utterances": 2000
+  },
+  "validation": {
+   "minutes": 39.52689999999996,
+   "utterances": 500
+  }
+ },
+ "by_option": {
+  "A0": {
+   "derived_pass_seconds": {
+    "test": 22510.718181631197,
+    "train": 18098.82883688864,
+    "validation": 4671.2443142467655
+   },
+   "derived_pass_seconds_without_the_first_utterance": {
+    "test": 20402.188105241643,
+    "train": 16469.18972554793,
+    "validation": 4356.6801711550725
+   },
+   "fit": {
+    "fixed_seconds_per_utterance": 7.493878560162834,
+    "largest_residual_seconds": 31.256504041107007,
+    "points": 50,
+    "residual_as_share_of_the_mean": 3.3566113246769067,
+    "seconds_per_second_of_audio": 0.38973670848854397,
+    "share_of_variance_explained": 0.03976008477035842
+   },
+   "fit_without_the_first_utterance": {
+    "fixed_seconds_per_utterance": 5.693474403894958,
+    "largest_residual_seconds": 0.3364934538037261,
+    "points": 49,
+    "residual_as_share_of_the_mean": 0.03871846028509575,
+    "seconds_per_second_of_audio": 0.6366731555841697,
+    "share_of_variance_explained": 0.9966158633192527
+   },
+   "measured": {
+    "seconds_per_utterance": 9.311922357920194,
+    "total_seconds": 466.5,
+    "trim": true,
+    "utterances": 50,
+    "verify_once": {
+     "bytes": 5879927608,
+     "calls": 4500,
+     "enabled": true,
+     "misses": 50
+    }
+   }
+  },
+  "A1": {
+   "derived_pass_seconds": {
+    "test": 21199.78490243969,
+    "train": 17080.470001620088,
+    "validation": 4465.992298030074
+   },
+   "derived_pass_seconds_without_the_first_utterance": {
+    "test": 20313.114674057422,
+    "train": 16395.18099426225,
+    "validation": 4333.713103287179
+   },
+   "fit": {
+    "fixed_seconds_per_utterance": 6.460964556725354,
+    "largest_residual_seconds": 13.143854046424039,
+    "points": 50,
+    "residual_as_share_of_the_mean": 1.4783113692254755,
+    "seconds_per_second_of_audio": 0.5209574659566851,
+    "share_of_variance_explained": 0.29465531504608256
+   },
+   "fit_without_the_first_utterance": {
+    "fixed_seconds_per_utterance": 5.70386614855283,
+    "largest_residual_seconds": 0.3039691353454277,
+    "points": 49,
+    "residual_as_share_of_the_mean": 0.035160196072293794,
+    "seconds_per_second_of_audio": 0.6247981454868986,
+    "share_of_variance_explained": 0.9968486529149121
+   },
+   "measured": {
+    "seconds_per_utterance": 8.8911269439201,
+    "total_seconds": 445.4,
+    "trim": true,
+    "utterances": 50,
+    "verify_once": {
+     "bytes": 5879927608,
+     "calls": 4500,
+     "enabled": true,
+     "misses": 50
+    }
+   }
+  },
+  "A3": {
+   "derived_pass_seconds": {
+    "test": 39637.45288692156,
+    "train": 31776.12924692014,
+    "validation": 8051.461125167047
+   },
+   "derived_pass_seconds_without_the_first_utterance": {
+    "test": 38651.96406098033,
+    "train": 31014.465397527485,
+    "validation": 7904.4395334288565
+   },
+   "fit": {
+    "fixed_seconds_per_utterance": 14.747675153599564,
+    "largest_residual_seconds": 14.608724729808841,
+    "points": 50,
+    "residual_as_share_of_the_mean": 0.9084737645620892,
+    "seconds_per_second_of_audio": 0.2857225283571717,
+    "share_of_variance_explained": 0.0823462920366328
+   },
+   "fit_without_the_first_utterance": {
+    "fixed_seconds_per_utterance": 13.90619881041254,
+    "largest_residual_seconds": 1.799221112138671,
+    "points": 49,
+    "residual_as_share_of_the_mean": 0.11391332869995245,
+    "seconds_per_second_of_audio": 0.40113615800150737,
+    "share_of_variance_explained": 0.5928386248395963
+   },
+   "measured": {
+    "seconds_per_utterance": 16.0805136038801,
+    "total_seconds": 805.3,
+    "trim": true,
+    "utterances": 50,
+    "verify_once": {
+     "bytes": 5879927608,
+     "calls": 4500,
+     "enabled": true,
+     "misses": 50
+    }
+   }
+  }
+ },
+ "everything_below_the_measured_block_is_derived": true,
+ "sample": {
+  "population_mean_seconds": 4.743227999999996,
+  "population_utterances": 500,
+  "relative_difference": -0.016534731199932904,
+  "sample_mean_seconds": 4.6648000000000005,
+  "sample_speakers": 25,
+  "sample_utterances": 50
+ },
+ "schema_version": "x2-pass-projection-v1"
+}

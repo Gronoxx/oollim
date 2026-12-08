@@ -1,0 +1,145 @@
+{
+ "acceptance_rule": "a score change of at most 0.01 on the 0 to 10 scale and a Spearman change of at most 0.001 on the development utterances, with the heads unchanged",
+ "accepts_on": "scores, as the protocol does, not features",
+ "baseline": {
+  "environments": {
+   "baseline": {
+    "cuda_available": true,
+    "interop_threads": 4,
+    "memory_cap": "not set by this process",
+    "omp_num_threads": null,
+    "python": "3.11.15",
+    "threads": 4,
+    "torch": "2.11.0+cu130"
+   },
+   "option": {
+    "cuda_available": true,
+    "interop_threads": 4,
+    "memory_cap": "not set by this process",
+    "omp_num_threads": null,
+    "python": "3.11.15",
+    "threads": 4,
+    "torch": "2.11.0+cu130"
+   }
+  },
+  "environments_compared": true,
+  "kind": "A0 through this runner",
+  "path": "<repo>/work/x2-products/a1a3-redo/per-utterance-A0/features-A0.npz",
+  "protocol_grade": true
+ },
+ "block_judgement": {
+  "bounded_by_reach": false,
+  "problems": [],
+  "reach": "the arithmetic of every linear layer it reaches"
+ },
+ "blocks": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus",
+  "ipa"
+ ],
+ "by_block": {
+  "ipa": {
+   "baseline_range": 7.738304607808653,
+   "difference_over_range": 0.20541206705523105,
+   "max_abs_difference": 1.5895411449929944,
+   "touched_by_the_option": true,
+   "width": 17
+  },
+  "phoneticxeus": {
+   "baseline_range": 5.032581806182861,
+   "difference_over_range": 0.1724818456619041,
+   "max_abs_difference": 0.868028998374939,
+   "touched_by_the_option": true,
+   "width": 2048
+  },
+  "xeus": {
+   "baseline_range": 49.26594161987305,
+   "difference_over_range": 0.15004368834724208,
+   "max_abs_difference": 7.392043590545654,
+   "touched_by_the_option": true,
+   "width": 2048
+  },
+  "xlsr": {
+   "baseline_range": 296.3034973144531,
+   "difference_over_range": 0.11944771766125023,
+   "max_abs_difference": 35.39277648925781,
+   "touched_by_the_option": true,
+   "width": 2048
+  }
+ },
+ "by_head": [
+  {
+   "blocks": [
+    "xeus",
+    "phoneticxeus",
+    "ipa"
+   ],
+   "checkpoint_sha256": "4d8e4985c059e9d5bc4cb656b28bed3ce3b5deb0a713d3982fedc16668a28c7f",
+   "construct": "accuracy",
+   "difference_over_spread": 0.10076182284576536,
+   "max_abs_difference": 0.4268467477941016,
+   "mean_abs_difference": 0.09860415651283125,
+   "rule": "spearman",
+   "score_spread_of_the_release": 4.236195175304338
+  },
+  {
+   "blocks": [
+    "xeus",
+    "xlsr"
+   ],
+   "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+   "construct": "fluency",
+   "difference_over_spread": 0.08512854586464606,
+   "max_abs_difference": 0.4864244077491948,
+   "mean_abs_difference": 0.1749467355818814,
+   "rule": "spearman",
+   "score_spread_of_the_release": 5.713998786289702
+  },
+  {
+   "blocks": [
+    "xeus",
+    "xlsr"
+   ],
+   "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+   "construct": "prosody",
+   "difference_over_spread": 0.06665100840635267,
+   "max_abs_difference": 0.35392941088766694,
+   "mean_abs_difference": 0.1500119151216252,
+   "rule": "spearman",
+   "score_spread_of_the_release": 5.310188387996439
+  }
+ ],
+ "option": "A3",
+ "reach_of_the_option": "the arithmetic of every linear layer it reaches",
+ "schema_version": "x2-score-check-v1",
+ "spearman_condition_measured": false,
+ "spearman_condition_note": "the second half of the acceptance is a Spearman change on the 500 development utterances. These rows are not that set, so this run answers the score half only",
+ "split_verified": {
+  "baseline": {
+   "bitwise_equal": true,
+   "blocks": [
+    "xeus",
+    "xlsr",
+    "phoneticxeus",
+    "ipa"
+   ],
+   "checked": true,
+   "mismatched": {},
+   "what_this_rules_out": "a cut that reads one block where another begins, which would make every per-block figure a comparison of different columns"
+  },
+  "option": {
+   "bitwise_equal": true,
+   "blocks": [
+    "xeus",
+    "xlsr",
+    "phoneticxeus",
+    "ipa"
+   ],
+   "checked": true,
+   "mismatched": {},
+   "what_this_rules_out": "a cut that reads one block where another begins, which would make every per-block figure a comparison of different columns"
+  }
+ },
+ "utterances": 50
+}

@@ -1,0 +1,87 @@
+{
+ "by_option": {
+  "S1": {
+   "A0": {
+    "keys_taken": {
+     "accuracy": "S1|spearman|xeus+phoneticxeus+ipa|accuracy",
+     "fluency": "S1|spearman|xeus+xlsr|fluency",
+     "prosody": "S1|spearman|xeus+xlsr|prosody"
+    },
+    "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+    "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+    "written": "x2-products/test-equivalence-2026-12-05/stores/S1/A0/refit_predictions.npz",
+    "written_sha256": "94a38bd81de3229201c98216e2f02add0df644209d20f1096d3aec239e5ef157"
+   },
+   "A1": {
+    "keys_taken": {
+     "accuracy": "S1|spearman|xeus+phoneticxeus+ipa|accuracy",
+     "fluency": "S1|spearman|xeus+xlsr|fluency",
+     "prosody": "S1|spearman|xeus+xlsr|prosody"
+    },
+    "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+    "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+    "written": "x2-products/test-equivalence-2026-12-05/stores/S1/A1/refit_predictions.npz",
+    "written_sha256": "321fe87d64e8ff63c3a6529a48434c0f8c7f45447c70553ea2a6ff6cd3e0a095"
+   },
+   "A3": {
+    "keys_taken": {
+     "accuracy": "S1|spearman|xeus+phoneticxeus+ipa|accuracy",
+     "fluency": "S1|spearman|xeus+xlsr|fluency",
+     "prosody": "S1|spearman|xeus+xlsr|prosody"
+    },
+    "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+    "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+    "written": "x2-products/test-equivalence-2026-12-05/stores/S1/A3/refit_predictions.npz",
+    "written_sha256": "25eda240373cad437a6fff08c6e3919dc1a47e5b6d3e70125d0258d7d5f18f9b"
+   }
+  },
+  "S2": {
+   "A0": {
+    "keys_taken": {
+     "accuracy": "S2|spearman|xeus+phoneticxeus+ipa|accuracy",
+     "fluency": "S2|spearman|xeus+xlsr|fluency",
+     "prosody": "S2|spearman|xeus+xlsr|prosody"
+    },
+    "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+    "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+    "written": "x2-products/test-equivalence-2026-12-05/stores/S2/A0/refit_predictions.npz",
+    "written_sha256": "e4fe3641d80820c708d7046ae3d1715352871ba642c1b92bf2f810356a109604"
+   },
+   "A1": {
+    "keys_taken": {
+     "accuracy": "S2|spearman|xeus+phoneticxeus+ipa|accuracy",
+     "fluency": "S2|spearman|xeus+xlsr|fluency",
+     "prosody": "S2|spearman|xeus+xlsr|prosody"
+    },
+    "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+    "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+    "written": "x2-products/test-equivalence-2026-12-05/stores/S2/A1/refit_predictions.npz",
+    "written_sha256": "0f5776e9f620c563f487dd39a251df6d9dbb5f834c86b1df8a9bb5cc079dc25d"
+   },
+   "A3": {
+    "keys_taken": {
+     "accuracy": "S2|spearman|xeus+phoneticxeus+ipa|accuracy",
+     "fluency": "S2|spearman|xeus+xlsr|fluency",
+     "prosody": "S2|spearman|xeus+xlsr|prosody"
+    },
+    "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+    "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+    "written": "x2-products/test-equivalence-2026-12-05/stores/S2/A3/refit_predictions.npz",
+    "written_sha256": "80a06647506132abf9740d7b2b349e192e0933f32a4d41ed09c07fcf43687546"
+   }
+  }
+ },
+ "constructs": [
+  "accuracy",
+  "fluency",
+  "prosody"
+ ],
+ "recordings": 2500,
+ "rule": "spearman",
+ "schema_version": "x2-paired-stores-v2",
+ "systems": {
+  "S1": "amendment 7 sensitivity, the released heads applied without a refit",
+  "S2": "amendment 7 primary, the heads refitted on the option own train rows"
+ },
+ "what": "the predictions of three evaluator readings, for the primary system and the sensitivity, renamed into the shape equivalence.py reads"
+}

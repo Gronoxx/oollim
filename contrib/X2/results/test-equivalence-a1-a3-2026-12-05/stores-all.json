@@ -1,0 +1,378 @@
+{
+ "by_option": {
+  "S1": {
+   "banded_3ratio_accuracy_mae": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S1|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|banded_3ratio_accuracy_mae|xeus+xlsr|fluency",
+      "prosody": "S1|banded_3ratio_accuracy_mae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/banded_3ratio_accuracy_mae/A0/refit_predictions.npz",
+     "written_sha256": "58c5a7acd6283a01b42e077a6e236ed54e6e64066f930d928de22fd82a3dac1f"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S1|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|banded_3ratio_accuracy_mae|xeus+xlsr|fluency",
+      "prosody": "S1|banded_3ratio_accuracy_mae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/banded_3ratio_accuracy_mae/A1/refit_predictions.npz",
+     "written_sha256": "f47a11ab2641566fdcfd8e1eea46f57cab0f2cd6ab9fc902cf52833dbc5d0cfa"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S1|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|banded_3ratio_accuracy_mae|xeus+xlsr|fluency",
+      "prosody": "S1|banded_3ratio_accuracy_mae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/banded_3ratio_accuracy_mae/A3/refit_predictions.npz",
+     "written_sha256": "5b81e9c81482abec00df1dc30a3c85a08fac8e3945fcab3a4bff722ea6691f16"
+    }
+   },
+   "banded_3ratio_spearman": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S1|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|banded_3ratio_spearman|xeus+xlsr|fluency",
+      "prosody": "S1|banded_3ratio_spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/banded_3ratio_spearman/A0/refit_predictions.npz",
+     "written_sha256": "f78cfa69a5f7d08605482a87381c9ead58cdfd35d2a3f33f8e78755580b72c1e"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S1|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|banded_3ratio_spearman|xeus+xlsr|fluency",
+      "prosody": "S1|banded_3ratio_spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/banded_3ratio_spearman/A1/refit_predictions.npz",
+     "written_sha256": "d95724969e2bc77f3cafda58c7e2418001c58924dec509943c1dd5f109d01289"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S1|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|banded_3ratio_spearman|xeus+xlsr|fluency",
+      "prosody": "S1|banded_3ratio_spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/banded_3ratio_spearman/A3/refit_predictions.npz",
+     "written_sha256": "d0d65591e231fbab7fb7006db69a46ff516b8172c6a40342d43c75d912ada68d"
+    }
+   },
+   "damae": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S1|damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|damae|xeus+xlsr|fluency",
+      "prosody": "S1|damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/damae/A0/refit_predictions.npz",
+     "written_sha256": "2b7fb97f7b9485a64d778a9ab20204ea88937b3a4064626d3717b1407dddefcc"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S1|damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|damae|xeus+xlsr|fluency",
+      "prosody": "S1|damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/damae/A1/refit_predictions.npz",
+     "written_sha256": "6a51264539ec574c81b4b68f297784cd742a818b5aab7399aab5f4d3151ea4dc"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S1|damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|damae|xeus+xlsr|fluency",
+      "prosody": "S1|damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/damae/A3/refit_predictions.npz",
+     "written_sha256": "a5b768c1fee65594567d6a4a4d8e40e73738fb6e2e54e7d4b06c6e45439a44fe"
+    }
+   },
+   "historical_grid_damae": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S1|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|historical_grid_damae|xeus+xlsr|fluency",
+      "prosody": "S1|historical_grid_damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/historical_grid_damae/A0/refit_predictions.npz",
+     "written_sha256": "467cd31cb9a1075e7171fd50244ce32e1e96b67a4767210143dcfe7edc21a813"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S1|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|historical_grid_damae|xeus+xlsr|fluency",
+      "prosody": "S1|historical_grid_damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/historical_grid_damae/A1/refit_predictions.npz",
+     "written_sha256": "85205f09c21303f648c133a146d056354698e5c27d2b5c92047a4a117ab1fbe6"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S1|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|historical_grid_damae|xeus+xlsr|fluency",
+      "prosody": "S1|historical_grid_damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/historical_grid_damae/A3/refit_predictions.npz",
+     "written_sha256": "1192c108829178d92d8cfb93b183a0c449f4d770d5c971a2744faf6dde33ab35"
+    }
+   },
+   "spearman": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S1|spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|spearman|xeus+xlsr|fluency",
+      "prosody": "S1|spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/spearman/A0/refit_predictions.npz",
+     "written_sha256": "94a38bd81de3229201c98216e2f02add0df644209d20f1096d3aec239e5ef157"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S1|spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|spearman|xeus+xlsr|fluency",
+      "prosody": "S1|spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/spearman/A1/refit_predictions.npz",
+     "written_sha256": "321fe87d64e8ff63c3a6529a48434c0f8c7f45447c70553ea2a6ff6cd3e0a095"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S1|spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S1|spearman|xeus+xlsr|fluency",
+      "prosody": "S1|spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S1/spearman/A3/refit_predictions.npz",
+     "written_sha256": "25eda240373cad437a6fff08c6e3919dc1a47e5b6d3e70125d0258d7d5f18f9b"
+    }
+   }
+  },
+  "S2": {
+   "banded_3ratio_accuracy_mae": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S2|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|banded_3ratio_accuracy_mae|xeus+xlsr|fluency",
+      "prosody": "S2|banded_3ratio_accuracy_mae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/banded_3ratio_accuracy_mae/A0/refit_predictions.npz",
+     "written_sha256": "a9d30fff82202c37f983441e3375720ecd5b18d4a58e0c774423661e8436f8c6"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S2|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|banded_3ratio_accuracy_mae|xeus+xlsr|fluency",
+      "prosody": "S2|banded_3ratio_accuracy_mae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/banded_3ratio_accuracy_mae/A1/refit_predictions.npz",
+     "written_sha256": "09c8b217692fccc8a91c2e1bda984da7523d7f35554e0ed40b2c0e261ad2715a"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S2|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|banded_3ratio_accuracy_mae|xeus+xlsr|fluency",
+      "prosody": "S2|banded_3ratio_accuracy_mae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/banded_3ratio_accuracy_mae/A3/refit_predictions.npz",
+     "written_sha256": "ffaf2a83fddf64f216606c3b60002cc75571aa8247214544f040f26b0f0d9cea"
+    }
+   },
+   "banded_3ratio_spearman": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S2|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|banded_3ratio_spearman|xeus+xlsr|fluency",
+      "prosody": "S2|banded_3ratio_spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/banded_3ratio_spearman/A0/refit_predictions.npz",
+     "written_sha256": "6cac19ddfddfc86a6a001200035365eb5d600b4618afda39c81eb9506a0b8be6"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S2|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|banded_3ratio_spearman|xeus+xlsr|fluency",
+      "prosody": "S2|banded_3ratio_spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/banded_3ratio_spearman/A1/refit_predictions.npz",
+     "written_sha256": "c8aa2fac74814682a286c9d4747cd4705a44bdd0774c3a88c70f7d85210fdf78"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S2|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|banded_3ratio_spearman|xeus+xlsr|fluency",
+      "prosody": "S2|banded_3ratio_spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/banded_3ratio_spearman/A3/refit_predictions.npz",
+     "written_sha256": "c86b3089f2ad000ef016038d0e47ebb1d9f2b1379ba276acdb27ed44028e8fd4"
+    }
+   },
+   "damae": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S2|damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|damae|xeus+xlsr|fluency",
+      "prosody": "S2|damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/damae/A0/refit_predictions.npz",
+     "written_sha256": "7994ae84c6fa3899ed3e242f67a8db2fb53c9915dade68829f71462892957837"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S2|damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|damae|xeus+xlsr|fluency",
+      "prosody": "S2|damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/damae/A1/refit_predictions.npz",
+     "written_sha256": "5d9817b54e0caea30cd6defef9468dd42de32ad7fcf3cc019dbcc82d89d16c1a"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S2|damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|damae|xeus+xlsr|fluency",
+      "prosody": "S2|damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/damae/A3/refit_predictions.npz",
+     "written_sha256": "0eb62ce40709a754ced78a184d8fe4493b9223c999af744ecf08528fe97d6fe2"
+    }
+   },
+   "historical_grid_damae": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S2|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|historical_grid_damae|xeus+xlsr|fluency",
+      "prosody": "S2|historical_grid_damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/historical_grid_damae/A0/refit_predictions.npz",
+     "written_sha256": "60210a61bc2b1f9c2fd312992c38ff52eefc7ae0fec1538aa0e723237bee7d93"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S2|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|historical_grid_damae|xeus+xlsr|fluency",
+      "prosody": "S2|historical_grid_damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/historical_grid_damae/A1/refit_predictions.npz",
+     "written_sha256": "b76d3bb3b0c96e0732372597556957963f55bd8ddc981c9d2a1b7973d4a441ac"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S2|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|historical_grid_damae|xeus+xlsr|fluency",
+      "prosody": "S2|historical_grid_damae|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/historical_grid_damae/A3/refit_predictions.npz",
+     "written_sha256": "caf5012b13f99c7ea5a00e61560484ee6902baf1df40ed59ad18f8503eaf1f7f"
+    }
+   },
+   "spearman": {
+    "A0": {
+     "keys_taken": {
+      "accuracy": "S2|spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|spearman|xeus+xlsr|fluency",
+      "prosody": "S2|spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x4/contrib/X4/results/predictions.npz",
+     "read_sha256": "64ce202b0366b3c333294ccf35d8a72ed12a629d885de641d48cf5d8aadc76b1",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/spearman/A0/refit_predictions.npz",
+     "written_sha256": "e4fe3641d80820c708d7046ae3d1715352871ba642c1b92bf2f810356a109604"
+    },
+    "A1": {
+     "keys_taken": {
+      "accuracy": "S2|spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|spearman|xeus+xlsr|fluency",
+      "prosody": "S2|spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a1-test-2026-12-04/predictions.npz",
+     "read_sha256": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/spearman/A1/refit_predictions.npz",
+     "written_sha256": "0f5776e9f620c563f487dd39a251df6d9dbb5f834c86b1df8a9bb5cc079dc25d"
+    },
+    "A3": {
+     "keys_taken": {
+      "accuracy": "S2|spearman|xeus+phoneticxeus+ipa|accuracy",
+      "fluency": "S2|spearman|xeus+xlsr|fluency",
+      "prosody": "S2|spearman|xeus+xlsr|prosody"
+     },
+     "read_from": "wt-x2/contrib/X2/results/a3-test-reading/predictions.npz",
+     "read_sha256": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b",
+     "written": "x2-products/test-equivalence-2026-12-05/stores-all/S2/spearman/A3/refit_predictions.npz",
+     "written_sha256": "80a06647506132abf9740d7b2b349e192e0933f32a4d41ed09c07fcf43687546"
+    }
+   }
+  }
+ },
+ "constructs": [
+  "accuracy",
+  "fluency",
+  "prosody"
+ ],
+ "headline_rule": "spearman",
+ "recordings": 2500,
+ "rules": [
+  "banded_3ratio_accuracy_mae",
+  "banded_3ratio_spearman",
+  "damae",
+  "historical_grid_damae",
+  "spearman"
+ ],
+ "schema_version": "x2-paired-stores-v2",
+ "systems": {
+  "S1": "amendment 7 sensitivity, the released heads applied without a refit",
+  "S2": "amendment 7 primary, the heads refitted on the option own train rows"
+ },
+ "what": "the predictions of three evaluator readings, for the primary system and the sensitivity, renamed into the shape equivalence.py reads"
+}

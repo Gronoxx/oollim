@@ -1,0 +1,146 @@
+{
+ "note": "every 250th row of the test partition in store order, first ten, a rule fixed before any figure was read",
+ "rule": "test[::250][:10]",
+ "rows": [
+  {
+   "recording_id": "000030012",
+   "speaker_id": "0003",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0003/000030012.WAV",
+   "audio_sha256": "02cf77504d9523c05edf7f777b742c5580f59d8c028e16b7b07b1d7184007579",
+   "reference_text": "MARK IS GOING TO SEE ELEPHANT",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "duration_s": 3.36
+  },
+  {
+   "recording_id": "001200146",
+   "speaker_id": "0120",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0120/001200146.WAV",
+   "audio_sha256": "4f6945c2ea29688a045991ac13da30ae7f1cee70d14f71b31212f9ac408ba6bc",
+   "reference_text": "THANK YOU SO MUCH FOR MAKING THE EFFORT",
+   "targets": [
+    10,
+    9,
+    8
+   ],
+   "duration_s": 3.82
+  },
+  {
+   "recording_id": "009810029",
+   "speaker_id": "0981",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0981/009810029.WAV",
+   "audio_sha256": "fd8e5fe85da1a5af98e2a6b986e0dc67447f5d91ab7e845f8a62187e504c3219",
+   "reference_text": "HUMAN ERROR CAN ALSO BE A FACTOR",
+   "targets": [
+    9,
+    7,
+    6
+   ],
+   "duration_s": 3.95
+  },
+  {
+   "recording_id": "011560192",
+   "speaker_id": "1156",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1156/011560192.WAV",
+   "audio_sha256": "686a288671b4df5b19f69352c373ec52c17b05ffcab223b8b7ef40e893d2feef",
+   "reference_text": "IT'S GOING TO BE SUCH A CRAZY MOMENT",
+   "targets": [
+    10,
+    10,
+    10
+   ],
+   "duration_s": 3.628
+  },
+  {
+   "recording_id": "015010004",
+   "speaker_id": "1501",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1501/015010004.WAV",
+   "audio_sha256": "eb5c2ddccd903e1f87a02155729b00fb38986555cca85222ffca3a47e3ab4c52",
+   "reference_text": "LILLY IS GOING TO SEE MONKEY",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "duration_s": 3.273
+  },
+  {
+   "recording_id": "022520226",
+   "speaker_id": "2252",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2252/022520226.WAV",
+   "audio_sha256": "3625e3a542e1be1ba9917de6bc490c57e8f4ee99610cbfaa451b862839ee4474",
+   "reference_text": "ACTUALLY WE ARE STILL HAVING",
+   "targets": [
+    9,
+    10,
+    10
+   ],
+   "duration_s": 2.646
+  },
+  {
+   "recording_id": "029370015",
+   "speaker_id": "2937",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2937/029370015.WAV",
+   "audio_sha256": "1447d600f24b96aa6dad1dda31a61f0a27151fba213b4e6d7ce06f48d1b33d35",
+   "reference_text": "IT'S DO OR DIE FOR THEM",
+   "targets": [
+    8,
+    9,
+    9
+   ],
+   "duration_s": 2.724
+  },
+  {
+   "recording_id": "050290126",
+   "speaker_id": "5029",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER5029/050290126.WAV",
+   "audio_sha256": "80432788b1e76c1d4b270a74ebc8bb4f691107b5a543515587d17b59ebb55bfe",
+   "reference_text": "SO SHE ASKED ME WHAT I COULD DO",
+   "targets": [
+    9,
+    8,
+    8
+   ],
+   "duration_s": 3.96
+  },
+  {
+   "recording_id": "081530002",
+   "speaker_id": "8153",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER8153/081530002.WAV",
+   "audio_sha256": "5d0f793b3f93637a54a4f3b81555d5fe097fb8756d315c1640aa3d5dfedc7894",
+   "reference_text": "BE QUIET FOR A MOMENT",
+   "targets": [
+    8,
+    9,
+    9
+   ],
+   "duration_s": 2.518
+  },
+  {
+   "recording_id": "096100011",
+   "speaker_id": "9610",
+   "split": "test",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9610/096100011.WAV",
+   "audio_sha256": "16bed58e77625647163cb643df1e63f38131c3577ef2ffe6bcf3fa453422309f",
+   "reference_text": "I MADE UP MY MIND TO GO AT ONCE.",
+   "targets": [
+    7,
+    6,
+    6
+   ],
+   "duration_s": 7.02
+  }
+ ]
+}

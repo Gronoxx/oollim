@@ -1,0 +1,6 @@
+=== trim-control start 2026-11-12T19:05:29-03:00 ===
+  large   free devolveu    384.2 MiB  trim devolveu     -0.1 MiB  codigo 1
+  small   free devolveu    375.1 MiB  trim devolveu      0.1 MiB  codigo 1
+  pinned  free devolveu      0.0 MiB  trim devolveu    375.2 MiB  codigo 1
+written: <scratch>/x2cost/trim-control.json
+=== trim-control exit 0 at 2026-11-12T19:05:29-03:00 ===

@@ -1,0 +1,43 @@
+=== dev500-A0 start 2026-11-19T18:08:17-03:00, MemAvailable 13.09 GiB, ceiling 11 GiB with no swap ===
+the three encoders are held across calls, re-checked against train-features as the pass runs
+scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161
+checking xeus, xlsr, phoneticxeus, ipa against train-features every 50 recordings
+<repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27712.92it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+quantizer.codevectors        | UNEXPECTED |  | 
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+25/500  3.26 s per utterance  instances touched nothing to count
+50/500  3.07 s per utterance  instances touched nothing to count
+75/500  3.03 s per utterance  instances touched nothing to count
+100/500  3.09 s per utterance  instances touched nothing to count
+125/500  3.04 s per utterance  instances touched nothing to count
+150/500  3.02 s per utterance  instances touched nothing to count
+175/500  3.00 s per utterance  instances touched nothing to count
+200/500  3.00 s per utterance  instances touched nothing to count
+225/500  2.96 s per utterance  instances touched nothing to count
+250/500  2.94 s per utterance  instances touched nothing to count
+275/500  2.93 s per utterance  instances touched nothing to count
+300/500  2.91 s per utterance  instances touched nothing to count
+325/500  2.90 s per utterance  instances touched nothing to count
+350/500  2.91 s per utterance  instances touched nothing to count
+375/500  2.97 s per utterance  instances touched nothing to count
+400/500  3.20 s per utterance  instances touched nothing to count
+425/500  3.26 s per utterance  instances touched nothing to count
+450/500  3.44 s per utterance  instances touched nothing to count
+475/500  3.56 s per utterance  instances touched nothing to count
+500/500  3.61 s per utterance  instances touched nothing to count
+
+written: <repo>/work/x2-products/dev500/per-utterance-A0/features-A0.npz
+=== dev500-A0 exit 0 at 2026-11-19T18:38:32-03:00 ===

@@ -1,0 +1,14 @@
+A2 against A0 on the reserved partition, reference group fixed on the whole sample, with the exact p: not shown to be equivalent, 46 of the 81 cells not equivalent (6 over everybody, 40 by group), of which 29 also exclude zero
+    accuracy/overall/spearman: not shown, and excludes zero
+    accuracy/overall/pearson: not shown, and excludes zero
+    accuracy/age/under 18/spearman: not shown, and excludes zero
+    accuracy/age/under 18/pearson: not shown, and excludes zero
+    accuracy/age/18 and over/spearman: not shown
+    accuracy/age/18 and over/pearson: not shown, and excludes zero
+    accuracy/age/18 and over/signed_error: not shown, and excludes zero
+    accuracy/gender/f/spearman: not shown
+    accuracy/gender/f/pearson: not shown
+    accuracy/gender/m/spearman: not shown, and excludes zero
+    accuracy/gender/m/pearson: not shown, and excludes zero
+    accuracy/gender/m/signed_error: not shown, and excludes zero
+written: <scratch>/x2-b20000/test-reading/A2/equivalence.json/equivalence.json

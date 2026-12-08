@@ -1,0 +1,103 @@
+{
+ "by_duration": {
+  "120": {
+   "boundaries_crossed": 4,
+   "peak_gib": 7.867313385009766,
+   "phase_that_sets_the_peak": "phoneticxeus",
+   "phases": {
+    "phoneticxeus": {
+     "hwm_gib": 7.867313385009766,
+     "hwm_kb": 8249476,
+     "rss_before_gib": 3.214221954345703,
+     "rss_before_kb": 3370356
+    },
+    "xeus": {
+     "hwm_gib": 7.654170989990234,
+     "hwm_kb": 8025980,
+     "rss_before_gib": 4.058391571044922,
+     "rss_before_kb": 4255532
+    },
+    "xlsr": {
+     "hwm_gib": 5.468517303466797,
+     "hwm_kb": 5734156,
+     "rss_before_gib": 1.9734840393066406,
+     "rss_before_kb": 2069348
+    }
+   }
+  },
+  "15": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.364448547363281,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "hwm_gib": 5.335651397705078,
+     "hwm_kb": 5594836,
+     "rss_before_gib": 2.557373046875,
+     "rss_before_kb": 2681600
+    },
+    "xeus": {
+     "hwm_gib": 5.364448547363281,
+     "hwm_kb": 5625032,
+     "rss_before_gib": 2.557220458984375,
+     "rss_before_kb": 2681440
+    },
+    "xlsr": {
+     "hwm_gib": 3.732219696044922,
+     "hwm_kb": 3913516,
+     "rss_before_gib": 2.928325653076172,
+     "rss_before_kb": 3070572
+    }
+   }
+  },
+  "60": {
+   "boundaries_crossed": 4,
+   "peak_gib": 6.158836364746094,
+   "phase_that_sets_the_peak": "phoneticxeus",
+   "phases": {
+    "phoneticxeus": {
+     "hwm_gib": 6.158836364746094,
+     "hwm_kb": 6458008,
+     "rss_before_gib": 4.017158508300781,
+     "rss_before_kb": 4212296
+    },
+    "xeus": {
+     "hwm_gib": 5.419792175292969,
+     "hwm_kb": 5683064,
+     "rss_before_gib": 2.5818099975585938,
+     "rss_before_kb": 2707224
+    },
+    "xlsr": {
+     "hwm_gib": 5.191883087158203,
+     "hwm_kb": 5444084,
+     "rss_before_gib": 4.018001556396484,
+     "rss_before_kb": 4213180
+    }
+   }
+  }
+ },
+ "e1": {
+  "attention_forwards": 152,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_installed": true,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "option": "A3",
+ "phase_order": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus"
+ ],
+ "schema_version": "x2-phase-peaks-v1",
+ "threads": 4,
+ "warmup_seconds_discarded": 55.406104691006476
+}

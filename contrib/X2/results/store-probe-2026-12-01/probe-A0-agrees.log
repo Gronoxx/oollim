@@ -1,0 +1,24 @@
+=== probe-A0-agrees start 2026-12-01T13:26:08-03:00, MemAvailable 18.74 GiB ===
+the three encoders are held across calls, re-checked against train-features as the pass runs
+scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161
+checking xeus, xlsr, phoneticxeus, ipa against train-features every 1 recordings
+<repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 28520.73it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+6/6  12.01 s per utterance  instances touched nothing to count
+
+written: <repo>/work/x2-products/store-probe-2026-12-01/probe-A0/features-A0.npz
+=== probe-A0-agrees exit 0 at 2026-12-01T13:27:33-03:00 ===

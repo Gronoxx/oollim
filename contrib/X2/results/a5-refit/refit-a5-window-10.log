@@ -1,0 +1,9 @@
+=== refit A5 window 10 start 2026-11-13T15:47:30-03:00 ===
+the w2v-BERT extraction was running on the GPU alongside this, so no time here is a measurement
+option store: 2500 recordings matched by id, blocks ['ipa', 'phoneticxeus', 'xeus', 'xlsr']
+A5 accuracy  rho 0.6818  blocks xeus+phoneticxeus+ipa
+A5 fluency   rho 0.7724  blocks xeus+xlsr
+A5 prosody   rho 0.7652  blocks xeus+xlsr
+
+written: <scratch>/x2cost/refit-a5-10/refit.json and <scratch>/x2cost/refit-a5-10/refit_predictions.npz
+=== refit A5 window 10 exit 0 at 2026-11-13T15:47:58-03:00 ===

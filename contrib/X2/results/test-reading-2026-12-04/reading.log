@@ -1,0 +1,8 @@
+self-check ok: 9 cases. A planted signal is recovered at spearman 0.931, the alphas separate by 0.1032 so the choice carries information, and it is chosen as 10 whether or not the test targets are moved
+training rows 2000, test rows 2500, no recording in both
+A4 layers read from contrib/X2/results/equivalence-a2a4-2026-12-04/refit-A4.json: phoneticxeus 15/13/13, xeus 16/15/15, xlsr 16/11/18
+A0: accuracy alpha 10, fluency alpha 1, prosody alpha 1
+A2: accuracy alpha 10, fluency alpha 10, prosody alpha 10
+A4: accuracy alpha 10, fluency alpha 10, prosody alpha 10
+
+written: <repo>/work/x2-products/test-reading-2026-12-04/test-reading.json

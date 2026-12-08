@@ -1,0 +1,11 @@
+features-A1.npz, the A1 features of the 2,500 recordings of the X4 training store.
+Not committed: 132887065 bytes, which is too large for this repository and reproducible.
+sha256 0bdad96545cecb49ff5e7d8b61b68e9a119a6595e4acc45633dbabfef8c11c72
+
+How to reproduce it: contrib/X2/extract_option.py with --option A1, the manifest
+of that store, four threads, --persistent --verify-once --trim and the store as
+--reference-store with --reference-every 50. The run of 1 December 2026 took
+2 h 36 min 50 s and its report is extract-A1.json beside this file, including the
+51 reference readings of exactly zero.
+The predictions the equivalence test rests on ARE committed, in
+refit_predictions.npz, so the test can be rerun without the features.

@@ -1,0 +1,141 @@
+{
+ "blocks_in_the_model": 19,
+ "cases": {
+  "expanded mask (1,1,T,T) bool, default backend": {
+   "grew_gib": 0.17249298095703125,
+   "output_shape": [
+    1,
+    8,
+    6000,
+    128
+   ],
+   "peak_resident_gib": 0.7442436218261719,
+   "rss_before_gib": 0.5717506408691406,
+   "seconds": 0.4396617089805659,
+   "tables_worth_of_growth": 0.16077511111111112
+  },
+  "key padding mask (1,1,1,T) bool, default backend": {
+   "grew_gib": 0.038234710693359375,
+   "output_shape": [
+    1,
+    8,
+    6000,
+    128
+   ],
+   "peak_resident_gib": 0.6098861694335938,
+   "rss_before_gib": 0.5716514587402344,
+   "seconds": 0.4183894029993098,
+   "tables_worth_of_growth": 0.03563733333333333
+  },
+  "key padding mask (1,1,1,T) bool, flash backend forced": {
+   "grew_gib": 0.03661346435546875,
+   "output_shape": [
+    1,
+    8,
+    6000,
+    128
+   ],
+   "peak_resident_gib": 0.6081047058105469,
+   "rss_before_gib": 0.5714912414550781,
+   "seconds": 0.4140899920021184,
+   "tables_worth_of_growth": 0.034126222222222224
+  },
+  "key padding mask (1,1,1,T) bool, math backend forced": {
+   "grew_gib": 2.459014892578125,
+   "output_shape": [
+    1,
+    8,
+    6000,
+    128
+   ],
+   "peak_resident_gib": 3.0304527282714844,
+   "rss_before_gib": 0.5714378356933594,
+   "seconds": 0.9249456359830219,
+   "tables_worth_of_growth": 2.291968
+  },
+  "key padding mask as float bias, default backend": {
+   "grew_gib": 0.037761688232421875,
+   "output_shape": [
+    1,
+    8,
+    6000,
+    128
+   ],
+   "peak_resident_gib": 0.6092605590820312,
+   "rss_before_gib": 0.5714988708496094,
+   "seconds": 0.41825228100060485,
+   "tables_worth_of_growth": 0.03519644444444445
+  },
+  "no mask, default backend": {
+   "grew_gib": 0.03568267822265625,
+   "output_shape": [
+    1,
+    8,
+    6000,
+    128
+   ],
+   "peak_resident_gib": 0.6070747375488281,
+   "rss_before_gib": 0.5713920593261719,
+   "seconds": 0.4249452490184922,
+   "tables_worth_of_growth": 0.033258666666666666
+  },
+  "no mask, flash backend forced": {
+   "grew_gib": 0.03741455078125,
+   "output_shape": [
+    1,
+    8,
+    6000,
+    128
+   ],
+   "peak_resident_gib": 0.6091117858886719,
+   "rss_before_gib": 0.5716972351074219,
+   "seconds": 0.41956317200674675,
+   "tables_worth_of_growth": 0.03487288888888889
+  },
+  "no mask, math backend forced": {
+   "grew_gib": 2.456787109375,
+   "output_shape": [
+    1,
+    8,
+    6000,
+    128
+   ],
+   "peak_resident_gib": 3.0283584594726562,
+   "rss_before_gib": 0.5715713500976562,
+   "seconds": 0.8133231500105467,
+   "tables_worth_of_growth": 2.2898915555555557
+  }
+ },
+ "cheapest": {
+  "case": "no mask, default backend",
+  "grew_gib": 0.03568267822265625
+ },
+ "control": {
+  "case": "key padding mask (1,1,1,T) bool, math backend forced",
+  "floor_in_tables": 0.5,
+  "measured_in_tables": 2.291968,
+  "passed": true
+ },
+ "dearest": {
+  "case": "key padding mask (1,1,1,T) bool, math backend forced",
+  "grew_gib": 2.459014892578125
+ },
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 6,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "features": 1024,
+ "frames": 6000,
+ "head_dim": 128,
+ "heads": 8,
+ "one_case_per_process": true,
+ "one_table_gib": 1.0728836059570312,
+ "schema_version": "x2-attention-table-v1",
+ "shapes_from": "xeus_config.yaml: output_size 1024, attention_heads 8, num_blocks 19",
+ "spread_gib": 2.4233322143554688
+}

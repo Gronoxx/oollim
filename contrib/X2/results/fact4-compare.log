@@ -1,0 +1,8 @@
+=== f4-compare start 2026-11-12T19:07:20-03:00 ===
+3 utterances, 6161 features each
+array_equal True, bitwise True, largest difference 0.000e+00, rows differing 0, columns differing 0
+the one-bit probe is detected by every measure: {'array_equal': True, 'bitwise': True, 'rows': True}
+
+identical, so the hook does not touch the arithmetic and no feature already extracted needs redoing
+written: <scratch>/x2cost/fact4/feature-identity.json
+=== f4-compare exit 0 at 2026-11-12T19:07:20-03:00 ===

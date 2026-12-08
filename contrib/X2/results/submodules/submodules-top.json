@@ -1,0 +1,95 @@
+{
+ "by_duration": {
+  "120": {
+   "by_child": {
+    "encoder": {
+     "entered": 1,
+     "grew_gib": 5.02264404296875,
+     "hwm_gib": 7.818614959716797,
+     "rss_at_entry_gib": 2.795970916748047,
+     "seconds": 48.00090307699975,
+     "started": 11851.830588724
+    },
+    "frontend": {
+     "entered": 1,
+     "grew_gib": 2.3364715576171875,
+     "hwm_gib": 5.453685760498047,
+     "rss_at_entry_gib": 3.1172142028808594,
+     "seconds": 8.283246353999857,
+     "started": 11843.529266538
+    },
+    "preencoder": {
+     "entered": 1,
+     "grew_gib": 9.1552734375e-05,
+     "hwm_gib": 2.8530654907226562,
+     "rss_at_entry_gib": 2.8529739379882812,
+     "seconds": 0.017368157001328655,
+     "started": 11851.812645142
+    }
+   },
+   "child_that_sets_the_peak": "encoder",
+   "children_in_declaration_order": [
+    "frontend",
+    "preencoder",
+    "encoder"
+   ],
+   "children_that_never_ran": [],
+   "peak_gib": 7.818614959716797
+  },
+  "60": {
+   "by_child": {
+    "encoder": {
+     "entered": 1,
+     "grew_gib": 1.3595809936523438,
+     "hwm_gib": 4.403530120849609,
+     "rss_at_entry_gib": 3.0439491271972656,
+     "seconds": 17.73892801599868,
+     "started": 11770.548346482
+    },
+    "frontend": {
+     "entered": 1,
+     "grew_gib": 1.2807884216308594,
+     "hwm_gib": 4.323310852050781,
+     "rss_at_entry_gib": 3.042522430419922,
+     "seconds": 3.2628491789982945,
+     "started": 11767.276550435
+    },
+    "preencoder": {
+     "entered": 1,
+     "grew_gib": 3.0517578125e-05,
+     "hwm_gib": 3.0439491271972656,
+     "rss_at_entry_gib": 3.0439186096191406,
+     "seconds": 0.0087466860004497,
+     "started": 11770.539503998
+    }
+   },
+   "child_that_sets_the_peak": "encoder",
+   "children_in_declaration_order": [
+    "frontend",
+    "preencoder",
+    "encoder"
+   ],
+   "children_that_never_ran": [],
+   "peak_gib": 4.403530120849609
+  }
+ },
+ "e1": {
+  "attention_forwards": 114,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "level": "the encoder itself",
+ "option": "A0",
+ "schema_version": "x2-xeus-submodules-v1",
+ "threads": 4,
+ "warmup_seconds_discarded": 34.224762494999595
+}

@@ -1,0 +1,170 @@
+{
+ "schema_version": "x2-persistent-timing-v1",
+ "option": "A3",
+ "window_seconds": null,
+ "option_state": {
+  "modules_converted": 3,
+  "layers_replaced": 567,
+  "already_converted": 28012,
+  "linear_layers_named": 567,
+  "linear_layers_quantized": 567,
+  "engine": "fbgemm",
+  "engine_pinned_from": "x86",
+  "engines_supported": [
+   "qnnpack",
+   "onednn",
+   "x86",
+   "fbgemm"
+  ],
+  "before": {
+   "plain": 210,
+   "quantized": 0
+  },
+  "after": {
+   "plain": 0,
+   "quantized": 210
+  },
+  "first_names": [
+   "preencoder.linear_out",
+   "encoder.encoders.0.attn.linear_q",
+   "encoder.encoders.0.attn.linear_k",
+   "encoder.encoders.0.attn.linear_v",
+   "encoder.encoders.0.attn.linear_out"
+  ]
+ },
+ "option_instances_touched": 567,
+ "utterances": 20,
+ "recording_ids": [
+  "000010011",
+  "000010035",
+  "000010053",
+  "000010063",
+  "000010069",
+  "000010075",
+  "000010089",
+  "000010095",
+  "000010106",
+  "000010113",
+  "000010115",
+  "000010121",
+  "000010122",
+  "000010133",
+  "000010135",
+  "000010140",
+  "000010145",
+  "000010149",
+  "000010168",
+  "000010173"
+ ],
+ "manifest": "train-features/manifest.json",
+ "first_utterance_seconds": 89.59931920600502,
+ "seconds_per_utterance_after_the_first": 6.681289949895137,
+ "seconds_per_utterance_including_the_first": 10.827191412700632,
+ "all_seconds": [
+  89.59931920600502,
+  7.242432651000854,
+  6.85493413900258,
+  6.79063223599951,
+  6.682946963999711,
+  6.593442008001148,
+  6.757183993999206,
+  6.722371253003075,
+  6.253094187995885,
+  6.623428152997803,
+  6.635910349999904,
+  6.763076936003927,
+  6.796208599997044,
+  6.593559326000104,
+  6.741776424998534,
+  6.848217291000765,
+  6.9060721730056684,
+  6.815915302002395,
+  6.091611087998899,
+  6.23169597100059
+ ],
+ "persistent_record": {
+  "builds_avoided": 38,
+  "builds_done": 2,
+  "encoders_held": {},
+  "phonetic_builds_avoided": 19,
+  "phonetic_builds_done": 1
+ },
+ "threads": 4,
+ "scorer_blocks": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus",
+  "ipa"
+ ],
+ "scorer_width": 6161,
+ "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+ "machine_before": {
+  "swap_in_use_kb": 2533276,
+  "swap_in_use_mib": 2473.90234375,
+  "memory_available_kb": 12169536,
+  "memory_available_gib": 11.60577392578125,
+  "own_rss_kb": 22084,
+  "own_rss_gib": 0.021060943603515625,
+  "memory_available_without_us_kb": 12191620,
+  "memory_available_without_us_gib": 11.626834869384766,
+  "foreign_processes_above_1_gib": []
+ },
+ "machine_after": {
+  "swap_in_use_kb": 2528164,
+  "swap_in_use_mib": 2468.91015625,
+  "memory_available_kb": 7615028,
+  "memory_available_gib": 7.262256622314453,
+  "own_rss_kb": 4983288,
+  "own_rss_gib": 4.752433776855469,
+  "memory_available_without_us_kb": 12598316,
+  "memory_available_without_us_gib": 12.014690399169922,
+  "foreign_processes_above_1_gib": []
+ },
+ "is_measurement": true,
+ "times_are_for_this_host": true,
+ "host": {
+  "schema_version": "host-facts-v1",
+  "kernel": "Linux 6.18.44-1-lts",
+  "cpu": {
+   "model": "Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz",
+   "sockets": 1,
+   "cores": 6,
+   "threads": 12,
+   "instruction_sets": {
+    "avx": true,
+    "avx2": true,
+    "avx512f": false,
+    "avx512_vnni": false,
+    "avx_vnni": false,
+    "f16c": true,
+    "fma": true
+   }
+  },
+  "memory": {
+   "total_gib": 15.52,
+   "swap_total_gib": 11.88
+  },
+  "gpu": {
+   "read": true,
+   "cards": [
+    {
+     "name": "NVIDIA GeForce GTX 1660 SUPER",
+     "memory_total_mib": 6144,
+     "driver": "610.57.04",
+     "compute_capability": "7.5"
+    }
+   ]
+  },
+  "digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6"
+ },
+ "host_block": "HOST.json",
+ "verify_once": {
+  "enabled": false,
+  "calls": 0,
+  "misses": 0,
+  "bytes": 0
+ },
+ "card_was_idle_before_and_after": true,
+ "note": "the first utterance carries the cold page cache and the two encoder builds this path does once, so it is reported separately rather than dropped, since dropping it would be a choice made inside the data",
+ "what_the_control_is": "the block comparison against the release store is the control for a pass of an option that leaves some block untouched. It cannot be the control for one that leaves none, and UNTOUCHED_BY gives () for A3 and A5 for that reason. So the control here is the installer receipt, option_instances_touched, which is refused when it is zero for any option other than A0."
+}

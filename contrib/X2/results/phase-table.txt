@@ -1,0 +1,70 @@
+option  E1      s phase          peak GiB  resident GiB
+A0      no     15 xeus              5.154         2.976
+A0      no     15 xlsr              3.084         3.085
+A0      no     15 phoneticxeus      5.117         1.210
+A0      no     60 xeus              7.216         1.215
+A0      no     60 xlsr              3.358         1.584
+A0      no     60 phoneticxeus      8.354         2.184
+A0      no     15 = peak            5.154   set by xeus
+A0      no     60 = peak            8.354   set by phoneticxeus
+
+A0      yes    15 xeus              5.150         2.995
+A0      yes    15 xlsr              4.138         2.963
+A0      yes    15 phoneticxeus      5.115         2.963
+A0      yes    60 xeus              5.184         2.966
+A0      yes    60 xlsr              4.195         3.021
+A0      yes    60 phoneticxeus      5.177         3.020
+A0      yes   120 xeus              7.580         3.030
+A0      yes   120 xlsr              5.224         2.985
+A0      yes   120 phoneticxeus      7.578         3.001
+A0      yes    15 = peak            5.150   set by xeus
+A0      yes    60 = peak            5.184   set by xeus
+A0      yes   120 = peak            7.580   set by xeus
+                  E1 proved active: 152 attention forwards, 0 maps retained
+
+A1      no     15 xeus              5.151         2.974
+A1      no     15 xlsr              2.867         1.693
+A1      no     15 phoneticxeus      5.119         1.692
+A1      no     60 xeus              9.048         1.719
+A1      no     60 xlsr              3.926         2.753
+A1      no     60 phoneticxeus      4.994         2.751
+A1      no     15 = peak            5.151   set by xeus
+A1      no     60 = peak            9.048   set by xeus
+
+A1      yes    15 xeus              5.142         2.972
+A1      yes    15 xlsr              2.819         1.644
+A1      yes    15 phoneticxeus      5.114         1.644
+A1      yes    60 xeus              5.170         1.669
+A1      yes    60 xlsr              4.243         3.069
+A1      yes    60 phoneticxeus      5.210         3.068
+A1      yes   120 xeus              7.780         3.043
+A1      yes   120 xlsr              5.699         3.095
+A1      yes   120 phoneticxeus      5.678         3.107
+A1      yes    15 = peak            5.142   set by xeus
+A1      yes    60 = peak            5.210   set by phoneticxeus
+A1      yes   120 = peak            7.780   set by xeus
+                  E1 proved active: 152 attention forwards, 0 maps retained
+
+A3      no     15 xeus              5.386         3.126
+A3      no     15 xlsr              3.606         2.431
+A3      no     15 phoneticxeus      5.354         2.431
+A3      no     60 xeus              7.059         2.651
+A3      no     60 xlsr              4.617         1.926
+A3      no     60 phoneticxeus      9.777         3.444
+A3      no     15 = peak            5.386   set by xeus
+A3      no     60 = peak            9.777   set by phoneticxeus
+
+A3      yes    15 xeus              5.364         2.557
+A3      yes    15 xlsr              3.732         2.928
+A3      yes    15 phoneticxeus      5.336         2.557
+A3      yes    60 xeus              5.420         2.582
+A3      yes    60 xlsr              5.192         4.018
+A3      yes    60 phoneticxeus      6.159         4.017
+A3      yes   120 xeus              7.654         4.058
+A3      yes   120 xlsr              5.469         1.973
+A3      yes   120 phoneticxeus      7.867         3.214
+A3      yes    15 = peak            5.364   set by xeus
+A3      yes    60 = peak            6.159   set by phoneticxeus
+A3      yes   120 = peak            7.867   set by phoneticxeus
+                  E1 proved active: 152 attention forwards, 0 maps retained
+

@@ -1,0 +1,118 @@
+{
+ "by_block": {
+  "ipa": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 17
+  },
+  "phoneticxeus": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  },
+  "xeus": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  },
+  "xlsr": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  }
+ },
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "identical": true,
+ "machine_after": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 5.738483428955078,
+  "memory_available_kb": 6017236,
+  "memory_available_without_us_gib": 12.014881134033203,
+  "memory_available_without_us_kb": 12598516,
+  "own_rss_gib": 6.276397705078125,
+  "own_rss_kb": 6581280,
+  "swap_in_use_kb": 2622756,
+  "swap_in_use_mib": 2561.28515625
+ },
+ "machine_before": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 11.665885925292969,
+  "memory_available_kb": 12232568,
+  "memory_available_without_us_gib": 12.279911041259766,
+  "memory_available_without_us_kb": 12876420,
+  "own_rss_gib": 0.6140251159667969,
+  "own_rss_kb": 643852,
+  "swap_in_use_kb": 1936176,
+  "swap_in_use_mib": 1890.796875
+ },
+ "note": "Identity only. Both paths ran on a shared machine, so neither time here is a measurement of either path, and the peak is not the peak of a pass: the release path ran first in the same process and left its own high-water mark behind.",
+ "one_bit_probe_detected": true,
+ "option": "A0",
+ "option_receipts": {
+  "per_call": {
+   "baseline": true,
+   "changed": "nothing",
+   "option": "A0",
+   "patched": 0
+  },
+  "persistent": {
+   "baseline": true,
+   "changed": "nothing",
+   "option": "A0",
+   "patched": 0
+  }
+ },
+ "persistent_record": {
+  "builds_avoided": 38,
+  "builds_done": 2,
+  "encoders_held": {},
+  "held_at_the_end": {
+   "encoders": 2,
+   "phonetic": 1
+  },
+  "phonetic_builds_avoided": 19,
+  "phonetic_builds_done": 1,
+  "weights_held_gib": 5.470000000000001
+ },
+ "recording_ids": [
+  "000030012",
+  "000050003",
+  "001040022",
+  "001200146",
+  "009810029",
+  "010120008",
+  "011560192",
+  "013360001",
+  "015010004",
+  "021680007",
+  "022520226",
+  "024500006",
+  "029370015",
+  "030830001",
+  "050290126",
+  "054140003",
+  "080020001",
+  "081530002",
+  "096100011",
+  "096140002"
+ ],
+ "recordings": 20,
+ "recordings_that_differ": [],
+ "schema_version": "x2-persistent-identity-v1",
+ "seconds_for_both_paths": 680.6153495199997,
+ "timings_are_not_a_measurement": true,
+ "weights_gib": {
+  "phoneticxeus": 2.14,
+  "xeus": 2.15,
+  "xlsr": 1.18
+ },
+ "window_seconds": null
+}

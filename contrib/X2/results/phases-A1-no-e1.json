@@ -1,0 +1,73 @@
+{
+ "by_duration": {
+  "15": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.151115417480469,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "hwm_gib": 5.118541717529297,
+     "hwm_kb": 5367180,
+     "rss_before_gib": 1.6920242309570312,
+     "rss_before_kb": 1774216
+    },
+    "xeus": {
+     "hwm_gib": 5.151115417480469,
+     "hwm_kb": 5401336,
+     "rss_before_gib": 2.973804473876953,
+     "rss_before_kb": 3118260
+    },
+    "xlsr": {
+     "hwm_gib": 2.8666839599609375,
+     "hwm_kb": 3005936,
+     "rss_before_gib": 1.6928596496582031,
+     "rss_before_kb": 1775092
+    }
+   }
+  },
+  "60": {
+   "boundaries_crossed": 4,
+   "peak_gib": 9.048454284667969,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "hwm_gib": 4.993690490722656,
+     "hwm_kb": 5236264,
+     "rss_before_gib": 2.7507095336914062,
+     "rss_before_kb": 2884328
+    },
+    "xeus": {
+     "hwm_gib": 9.048454284667969,
+     "hwm_kb": 9487992,
+     "rss_before_gib": 1.7192115783691406,
+     "rss_before_kb": 1802724
+    },
+    "xlsr": {
+     "hwm_gib": 3.925506591796875,
+     "hwm_kb": 4116192,
+     "rss_before_gib": 2.752513885498047,
+     "rss_before_kb": 2886220
+    }
+   }
+  }
+ },
+ "e1_installed": false,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "option": "A1",
+ "phase_order": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus"
+ ],
+ "schema_version": "x2-phase-peaks-v1",
+ "threads": 4,
+ "warmup_seconds_discarded": 51.20113455099636
+}

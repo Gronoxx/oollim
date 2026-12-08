@@ -1,0 +1,3388 @@
+{
+ "applied": {
+  "baseline": true,
+  "changed": "nothing",
+  "option": "A0",
+  "patched": 0
+ },
+ "applied_note": "the count is of instances the option reached, and the already_patched and already_converted fields beside it are instances that already carried the change, so a figure that is short says so",
+ "cache": "<repo>/work/x2-products/dev500/cache-A0",
+ "cache_key": {
+  "blocks": [
+   "xeus",
+   "xlsr",
+   "phoneticxeus",
+   "ipa"
+  ],
+  "e1_installed": true,
+  "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+  "option": "A0",
+  "runner_sha256": "46b73bc1476d73df48e7ec01032561f71338e20991db401944f7bce858994d23",
+  "width": 6161
+ },
+ "e1": {
+  "attention_forwards": 19000,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_absent_note": null,
+ "e1_installed": true,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "extracted_in_this_run": 500,
+ "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+ "failures": [],
+ "first_utterance_seconds": 21.062759049000306,
+ "inheritance": {
+  "enabled": false,
+  "extracted_because_longer": 0,
+  "inherited": 0,
+  "proof_differences": [],
+  "proved": 0,
+  "window_seconds": null
+ },
+ "inheritance_detail": {
+  "inherited": [],
+  "proof_differences": []
+ },
+ "machine_after": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 10.201644897460938,
+  "memory_available_kb": 10697200,
+  "memory_available_without_us_gib": 13.453041076660156,
+  "memory_available_without_us_kb": 14106536,
+  "own_rss_gib": 3.2513961791992188,
+  "own_rss_kb": 3409336,
+  "swap_in_use_kb": 922548,
+  "swap_in_use_mib": 900.92578125
+ },
+ "machine_before": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 12.754505157470703,
+  "memory_available_kb": 13374068,
+  "memory_available_without_us_gib": 13.316722869873047,
+  "memory_available_without_us_kb": 13963596,
+  "own_rss_gib": 0.5622177124023438,
+  "own_rss_kb": 589528,
+  "swap_in_use_kb": 932680,
+  "swap_in_use_mib": 910.8203125,
+  "swap_out_pages_per_second": 0.0,
+  "swap_rate_sampled_over_seconds": 2.0
+ },
+ "manifest": "<repo>/contrib/X2/results/dev500-manifest.json",
+ "mechanism": "nothing is changed. It is the baseline every other option is measured against.",
+ "not_a_measurement_reason": null,
+ "option": "A0",
+ "pauses": [],
+ "persistent": {
+  "builds_avoided": 998,
+  "builds_done": 2,
+  "encoders_held": {},
+  "held_at_the_end": {
+   "encoders": 2,
+   "phonetic": 1
+  },
+  "phonetic_builds_avoided": 499,
+  "phonetic_builds_done": 1,
+  "weights_held_gib": 5.470000000000001
+ },
+ "reference_blocks_checked": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus",
+  "ipa"
+ ],
+ "reference_checks": [
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 1,
+   "recording_id": "000010011"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 1,
+   "recording_id": "000010011"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 1,
+   "recording_id": "000010011"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 1,
+   "recording_id": "000010011"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 51,
+   "recording_id": "009600205"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 51,
+   "recording_id": "009600205"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 51,
+   "recording_id": "009600205"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 51,
+   "recording_id": "009600205"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 101,
+   "recording_id": "013720023"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 101,
+   "recording_id": "013720023"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 101,
+   "recording_id": "013720023"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 101,
+   "recording_id": "013720023"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 151,
+   "recording_id": "020340098"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 151,
+   "recording_id": "020340098"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 151,
+   "recording_id": "020340098"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 151,
+   "recording_id": "020340098"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 201,
+   "recording_id": "021290009"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 201,
+   "recording_id": "021290009"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 201,
+   "recording_id": "021290009"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 201,
+   "recording_id": "021290009"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 251,
+   "recording_id": "022510230"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 251,
+   "recording_id": "022510230"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 251,
+   "recording_id": "022510230"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 251,
+   "recording_id": "022510230"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 301,
+   "recording_id": "054080004"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 301,
+   "recording_id": "054080004"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 301,
+   "recording_id": "054080004"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 301,
+   "recording_id": "054080004"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 351,
+   "recording_id": "075510091"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 351,
+   "recording_id": "075510091"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 351,
+   "recording_id": "075510091"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 351,
+   "recording_id": "075510091"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 401,
+   "recording_id": "096110001"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 401,
+   "recording_id": "096110001"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 401,
+   "recording_id": "096110001"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 401,
+   "recording_id": "096110001"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 451,
+   "recording_id": "096280021"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 451,
+   "recording_id": "096280021"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 451,
+   "recording_id": "096280021"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 451,
+   "recording_id": "096280021"
+  },
+  {
+   "block": "xeus",
+   "max_abs_difference": 0.0,
+   "position": 500,
+   "recording_id": "096490020"
+  },
+  {
+   "block": "xlsr",
+   "max_abs_difference": 0.0,
+   "position": 500,
+   "recording_id": "096490020"
+  },
+  {
+   "block": "phoneticxeus",
+   "max_abs_difference": 0.0,
+   "position": 500,
+   "recording_id": "096490020"
+  },
+  {
+   "block": "ipa",
+   "max_abs_difference": 0.0,
+   "position": 500,
+   "recording_id": "096490020"
+  }
+ ],
+ "reference_checks_expected": 40,
+ "reference_store": "<repo>/work/X4/train-features",
+ "schema_version": "x2-option-features-v1",
+ "seconds": 1803.8,
+ "seconds_paused": 0,
+ "seconds_per_utterance": 3.604399781639957,
+ "taken_from_the_cache": 0,
+ "timing_note": "the first utterance carries the cold page cache and is reported separately rather than dropped, since dropping it would be a choice made inside the data",
+ "timings": [
+  {
+   "audio_seconds": 2.56,
+   "position": 1,
+   "recording_id": "000010011",
+   "seconds": 21.062759049000306
+  },
+  {
+   "audio_seconds": 3.42,
+   "position": 2,
+   "recording_id": "000010035",
+   "seconds": 2.7751803990013286
+  },
+  {
+   "audio_seconds": 3.34,
+   "position": 3,
+   "recording_id": "000010053",
+   "seconds": 2.690418606000094
+  },
+  {
+   "audio_seconds": 3.3,
+   "position": 4,
+   "recording_id": "000010063",
+   "seconds": 2.6767547170002217
+  },
+  {
+   "audio_seconds": 3.0,
+   "position": 5,
+   "recording_id": "000010069",
+   "seconds": 2.5334396439993725
+  },
+  {
+   "audio_seconds": 2.58,
+   "position": 6,
+   "recording_id": "000010075",
+   "seconds": 2.3507699700003286
+  },
+  {
+   "audio_seconds": 3.06,
+   "position": 7,
+   "recording_id": "000010089",
+   "seconds": 2.5385106289995747
+  },
+  {
+   "audio_seconds": 2.96,
+   "position": 8,
+   "recording_id": "000010095",
+   "seconds": 2.4850542040003347
+  },
+  {
+   "audio_seconds": 2.12,
+   "position": 9,
+   "recording_id": "000010106",
+   "seconds": 2.0738607160001266
+  },
+  {
+   "audio_seconds": 2.98,
+   "position": 10,
+   "recording_id": "000010113",
+   "seconds": 2.562895416998799
+  },
+  {
+   "audio_seconds": 2.98,
+   "position": 11,
+   "recording_id": "000010115",
+   "seconds": 2.529749567000181
+  },
+  {
+   "audio_seconds": 3.3,
+   "position": 12,
+   "recording_id": "000010121",
+   "seconds": 2.6802281719992607
+  },
+  {
+   "audio_seconds": 3.4,
+   "position": 13,
+   "recording_id": "000010122",
+   "seconds": 2.7469469379993825
+  },
+  {
+   "audio_seconds": 2.86,
+   "position": 14,
+   "recording_id": "000010133",
+   "seconds": 2.491048674000922
+  },
+  {
+   "audio_seconds": 3.2,
+   "position": 15,
+   "recording_id": "000010135",
+   "seconds": 2.6221497300011833
+  },
+  {
+   "audio_seconds": 3.32,
+   "position": 16,
+   "recording_id": "000010140",
+   "seconds": 2.724171682000815
+  },
+  {
+   "audio_seconds": 3.48,
+   "position": 17,
+   "recording_id": "000010145",
+   "seconds": 2.8091034360004414
+  },
+  {
+   "audio_seconds": 3.26,
+   "position": 18,
+   "recording_id": "000010149",
+   "seconds": 2.677071418000196
+  },
+  {
+   "audio_seconds": 1.66,
+   "position": 19,
+   "recording_id": "000010168",
+   "seconds": 1.8495378420011548
+  },
+  {
+   "audio_seconds": 2.04,
+   "position": 20,
+   "recording_id": "000010173",
+   "seconds": 2.0712852710003062
+  },
+  {
+   "audio_seconds": 2.36,
+   "position": 21,
+   "recording_id": "000260001",
+   "seconds": 2.223755794000681
+  },
+  {
+   "audio_seconds": 3.16,
+   "position": 22,
+   "recording_id": "000260011",
+   "seconds": 2.6514852450000035
+  },
+  {
+   "audio_seconds": 3.2,
+   "position": 23,
+   "recording_id": "000260015",
+   "seconds": 2.6266777390010247
+  },
+  {
+   "audio_seconds": 2.92,
+   "position": 24,
+   "recording_id": "000260032",
+   "seconds": 2.5065848150006786
+  },
+  {
+   "audio_seconds": 2.88,
+   "position": 25,
+   "recording_id": "000260033",
+   "seconds": 2.4717133390004165
+  },
+  {
+   "audio_seconds": 2.94,
+   "position": 26,
+   "recording_id": "000260039",
+   "seconds": 2.549607807999564
+  },
+  {
+   "audio_seconds": 2.54,
+   "position": 27,
+   "recording_id": "000260048",
+   "seconds": 2.2891954370006715
+  },
+  {
+   "audio_seconds": 2.56,
+   "position": 28,
+   "recording_id": "000260050",
+   "seconds": 2.3094488980004826
+  },
+  {
+   "audio_seconds": 3.46,
+   "position": 29,
+   "recording_id": "000260052",
+   "seconds": 2.776019909000752
+  },
+  {
+   "audio_seconds": 3.34,
+   "position": 30,
+   "recording_id": "000260069",
+   "seconds": 2.7070436730009533
+  },
+  {
+   "audio_seconds": 2.4,
+   "position": 31,
+   "recording_id": "000260075",
+   "seconds": 2.2096975940003176
+  },
+  {
+   "audio_seconds": 3.28,
+   "position": 32,
+   "recording_id": "000260091",
+   "seconds": 2.676053172999673
+  },
+  {
+   "audio_seconds": 3.18,
+   "position": 33,
+   "recording_id": "000260095",
+   "seconds": 2.637869052001406
+  },
+  {
+   "audio_seconds": 3.38,
+   "position": 34,
+   "recording_id": "000260096",
+   "seconds": 2.7317856610006856
+  },
+  {
+   "audio_seconds": 3.86,
+   "position": 35,
+   "recording_id": "000260112",
+   "seconds": 2.991630972999701
+  },
+  {
+   "audio_seconds": 4.16,
+   "position": 36,
+   "recording_id": "000260115",
+   "seconds": 3.1548760890000267
+  },
+  {
+   "audio_seconds": 3.8,
+   "position": 37,
+   "recording_id": "000260121",
+   "seconds": 2.979525040000226
+  },
+  {
+   "audio_seconds": 2.36,
+   "position": 38,
+   "recording_id": "000260126",
+   "seconds": 2.201871425000718
+  },
+  {
+   "audio_seconds": 2.64,
+   "position": 39,
+   "recording_id": "000260133",
+   "seconds": 2.3478311849994498
+  },
+  {
+   "audio_seconds": 2.54,
+   "position": 40,
+   "recording_id": "000260166",
+   "seconds": 2.327296240000578
+  },
+  {
+   "audio_seconds": 3.4,
+   "position": 41,
+   "recording_id": "009600062",
+   "seconds": 2.7851516019982228
+  },
+  {
+   "audio_seconds": 6.68,
+   "position": 42,
+   "recording_id": "009600113",
+   "seconds": 4.670349951000389
+  },
+  {
+   "audio_seconds": 4.64,
+   "position": 43,
+   "recording_id": "009600118",
+   "seconds": 3.433540620999338
+  },
+  {
+   "audio_seconds": 2.98,
+   "position": 44,
+   "recording_id": "009600120",
+   "seconds": 2.5377646640008606
+  },
+  {
+   "audio_seconds": 4.24,
+   "position": 45,
+   "recording_id": "009600127",
+   "seconds": 3.21927161900021
+  },
+  {
+   "audio_seconds": 4.16,
+   "position": 46,
+   "recording_id": "009600129",
+   "seconds": 3.1454594189999625
+  },
+  {
+   "audio_seconds": 5.92,
+   "position": 47,
+   "recording_id": "009600133",
+   "seconds": 4.174071002000346
+  },
+  {
+   "audio_seconds": 3.42,
+   "position": 48,
+   "recording_id": "009600140",
+   "seconds": 2.773242510000273
+  },
+  {
+   "audio_seconds": 3.18,
+   "position": 49,
+   "recording_id": "009600186",
+   "seconds": 2.6303293999990274
+  },
+  {
+   "audio_seconds": 4.88,
+   "position": 50,
+   "recording_id": "009600190",
+   "seconds": 3.559551897998972
+  },
+  {
+   "audio_seconds": 4.56,
+   "position": 51,
+   "recording_id": "009600205",
+   "seconds": 3.384804437000639
+  },
+  {
+   "audio_seconds": 2.56,
+   "position": 52,
+   "recording_id": "009600215",
+   "seconds": 2.289870589000202
+  },
+  {
+   "audio_seconds": 3.0,
+   "position": 53,
+   "recording_id": "009600262",
+   "seconds": 2.565552984000533
+  },
+  {
+   "audio_seconds": 4.08,
+   "position": 54,
+   "recording_id": "009600267",
+   "seconds": 3.1657010540002375
+  },
+  {
+   "audio_seconds": 3.86,
+   "position": 55,
+   "recording_id": "009600270",
+   "seconds": 3.0293815409986564
+  },
+  {
+   "audio_seconds": 3.18,
+   "position": 56,
+   "recording_id": "009600287",
+   "seconds": 2.6203690849997656
+  },
+  {
+   "audio_seconds": 5.5,
+   "position": 57,
+   "recording_id": "009600335",
+   "seconds": 3.9159925109997857
+  },
+  {
+   "audio_seconds": 5.44,
+   "position": 58,
+   "recording_id": "009600337",
+   "seconds": 3.8496806820003258
+  },
+  {
+   "audio_seconds": 4.2,
+   "position": 59,
+   "recording_id": "009600338",
+   "seconds": 3.1826220200000535
+  },
+  {
+   "audio_seconds": 2.76,
+   "position": 60,
+   "recording_id": "009600343",
+   "seconds": 2.4215855469992675
+  },
+  {
+   "audio_seconds": 3.76,
+   "position": 61,
+   "recording_id": "010920012",
+   "seconds": 2.942894907999289
+  },
+  {
+   "audio_seconds": 5.14,
+   "position": 62,
+   "recording_id": "010920024",
+   "seconds": 3.763286581999637
+  },
+  {
+   "audio_seconds": 5.46,
+   "position": 63,
+   "recording_id": "010920025",
+   "seconds": 3.9315026399999624
+  },
+  {
+   "audio_seconds": 2.58,
+   "position": 64,
+   "recording_id": "010920030",
+   "seconds": 2.2962249880001764
+  },
+  {
+   "audio_seconds": 2.6,
+   "position": 65,
+   "recording_id": "010920032",
+   "seconds": 2.3195196710003074
+  },
+  {
+   "audio_seconds": 2.54,
+   "position": 66,
+   "recording_id": "010920033",
+   "seconds": 2.2805407020005077
+  },
+  {
+   "audio_seconds": 2.72,
+   "position": 67,
+   "recording_id": "010920043",
+   "seconds": 2.3908581510004296
+  },
+  {
+   "audio_seconds": 2.6,
+   "position": 68,
+   "recording_id": "010920044",
+   "seconds": 2.393496458998925
+  },
+  {
+   "audio_seconds": 4.32,
+   "position": 69,
+   "recording_id": "010920065",
+   "seconds": 3.246147904999816
+  },
+  {
+   "audio_seconds": 3.68,
+   "position": 70,
+   "recording_id": "010920070",
+   "seconds": 2.9192476689986506
+  },
+  {
+   "audio_seconds": 3.16,
+   "position": 71,
+   "recording_id": "010920075",
+   "seconds": 2.626396047000526
+  },
+  {
+   "audio_seconds": 2.62,
+   "position": 72,
+   "recording_id": "010920101",
+   "seconds": 2.3680230359987036
+  },
+  {
+   "audio_seconds": 4.46,
+   "position": 73,
+   "recording_id": "010920105",
+   "seconds": 3.3608180259998335
+  },
+  {
+   "audio_seconds": 5.46,
+   "position": 74,
+   "recording_id": "010920125",
+   "seconds": 3.8845335000005434
+  },
+  {
+   "audio_seconds": 3.72,
+   "position": 75,
+   "recording_id": "010920126",
+   "seconds": 2.917698887998995
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 76,
+   "recording_id": "010920138",
+   "seconds": 2.9713591279996763
+  },
+  {
+   "audio_seconds": 4.76,
+   "position": 77,
+   "recording_id": "010920141",
+   "seconds": 3.490978562998862
+  },
+  {
+   "audio_seconds": 2.74,
+   "position": 78,
+   "recording_id": "010920153",
+   "seconds": 2.3915038089999143
+  },
+  {
+   "audio_seconds": 3.96,
+   "position": 79,
+   "recording_id": "010920159",
+   "seconds": 3.0774061150004854
+  },
+  {
+   "audio_seconds": 3.72,
+   "position": 80,
+   "recording_id": "010920165",
+   "seconds": 2.962059863999457
+  },
+  {
+   "audio_seconds": 6.04,
+   "position": 81,
+   "recording_id": "012600017",
+   "seconds": 4.227601697000864
+  },
+  {
+   "audio_seconds": 4.14,
+   "position": 82,
+   "recording_id": "012600072",
+   "seconds": 3.138162101000489
+  },
+  {
+   "audio_seconds": 5.28,
+   "position": 83,
+   "recording_id": "012600082",
+   "seconds": 3.770933841000442
+  },
+  {
+   "audio_seconds": 4.68,
+   "position": 84,
+   "recording_id": "012600129",
+   "seconds": 3.478267272999801
+  },
+  {
+   "audio_seconds": 4.36,
+   "position": 85,
+   "recording_id": "012600131",
+   "seconds": 3.277001813001334
+  },
+  {
+   "audio_seconds": 3.76,
+   "position": 86,
+   "recording_id": "012600177",
+   "seconds": 2.9410593369993876
+  },
+  {
+   "audio_seconds": 4.12,
+   "position": 87,
+   "recording_id": "012600186",
+   "seconds": 3.180382886001098
+  },
+  {
+   "audio_seconds": 5.96,
+   "position": 88,
+   "recording_id": "012600210",
+   "seconds": 4.227168518000326
+  },
+  {
+   "audio_seconds": 3.64,
+   "position": 89,
+   "recording_id": "012600219",
+   "seconds": 2.875037167999835
+  },
+  {
+   "audio_seconds": 4.14,
+   "position": 90,
+   "recording_id": "012600224",
+   "seconds": 3.1464556860009907
+  },
+  {
+   "audio_seconds": 2.66,
+   "position": 91,
+   "recording_id": "012600251",
+   "seconds": 2.3762053539994668
+  },
+  {
+   "audio_seconds": 4.56,
+   "position": 92,
+   "recording_id": "012600252",
+   "seconds": 3.3870577979996597
+  },
+  {
+   "audio_seconds": 3.64,
+   "position": 93,
+   "recording_id": "012600263",
+   "seconds": 2.889657031000752
+  },
+  {
+   "audio_seconds": 4.64,
+   "position": 94,
+   "recording_id": "012600281",
+   "seconds": 3.4032831660006195
+  },
+  {
+   "audio_seconds": 3.0,
+   "position": 95,
+   "recording_id": "012600295",
+   "seconds": 2.53631593099999
+  },
+  {
+   "audio_seconds": 4.1,
+   "position": 96,
+   "recording_id": "012600330",
+   "seconds": 3.122345702999155
+  },
+  {
+   "audio_seconds": 2.96,
+   "position": 97,
+   "recording_id": "012600338",
+   "seconds": 2.5068933370002924
+  },
+  {
+   "audio_seconds": 6.24,
+   "position": 98,
+   "recording_id": "012600345",
+   "seconds": 4.3901726019994385
+  },
+  {
+   "audio_seconds": 5.98,
+   "position": 99,
+   "recording_id": "012600357",
+   "seconds": 4.218592887998966
+  },
+  {
+   "audio_seconds": 5.18,
+   "position": 100,
+   "recording_id": "012600368",
+   "seconds": 3.7520146320002823
+  },
+  {
+   "audio_seconds": 2.76,
+   "position": 101,
+   "recording_id": "013720023",
+   "seconds": 2.4366754419988865
+  },
+  {
+   "audio_seconds": 4.34,
+   "position": 102,
+   "recording_id": "013720051",
+   "seconds": 3.252147396999135
+  },
+  {
+   "audio_seconds": 3.74,
+   "position": 103,
+   "recording_id": "013720070",
+   "seconds": 2.952242348999789
+  },
+  {
+   "audio_seconds": 3.8,
+   "position": 104,
+   "recording_id": "013720082",
+   "seconds": 2.9804933439991146
+  },
+  {
+   "audio_seconds": 3.52,
+   "position": 105,
+   "recording_id": "013720140",
+   "seconds": 2.849786202999894
+  },
+  {
+   "audio_seconds": 3.96,
+   "position": 106,
+   "recording_id": "013720152",
+   "seconds": 3.0835862589992757
+  },
+  {
+   "audio_seconds": 3.38,
+   "position": 107,
+   "recording_id": "013720153",
+   "seconds": 2.751364271998682
+  },
+  {
+   "audio_seconds": 3.06,
+   "position": 108,
+   "recording_id": "013720167",
+   "seconds": 2.5582767949999834
+  },
+  {
+   "audio_seconds": 3.36,
+   "position": 109,
+   "recording_id": "013720182",
+   "seconds": 2.757186032999016
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 110,
+   "recording_id": "013720189",
+   "seconds": 2.9722176830000535
+  },
+  {
+   "audio_seconds": 3.3,
+   "position": 111,
+   "recording_id": "013720198",
+   "seconds": 2.7505110050005896
+  },
+  {
+   "audio_seconds": 3.32,
+   "position": 112,
+   "recording_id": "013720199",
+   "seconds": 2.709766830999797
+  },
+  {
+   "audio_seconds": 3.12,
+   "position": 113,
+   "recording_id": "013720201",
+   "seconds": 2.6143867840000894
+  },
+  {
+   "audio_seconds": 2.46,
+   "position": 114,
+   "recording_id": "013720215",
+   "seconds": 2.2637277869998798
+  },
+  {
+   "audio_seconds": 2.94,
+   "position": 115,
+   "recording_id": "013720233",
+   "seconds": 2.5053801020003448
+  },
+  {
+   "audio_seconds": 3.32,
+   "position": 116,
+   "recording_id": "013720256",
+   "seconds": 2.746077032001267
+  },
+  {
+   "audio_seconds": 3.84,
+   "position": 117,
+   "recording_id": "013720274",
+   "seconds": 2.9726839820013993
+  },
+  {
+   "audio_seconds": 3.26,
+   "position": 118,
+   "recording_id": "013720275",
+   "seconds": 2.668605454000499
+  },
+  {
+   "audio_seconds": 3.0,
+   "position": 119,
+   "recording_id": "013720311",
+   "seconds": 2.5259620400011045
+  },
+  {
+   "audio_seconds": 3.5,
+   "position": 120,
+   "recording_id": "013720360",
+   "seconds": 2.798072676998345
+  },
+  {
+   "audio_seconds": 4.18,
+   "position": 121,
+   "recording_id": "014070040",
+   "seconds": 3.204764106998482
+  },
+  {
+   "audio_seconds": 3.28,
+   "position": 122,
+   "recording_id": "014070080",
+   "seconds": 2.7294104560005508
+  },
+  {
+   "audio_seconds": 3.76,
+   "position": 123,
+   "recording_id": "014070092",
+   "seconds": 2.9205467679985304
+  },
+  {
+   "audio_seconds": 4.88,
+   "position": 124,
+   "recording_id": "014070101",
+   "seconds": 3.6442697450002015
+  },
+  {
+   "audio_seconds": 3.36,
+   "position": 125,
+   "recording_id": "014070159",
+   "seconds": 2.7610953619987413
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 126,
+   "recording_id": "014070207",
+   "seconds": 3.0193182429993612
+  },
+  {
+   "audio_seconds": 2.36,
+   "position": 127,
+   "recording_id": "014070217",
+   "seconds": 2.2794569400011824
+  },
+  {
+   "audio_seconds": 4.12,
+   "position": 128,
+   "recording_id": "014070239",
+   "seconds": 3.196614383999986
+  },
+  {
+   "audio_seconds": 3.52,
+   "position": 129,
+   "recording_id": "014070248",
+   "seconds": 2.8143057170000247
+  },
+  {
+   "audio_seconds": 4.56,
+   "position": 130,
+   "recording_id": "014070265",
+   "seconds": 3.485390859999825
+  },
+  {
+   "audio_seconds": 2.64,
+   "position": 131,
+   "recording_id": "014070270",
+   "seconds": 2.3631564550014446
+  },
+  {
+   "audio_seconds": 3.98,
+   "position": 132,
+   "recording_id": "014070281",
+   "seconds": 3.083682686999964
+  },
+  {
+   "audio_seconds": 5.38,
+   "position": 133,
+   "recording_id": "014070297",
+   "seconds": 3.8969578529995488
+  },
+  {
+   "audio_seconds": 4.22,
+   "position": 134,
+   "recording_id": "014070304",
+   "seconds": 3.2097762110006443
+  },
+  {
+   "audio_seconds": 5.04,
+   "position": 135,
+   "recording_id": "014070308",
+   "seconds": 3.750019027000235
+  },
+  {
+   "audio_seconds": 4.18,
+   "position": 136,
+   "recording_id": "014070336",
+   "seconds": 3.228918524000619
+  },
+  {
+   "audio_seconds": 6.62,
+   "position": 137,
+   "recording_id": "014070341",
+   "seconds": 4.6384539819991915
+  },
+  {
+   "audio_seconds": 4.68,
+   "position": 138,
+   "recording_id": "014070343",
+   "seconds": 3.517847871999038
+  },
+  {
+   "audio_seconds": 4.74,
+   "position": 139,
+   "recording_id": "014070349",
+   "seconds": 3.5317169780009863
+  },
+  {
+   "audio_seconds": 3.66,
+   "position": 140,
+   "recording_id": "014070358",
+   "seconds": 2.8958314709998376
+  },
+  {
+   "audio_seconds": 3.38,
+   "position": 141,
+   "recording_id": "020340016",
+   "seconds": 2.7377867880004487
+  },
+  {
+   "audio_seconds": 2.84,
+   "position": 142,
+   "recording_id": "020340019",
+   "seconds": 2.4707779649997974
+  },
+  {
+   "audio_seconds": 2.36,
+   "position": 143,
+   "recording_id": "020340029",
+   "seconds": 2.2127078810008243
+  },
+  {
+   "audio_seconds": 2.36,
+   "position": 144,
+   "recording_id": "020340043",
+   "seconds": 2.2180370730002323
+  },
+  {
+   "audio_seconds": 3.1,
+   "position": 145,
+   "recording_id": "020340055",
+   "seconds": 2.5987991109996074
+  },
+  {
+   "audio_seconds": 3.72,
+   "position": 146,
+   "recording_id": "020340056",
+   "seconds": 2.9316208040017955
+  },
+  {
+   "audio_seconds": 2.18,
+   "position": 147,
+   "recording_id": "020340063",
+   "seconds": 2.10568733800028
+  },
+  {
+   "audio_seconds": 3.16,
+   "position": 148,
+   "recording_id": "020340065",
+   "seconds": 2.6253566349987523
+  },
+  {
+   "audio_seconds": 2.84,
+   "position": 149,
+   "recording_id": "020340071",
+   "seconds": 2.465701656999954
+  },
+  {
+   "audio_seconds": 3.04,
+   "position": 150,
+   "recording_id": "020340096",
+   "seconds": 2.598916367000129
+  },
+  {
+   "audio_seconds": 3.74,
+   "position": 151,
+   "recording_id": "020340098",
+   "seconds": 2.945881626999835
+  },
+  {
+   "audio_seconds": 4.8,
+   "position": 152,
+   "recording_id": "020340109",
+   "seconds": 3.56544680800107
+  },
+  {
+   "audio_seconds": 4.78,
+   "position": 153,
+   "recording_id": "020340113",
+   "seconds": 3.52617057200041
+  },
+  {
+   "audio_seconds": 3.18,
+   "position": 154,
+   "recording_id": "020340124",
+   "seconds": 2.6335364080005093
+  },
+  {
+   "audio_seconds": 2.16,
+   "position": 155,
+   "recording_id": "020340140",
+   "seconds": 2.1035864839996066
+  },
+  {
+   "audio_seconds": 3.96,
+   "position": 156,
+   "recording_id": "020340144",
+   "seconds": 3.0902227709993895
+  },
+  {
+   "audio_seconds": 3.96,
+   "position": 157,
+   "recording_id": "020340156",
+   "seconds": 3.1169517090002046
+  },
+  {
+   "audio_seconds": 2.56,
+   "position": 158,
+   "recording_id": "020340162",
+   "seconds": 2.307190930998331
+  },
+  {
+   "audio_seconds": 1.96,
+   "position": 159,
+   "recording_id": "020340166",
+   "seconds": 1.9896106969990797
+  },
+  {
+   "audio_seconds": 2.34,
+   "position": 160,
+   "recording_id": "020340169",
+   "seconds": 2.2129987019998225
+  },
+  {
+   "audio_seconds": 4.1,
+   "position": 161,
+   "recording_id": "020590022",
+   "seconds": 3.1497275390011055
+  },
+  {
+   "audio_seconds": 4.9,
+   "position": 162,
+   "recording_id": "020590026",
+   "seconds": 3.580014672001198
+  },
+  {
+   "audio_seconds": 3.02,
+   "position": 163,
+   "recording_id": "020590047",
+   "seconds": 2.5559916779984633
+  },
+  {
+   "audio_seconds": 4.88,
+   "position": 164,
+   "recording_id": "020590077",
+   "seconds": 3.5747294049997436
+  },
+  {
+   "audio_seconds": 4.3,
+   "position": 165,
+   "recording_id": "020590103",
+   "seconds": 3.256818582000051
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 166,
+   "recording_id": "020590121",
+   "seconds": 2.9874130179996428
+  },
+  {
+   "audio_seconds": 3.0,
+   "position": 167,
+   "recording_id": "020590122",
+   "seconds": 2.5727502619993174
+  },
+  {
+   "audio_seconds": 3.5,
+   "position": 168,
+   "recording_id": "020590123",
+   "seconds": 2.7908175040010974
+  },
+  {
+   "audio_seconds": 3.72,
+   "position": 169,
+   "recording_id": "020590144",
+   "seconds": 2.9122621830010758
+  },
+  {
+   "audio_seconds": 3.14,
+   "position": 170,
+   "recording_id": "020590151",
+   "seconds": 2.5771250580000924
+  },
+  {
+   "audio_seconds": 3.14,
+   "position": 171,
+   "recording_id": "020590164",
+   "seconds": 2.6432514050011378
+  },
+  {
+   "audio_seconds": 3.18,
+   "position": 172,
+   "recording_id": "020590181",
+   "seconds": 2.63512744900072
+  },
+  {
+   "audio_seconds": 4.18,
+   "position": 173,
+   "recording_id": "020590228",
+   "seconds": 3.153479193999374
+  },
+  {
+   "audio_seconds": 3.62,
+   "position": 174,
+   "recording_id": "020590265",
+   "seconds": 2.849539148999611
+  },
+  {
+   "audio_seconds": 3.94,
+   "position": 175,
+   "recording_id": "020590274",
+   "seconds": 3.0183247559998563
+  },
+  {
+   "audio_seconds": 4.68,
+   "position": 176,
+   "recording_id": "020590276",
+   "seconds": 3.479797198999222
+  },
+  {
+   "audio_seconds": 2.46,
+   "position": 177,
+   "recording_id": "020590290",
+   "seconds": 2.231112408999252
+  },
+  {
+   "audio_seconds": 4.16,
+   "position": 178,
+   "recording_id": "020590322",
+   "seconds": 3.130996027999572
+  },
+  {
+   "audio_seconds": 2.98,
+   "position": 179,
+   "recording_id": "020590359",
+   "seconds": 2.5124867030008318
+  },
+  {
+   "audio_seconds": 4.62,
+   "position": 180,
+   "recording_id": "020590376",
+   "seconds": 3.4532097109986353
+  },
+  {
+   "audio_seconds": 3.26,
+   "position": 181,
+   "recording_id": "020610010",
+   "seconds": 2.6618308530014474
+  },
+  {
+   "audio_seconds": 3.04,
+   "position": 182,
+   "recording_id": "020610014",
+   "seconds": 2.5385194499995123
+  },
+  {
+   "audio_seconds": 5.2,
+   "position": 183,
+   "recording_id": "020610061",
+   "seconds": 3.794817993999459
+  },
+  {
+   "audio_seconds": 3.76,
+   "position": 184,
+   "recording_id": "020610090",
+   "seconds": 2.9646730380009103
+  },
+  {
+   "audio_seconds": 3.88,
+   "position": 185,
+   "recording_id": "020610122",
+   "seconds": 3.0175441650007997
+  },
+  {
+   "audio_seconds": 3.0,
+   "position": 186,
+   "recording_id": "020610134",
+   "seconds": 2.53611556100077
+  },
+  {
+   "audio_seconds": 3.2,
+   "position": 187,
+   "recording_id": "020610166",
+   "seconds": 2.6595747169994866
+  },
+  {
+   "audio_seconds": 3.92,
+   "position": 188,
+   "recording_id": "020610168",
+   "seconds": 3.083708910000496
+  },
+  {
+   "audio_seconds": 4.14,
+   "position": 189,
+   "recording_id": "020610174",
+   "seconds": 3.1682410050016188
+  },
+  {
+   "audio_seconds": 3.24,
+   "position": 190,
+   "recording_id": "020610175",
+   "seconds": 2.6994477569987794
+  },
+  {
+   "audio_seconds": 3.86,
+   "position": 191,
+   "recording_id": "020610194",
+   "seconds": 3.0048625380004523
+  },
+  {
+   "audio_seconds": 2.98,
+   "position": 192,
+   "recording_id": "020610201",
+   "seconds": 2.5479783789996873
+  },
+  {
+   "audio_seconds": 3.12,
+   "position": 193,
+   "recording_id": "020610206",
+   "seconds": 2.5999373409995314
+  },
+  {
+   "audio_seconds": 4.84,
+   "position": 194,
+   "recording_id": "020610207",
+   "seconds": 3.5755643539996527
+  },
+  {
+   "audio_seconds": 2.72,
+   "position": 195,
+   "recording_id": "020610291",
+   "seconds": 2.3838639250006963
+  },
+  {
+   "audio_seconds": 4.06,
+   "position": 196,
+   "recording_id": "020610302",
+   "seconds": 3.2276431760001287
+  },
+  {
+   "audio_seconds": 3.74,
+   "position": 197,
+   "recording_id": "020610316",
+   "seconds": 2.961595357999613
+  },
+  {
+   "audio_seconds": 2.64,
+   "position": 198,
+   "recording_id": "020610328",
+   "seconds": 2.346237662999556
+  },
+  {
+   "audio_seconds": 5.74,
+   "position": 199,
+   "recording_id": "020610341",
+   "seconds": 4.177207731998351
+  },
+  {
+   "audio_seconds": 4.7,
+   "position": 200,
+   "recording_id": "020610343",
+   "seconds": 3.477386000000479
+  },
+  {
+   "audio_seconds": 3.62,
+   "position": 201,
+   "recording_id": "021290009",
+   "seconds": 2.886008027000571
+  },
+  {
+   "audio_seconds": 3.36,
+   "position": 202,
+   "recording_id": "021290011",
+   "seconds": 2.7225924569993367
+  },
+  {
+   "audio_seconds": 3.88,
+   "position": 203,
+   "recording_id": "021290068",
+   "seconds": 3.0041412790014874
+  },
+  {
+   "audio_seconds": 3.0,
+   "position": 204,
+   "recording_id": "021290121",
+   "seconds": 2.610412987998643
+  },
+  {
+   "audio_seconds": 2.66,
+   "position": 205,
+   "recording_id": "021290134",
+   "seconds": 2.3568683199991938
+  },
+  {
+   "audio_seconds": 3.7,
+   "position": 206,
+   "recording_id": "021290144",
+   "seconds": 2.898577251999086
+  },
+  {
+   "audio_seconds": 2.88,
+   "position": 207,
+   "recording_id": "021290148",
+   "seconds": 2.490531944000395
+  },
+  {
+   "audio_seconds": 3.7,
+   "position": 208,
+   "recording_id": "021290160",
+   "seconds": 2.8797736590004206
+  },
+  {
+   "audio_seconds": 2.84,
+   "position": 209,
+   "recording_id": "021290169",
+   "seconds": 2.442034577999948
+  },
+  {
+   "audio_seconds": 2.56,
+   "position": 210,
+   "recording_id": "021290173",
+   "seconds": 2.272034581999833
+  },
+  {
+   "audio_seconds": 3.3,
+   "position": 211,
+   "recording_id": "021290200",
+   "seconds": 2.6791658689999167
+  },
+  {
+   "audio_seconds": 3.36,
+   "position": 212,
+   "recording_id": "021290209",
+   "seconds": 2.69748239799992
+  },
+  {
+   "audio_seconds": 3.86,
+   "position": 213,
+   "recording_id": "021290235",
+   "seconds": 2.9756174189988087
+  },
+  {
+   "audio_seconds": 2.98,
+   "position": 214,
+   "recording_id": "021290261",
+   "seconds": 2.5046932800014474
+  },
+  {
+   "audio_seconds": 3.56,
+   "position": 215,
+   "recording_id": "021290282",
+   "seconds": 2.853568706999795
+  },
+  {
+   "audio_seconds": 2.88,
+   "position": 216,
+   "recording_id": "021290291",
+   "seconds": 2.496515939001256
+  },
+  {
+   "audio_seconds": 3.04,
+   "position": 217,
+   "recording_id": "021290319",
+   "seconds": 2.554897109999729
+  },
+  {
+   "audio_seconds": 3.08,
+   "position": 218,
+   "recording_id": "021290324",
+   "seconds": 2.596857276999799
+  },
+  {
+   "audio_seconds": 2.84,
+   "position": 219,
+   "recording_id": "021290326",
+   "seconds": 2.472318489000827
+  },
+  {
+   "audio_seconds": 3.14,
+   "position": 220,
+   "recording_id": "021290371",
+   "seconds": 2.612658186999397
+  },
+  {
+   "audio_seconds": 3.72,
+   "position": 221,
+   "recording_id": "022080028",
+   "seconds": 2.93758933800018
+  },
+  {
+   "audio_seconds": 4.02,
+   "position": 222,
+   "recording_id": "022080038",
+   "seconds": 3.0931004470003245
+  },
+  {
+   "audio_seconds": 4.14,
+   "position": 223,
+   "recording_id": "022080085",
+   "seconds": 3.160764685999311
+  },
+  {
+   "audio_seconds": 2.74,
+   "position": 224,
+   "recording_id": "022080100",
+   "seconds": 2.393142060998798
+  },
+  {
+   "audio_seconds": 3.12,
+   "position": 225,
+   "recording_id": "022080116",
+   "seconds": 2.5984325539993733
+  },
+  {
+   "audio_seconds": 3.72,
+   "position": 226,
+   "recording_id": "022080124",
+   "seconds": 2.9354687619998003
+  },
+  {
+   "audio_seconds": 3.18,
+   "position": 227,
+   "recording_id": "022080146",
+   "seconds": 2.6402471029996377
+  },
+  {
+   "audio_seconds": 3.46,
+   "position": 228,
+   "recording_id": "022080179",
+   "seconds": 2.8256243060004635
+  },
+  {
+   "audio_seconds": 2.74,
+   "position": 229,
+   "recording_id": "022080181",
+   "seconds": 2.3875326570014295
+  },
+  {
+   "audio_seconds": 2.76,
+   "position": 230,
+   "recording_id": "022080186",
+   "seconds": 2.4201382669998566
+  },
+  {
+   "audio_seconds": 2.88,
+   "position": 231,
+   "recording_id": "022080187",
+   "seconds": 2.480364176000876
+  },
+  {
+   "audio_seconds": 2.32,
+   "position": 232,
+   "recording_id": "022080189",
+   "seconds": 2.1730278779996297
+  },
+  {
+   "audio_seconds": 2.82,
+   "position": 233,
+   "recording_id": "022080192",
+   "seconds": 2.4470748660005484
+  },
+  {
+   "audio_seconds": 2.4,
+   "position": 234,
+   "recording_id": "022080202",
+   "seconds": 2.206102270998599
+  },
+  {
+   "audio_seconds": 2.46,
+   "position": 235,
+   "recording_id": "022080204",
+   "seconds": 2.2502250199995615
+  },
+  {
+   "audio_seconds": 3.56,
+   "position": 236,
+   "recording_id": "022080210",
+   "seconds": 2.9290791299990815
+  },
+  {
+   "audio_seconds": 2.38,
+   "position": 237,
+   "recording_id": "022080294",
+   "seconds": 2.2050107550003304
+  },
+  {
+   "audio_seconds": 4.32,
+   "position": 238,
+   "recording_id": "022080299",
+   "seconds": 3.2611545029994886
+  },
+  {
+   "audio_seconds": 4.1,
+   "position": 239,
+   "recording_id": "022080340",
+   "seconds": 3.2129685489999247
+  },
+  {
+   "audio_seconds": 2.94,
+   "position": 240,
+   "recording_id": "022080341",
+   "seconds": 2.5006707699994877
+  },
+  {
+   "audio_seconds": 3.56,
+   "position": 241,
+   "recording_id": "022510066",
+   "seconds": 2.873860551000689
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 242,
+   "recording_id": "022510069",
+   "seconds": 2.9636616930001765
+  },
+  {
+   "audio_seconds": 3.98,
+   "position": 243,
+   "recording_id": "022510089",
+   "seconds": 3.081802594000692
+  },
+  {
+   "audio_seconds": 4.46,
+   "position": 244,
+   "recording_id": "022510093",
+   "seconds": 3.353586532000918
+  },
+  {
+   "audio_seconds": 3.58,
+   "position": 245,
+   "recording_id": "022510095",
+   "seconds": 2.8127428530006
+  },
+  {
+   "audio_seconds": 3.34,
+   "position": 246,
+   "recording_id": "022510122",
+   "seconds": 2.698779647000265
+  },
+  {
+   "audio_seconds": 4.64,
+   "position": 247,
+   "recording_id": "022510152",
+   "seconds": 3.386153973000546
+  },
+  {
+   "audio_seconds": 3.68,
+   "position": 248,
+   "recording_id": "022510166",
+   "seconds": 2.8599872610011516
+  },
+  {
+   "audio_seconds": 4.16,
+   "position": 249,
+   "recording_id": "022510190",
+   "seconds": 3.1877462579996063
+  },
+  {
+   "audio_seconds": 3.7,
+   "position": 250,
+   "recording_id": "022510211",
+   "seconds": 2.9173361449993536
+  },
+  {
+   "audio_seconds": 4.34,
+   "position": 251,
+   "recording_id": "022510230",
+   "seconds": 3.3255548300003284
+  },
+  {
+   "audio_seconds": 4.06,
+   "position": 252,
+   "recording_id": "022510237",
+   "seconds": 3.1159894510001322
+  },
+  {
+   "audio_seconds": 3.02,
+   "position": 253,
+   "recording_id": "022510255",
+   "seconds": 2.5257821120012522
+  },
+  {
+   "audio_seconds": 3.62,
+   "position": 254,
+   "recording_id": "022510266",
+   "seconds": 2.845093864998489
+  },
+  {
+   "audio_seconds": 3.62,
+   "position": 255,
+   "recording_id": "022510276",
+   "seconds": 2.845536340999388
+  },
+  {
+   "audio_seconds": 3.44,
+   "position": 256,
+   "recording_id": "022510291",
+   "seconds": 2.762345766999715
+  },
+  {
+   "audio_seconds": 3.2,
+   "position": 257,
+   "recording_id": "022510300",
+   "seconds": 2.6618591349997587
+  },
+  {
+   "audio_seconds": 3.6,
+   "position": 258,
+   "recording_id": "022510320",
+   "seconds": 2.8504293669993785
+  },
+  {
+   "audio_seconds": 3.16,
+   "position": 259,
+   "recording_id": "022510323",
+   "seconds": 2.6349612129997695
+  },
+  {
+   "audio_seconds": 3.58,
+   "position": 260,
+   "recording_id": "022510368",
+   "seconds": 2.8410373460010305
+  },
+  {
+   "audio_seconds": 4.64,
+   "position": 261,
+   "recording_id": "024270011",
+   "seconds": 3.421595840000009
+  },
+  {
+   "audio_seconds": 3.46,
+   "position": 262,
+   "recording_id": "024270019",
+   "seconds": 2.824984762000895
+  },
+  {
+   "audio_seconds": 5.52,
+   "position": 263,
+   "recording_id": "024270028",
+   "seconds": 3.9730629400000907
+  },
+  {
+   "audio_seconds": 4.04,
+   "position": 264,
+   "recording_id": "024270051",
+   "seconds": 3.101204433000021
+  },
+  {
+   "audio_seconds": 3.36,
+   "position": 265,
+   "recording_id": "024270053",
+   "seconds": 2.73914386099932
+  },
+  {
+   "audio_seconds": 3.78,
+   "position": 266,
+   "recording_id": "024270057",
+   "seconds": 2.951991181000267
+  },
+  {
+   "audio_seconds": 2.82,
+   "position": 267,
+   "recording_id": "024270077",
+   "seconds": 2.4652264430005744
+  },
+  {
+   "audio_seconds": 3.0,
+   "position": 268,
+   "recording_id": "024270127",
+   "seconds": 2.6462673940004606
+  },
+  {
+   "audio_seconds": 2.86,
+   "position": 269,
+   "recording_id": "024270155",
+   "seconds": 2.4725086399994325
+  },
+  {
+   "audio_seconds": 2.44,
+   "position": 270,
+   "recording_id": "024270168",
+   "seconds": 2.274218974998803
+  },
+  {
+   "audio_seconds": 2.82,
+   "position": 271,
+   "recording_id": "024270176",
+   "seconds": 2.5354288310008997
+  },
+  {
+   "audio_seconds": 2.84,
+   "position": 272,
+   "recording_id": "024270178",
+   "seconds": 2.522567137000806
+  },
+  {
+   "audio_seconds": 3.04,
+   "position": 273,
+   "recording_id": "024270183",
+   "seconds": 2.598012390999429
+  },
+  {
+   "audio_seconds": 3.72,
+   "position": 274,
+   "recording_id": "024270197",
+   "seconds": 2.9736163959987607
+  },
+  {
+   "audio_seconds": 3.38,
+   "position": 275,
+   "recording_id": "024270206",
+   "seconds": 2.8322960309997143
+  },
+  {
+   "audio_seconds": 3.52,
+   "position": 276,
+   "recording_id": "024270245",
+   "seconds": 2.8185843100000056
+  },
+  {
+   "audio_seconds": 3.6,
+   "position": 277,
+   "recording_id": "024270270",
+   "seconds": 2.838287874999878
+  },
+  {
+   "audio_seconds": 3.02,
+   "position": 278,
+   "recording_id": "024270292",
+   "seconds": 2.5478067559997726
+  },
+  {
+   "audio_seconds": 2.04,
+   "position": 279,
+   "recording_id": "024270313",
+   "seconds": 2.031764725999892
+  },
+  {
+   "audio_seconds": 2.44,
+   "position": 280,
+   "recording_id": "024270336",
+   "seconds": 2.244740317000833
+  },
+  {
+   "audio_seconds": 4.18,
+   "position": 281,
+   "recording_id": "027990028",
+   "seconds": 3.1965790440008277
+  },
+  {
+   "audio_seconds": 2.52,
+   "position": 282,
+   "recording_id": "027990046",
+   "seconds": 2.2847562200004177
+  },
+  {
+   "audio_seconds": 3.6,
+   "position": 283,
+   "recording_id": "027990056",
+   "seconds": 2.8444994239998778
+  },
+  {
+   "audio_seconds": 2.86,
+   "position": 284,
+   "recording_id": "027990059",
+   "seconds": 2.471198858000207
+  },
+  {
+   "audio_seconds": 3.06,
+   "position": 285,
+   "recording_id": "027990066",
+   "seconds": 2.5638950369993836
+  },
+  {
+   "audio_seconds": 2.3,
+   "position": 286,
+   "recording_id": "027990153",
+   "seconds": 2.1876961259986274
+  },
+  {
+   "audio_seconds": 3.52,
+   "position": 287,
+   "recording_id": "027990156",
+   "seconds": 2.8207901480000146
+  },
+  {
+   "audio_seconds": 2.88,
+   "position": 288,
+   "recording_id": "027990160",
+   "seconds": 2.462452168998425
+  },
+  {
+   "audio_seconds": 3.48,
+   "position": 289,
+   "recording_id": "027990162",
+   "seconds": 2.788885765001396
+  },
+  {
+   "audio_seconds": 3.3,
+   "position": 290,
+   "recording_id": "027990167",
+   "seconds": 2.689045768998767
+  },
+  {
+   "audio_seconds": 3.42,
+   "position": 291,
+   "recording_id": "027990201",
+   "seconds": 2.7429060249996837
+  },
+  {
+   "audio_seconds": 2.9,
+   "position": 292,
+   "recording_id": "027990232",
+   "seconds": 2.495614483999816
+  },
+  {
+   "audio_seconds": 2.46,
+   "position": 293,
+   "recording_id": "027990242",
+   "seconds": 2.277517553000507
+  },
+  {
+   "audio_seconds": 3.46,
+   "position": 294,
+   "recording_id": "027990247",
+   "seconds": 2.7699620709990995
+  },
+  {
+   "audio_seconds": 3.22,
+   "position": 295,
+   "recording_id": "027990264",
+   "seconds": 2.6942499759989005
+  },
+  {
+   "audio_seconds": 2.36,
+   "position": 296,
+   "recording_id": "027990309",
+   "seconds": 2.208445865999238
+  },
+  {
+   "audio_seconds": 3.36,
+   "position": 297,
+   "recording_id": "027990328",
+   "seconds": 2.721913470999425
+  },
+  {
+   "audio_seconds": 3.24,
+   "position": 298,
+   "recording_id": "027990330",
+   "seconds": 2.660402473000431
+  },
+  {
+   "audio_seconds": 3.12,
+   "position": 299,
+   "recording_id": "027990341",
+   "seconds": 2.6283772550013964
+  },
+  {
+   "audio_seconds": 3.36,
+   "position": 300,
+   "recording_id": "027990358",
+   "seconds": 2.6884430040008738
+  },
+  {
+   "audio_seconds": 3.74,
+   "position": 301,
+   "recording_id": "054080004",
+   "seconds": 2.926018927999394
+  },
+  {
+   "audio_seconds": 2.7,
+   "position": 302,
+   "recording_id": "054080008",
+   "seconds": 2.3729984980000154
+  },
+  {
+   "audio_seconds": 2.86,
+   "position": 303,
+   "recording_id": "054080011",
+   "seconds": 2.4672213009998814
+  },
+  {
+   "audio_seconds": 3.24,
+   "position": 304,
+   "recording_id": "054080019",
+   "seconds": 2.682007044000784
+  },
+  {
+   "audio_seconds": 3.72,
+   "position": 305,
+   "recording_id": "054080021",
+   "seconds": 3.016154537001057
+  },
+  {
+   "audio_seconds": 2.78,
+   "position": 306,
+   "recording_id": "054080033",
+   "seconds": 2.4327624030011066
+  },
+  {
+   "audio_seconds": 3.88,
+   "position": 307,
+   "recording_id": "054080035",
+   "seconds": 3.051495805999366
+  },
+  {
+   "audio_seconds": 3.92,
+   "position": 308,
+   "recording_id": "054080042",
+   "seconds": 3.020962373999282
+  },
+  {
+   "audio_seconds": 3.2,
+   "position": 309,
+   "recording_id": "054080065",
+   "seconds": 2.615372516000207
+  },
+  {
+   "audio_seconds": 4.48,
+   "position": 310,
+   "recording_id": "054080081",
+   "seconds": 3.3204761510005483
+  },
+  {
+   "audio_seconds": 3.94,
+   "position": 311,
+   "recording_id": "054080109",
+   "seconds": 3.0225577040000644
+  },
+  {
+   "audio_seconds": 2.54,
+   "position": 312,
+   "recording_id": "054080123",
+   "seconds": 2.386870738999278
+  },
+  {
+   "audio_seconds": 3.44,
+   "position": 313,
+   "recording_id": "054080138",
+   "seconds": 2.7619359780001105
+  },
+  {
+   "audio_seconds": 3.32,
+   "position": 314,
+   "recording_id": "054080150",
+   "seconds": 2.7409600159990077
+  },
+  {
+   "audio_seconds": 3.5,
+   "position": 315,
+   "recording_id": "054080151",
+   "seconds": 2.8536161560004984
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 316,
+   "recording_id": "054080154",
+   "seconds": 2.9968198149999807
+  },
+  {
+   "audio_seconds": 3.56,
+   "position": 317,
+   "recording_id": "054080163",
+   "seconds": 2.8787162239987083
+  },
+  {
+   "audio_seconds": 3.42,
+   "position": 318,
+   "recording_id": "054080165",
+   "seconds": 2.838593939999555
+  },
+  {
+   "audio_seconds": 3.58,
+   "position": 319,
+   "recording_id": "054080167",
+   "seconds": 2.845914477000406
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 320,
+   "recording_id": "054080174",
+   "seconds": 2.9937631800003146
+  },
+  {
+   "audio_seconds": 4.3,
+   "position": 321,
+   "recording_id": "060100004",
+   "seconds": 3.269727201999558
+  },
+  {
+   "audio_seconds": 2.78,
+   "position": 322,
+   "recording_id": "060100009",
+   "seconds": 2.4722369179999077
+  },
+  {
+   "audio_seconds": 4.08,
+   "position": 323,
+   "recording_id": "060100031",
+   "seconds": 3.10377599200001
+  },
+  {
+   "audio_seconds": 3.48,
+   "position": 324,
+   "recording_id": "060100034",
+   "seconds": 2.824244330999136
+  },
+  {
+   "audio_seconds": 2.54,
+   "position": 325,
+   "recording_id": "060100037",
+   "seconds": 2.2889532610006427
+  },
+  {
+   "audio_seconds": 5.16,
+   "position": 326,
+   "recording_id": "060100041",
+   "seconds": 3.7621806700008165
+  },
+  {
+   "audio_seconds": 3.54,
+   "position": 327,
+   "recording_id": "060100047",
+   "seconds": 2.8346461210003326
+  },
+  {
+   "audio_seconds": 2.48,
+   "position": 328,
+   "recording_id": "060100066",
+   "seconds": 2.2636219689993595
+  },
+  {
+   "audio_seconds": 4.76,
+   "position": 329,
+   "recording_id": "060100081",
+   "seconds": 3.5659844749989134
+  },
+  {
+   "audio_seconds": 2.24,
+   "position": 330,
+   "recording_id": "060100092",
+   "seconds": 2.117496618999212
+  },
+  {
+   "audio_seconds": 5.3,
+   "position": 331,
+   "recording_id": "060100100",
+   "seconds": 3.8168492000004335
+  },
+  {
+   "audio_seconds": 3.76,
+   "position": 332,
+   "recording_id": "060100101",
+   "seconds": 2.924334850999003
+  },
+  {
+   "audio_seconds": 3.14,
+   "position": 333,
+   "recording_id": "060100105",
+   "seconds": 2.601810916999966
+  },
+  {
+   "audio_seconds": 5.6,
+   "position": 334,
+   "recording_id": "060100124",
+   "seconds": 3.9856812080015516
+  },
+  {
+   "audio_seconds": 5.52,
+   "position": 335,
+   "recording_id": "060100128",
+   "seconds": 3.93228052700033
+  },
+  {
+   "audio_seconds": 4.72,
+   "position": 336,
+   "recording_id": "060100132",
+   "seconds": 3.457119988001068
+  },
+  {
+   "audio_seconds": 2.98,
+   "position": 337,
+   "recording_id": "060100147",
+   "seconds": 2.521018745999754
+  },
+  {
+   "audio_seconds": 3.34,
+   "position": 338,
+   "recording_id": "060100154",
+   "seconds": 2.7063219610008673
+  },
+  {
+   "audio_seconds": 2.86,
+   "position": 339,
+   "recording_id": "060100159",
+   "seconds": 2.4572736460013402
+  },
+  {
+   "audio_seconds": 4.24,
+   "position": 340,
+   "recording_id": "060100164",
+   "seconds": 3.194976433998818
+  },
+  {
+   "audio_seconds": 3.94,
+   "position": 341,
+   "recording_id": "075510004",
+   "seconds": 3.0229087010011426
+  },
+  {
+   "audio_seconds": 5.66,
+   "position": 342,
+   "recording_id": "075510010",
+   "seconds": 4.023552975999337
+  },
+  {
+   "audio_seconds": 3.02,
+   "position": 343,
+   "recording_id": "075510017",
+   "seconds": 2.5348089979997894
+  },
+  {
+   "audio_seconds": 4.46,
+   "position": 344,
+   "recording_id": "075510036",
+   "seconds": 3.3229387499995937
+  },
+  {
+   "audio_seconds": 4.96,
+   "position": 345,
+   "recording_id": "075510038",
+   "seconds": 3.5875001800013706
+  },
+  {
+   "audio_seconds": 2.64,
+   "position": 346,
+   "recording_id": "075510041",
+   "seconds": 2.333977698999661
+  },
+  {
+   "audio_seconds": 2.72,
+   "position": 347,
+   "recording_id": "075510057",
+   "seconds": 2.3781390589992952
+  },
+  {
+   "audio_seconds": 3.84,
+   "position": 348,
+   "recording_id": "075510076",
+   "seconds": 2.9731674370013934
+  },
+  {
+   "audio_seconds": 3.26,
+   "position": 349,
+   "recording_id": "075510086",
+   "seconds": 2.6763623650003865
+  },
+  {
+   "audio_seconds": 5.34,
+   "position": 350,
+   "recording_id": "075510090",
+   "seconds": 3.8334960949996457
+  },
+  {
+   "audio_seconds": 4.02,
+   "position": 351,
+   "recording_id": "075510091",
+   "seconds": 3.0740769380008715
+  },
+  {
+   "audio_seconds": 3.22,
+   "position": 352,
+   "recording_id": "075510099",
+   "seconds": 2.640350178000517
+  },
+  {
+   "audio_seconds": 3.7,
+   "position": 353,
+   "recording_id": "075510129",
+   "seconds": 2.9053502499991737
+  },
+  {
+   "audio_seconds": 4.16,
+   "position": 354,
+   "recording_id": "075510131",
+   "seconds": 3.133980156000689
+  },
+  {
+   "audio_seconds": 2.88,
+   "position": 355,
+   "recording_id": "075510137",
+   "seconds": 2.4439934580004774
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 356,
+   "recording_id": "075510142",
+   "seconds": 2.95721430499907
+  },
+  {
+   "audio_seconds": 4.08,
+   "position": 357,
+   "recording_id": "075510144",
+   "seconds": 3.082322464999379
+  },
+  {
+   "audio_seconds": 3.78,
+   "position": 358,
+   "recording_id": "075510163",
+   "seconds": 2.925670369000727
+  },
+  {
+   "audio_seconds": 3.58,
+   "position": 359,
+   "recording_id": "075510165",
+   "seconds": 2.8197855789985624
+  },
+  {
+   "audio_seconds": 3.64,
+   "position": 360,
+   "recording_id": "075510167",
+   "seconds": 2.861206855999626
+  },
+  {
+   "audio_seconds": 5.6,
+   "position": 361,
+   "recording_id": "096060001",
+   "seconds": 3.9457177610001963
+  },
+  {
+   "audio_seconds": 5.2,
+   "position": 362,
+   "recording_id": "096060002",
+   "seconds": 3.753899294000803
+  },
+  {
+   "audio_seconds": 5.38,
+   "position": 363,
+   "recording_id": "096060003",
+   "seconds": 3.854495809000582
+  },
+  {
+   "audio_seconds": 3.34,
+   "position": 364,
+   "recording_id": "096060004",
+   "seconds": 2.7000659840014123
+  },
+  {
+   "audio_seconds": 6.8,
+   "position": 365,
+   "recording_id": "096060005",
+   "seconds": 4.684466546999829
+  },
+  {
+   "audio_seconds": 10.28,
+   "position": 366,
+   "recording_id": "096060006",
+   "seconds": 7.042812833000426
+  },
+  {
+   "audio_seconds": 4.22,
+   "position": 367,
+   "recording_id": "096060007",
+   "seconds": 3.19342895400041
+  },
+  {
+   "audio_seconds": 9.0,
+   "position": 368,
+   "recording_id": "096060008",
+   "seconds": 6.169305161998636
+  },
+  {
+   "audio_seconds": 9.42,
+   "position": 369,
+   "recording_id": "096060009",
+   "seconds": 6.55722359200081
+  },
+  {
+   "audio_seconds": 7.7,
+   "position": 370,
+   "recording_id": "096060010",
+   "seconds": 5.351795508000578
+  },
+  {
+   "audio_seconds": 5.8,
+   "position": 371,
+   "recording_id": "096060011",
+   "seconds": 4.100855747999958
+  },
+  {
+   "audio_seconds": 4.08,
+   "position": 372,
+   "recording_id": "096060012",
+   "seconds": 3.0882077690002916
+  },
+  {
+   "audio_seconds": 5.54,
+   "position": 373,
+   "recording_id": "096060013",
+   "seconds": 3.964019922999796
+  },
+  {
+   "audio_seconds": 5.7,
+   "position": 374,
+   "recording_id": "096060014",
+   "seconds": 4.047340594001071
+  },
+  {
+   "audio_seconds": 6.18,
+   "position": 375,
+   "recording_id": "096060015",
+   "seconds": 4.321909182001036
+  },
+  {
+   "audio_seconds": 8.96,
+   "position": 376,
+   "recording_id": "096060016",
+   "seconds": 6.142548722000356
+  },
+  {
+   "audio_seconds": 7.44,
+   "position": 377,
+   "recording_id": "096060017",
+   "seconds": 5.079592807000154
+  },
+  {
+   "audio_seconds": 4.74,
+   "position": 378,
+   "recording_id": "096060019",
+   "seconds": 3.4749442499996803
+  },
+  {
+   "audio_seconds": 6.3,
+   "position": 379,
+   "recording_id": "096060020",
+   "seconds": 4.402655837999191
+  },
+  {
+   "audio_seconds": 6.42,
+   "position": 380,
+   "recording_id": "096060022",
+   "seconds": 4.44872794299954
+  },
+  {
+   "audio_seconds": 11.94,
+   "position": 381,
+   "recording_id": "096090001",
+   "seconds": 8.229085592000047
+  },
+  {
+   "audio_seconds": 15.32,
+   "position": 382,
+   "recording_id": "096090003",
+   "seconds": 10.745897120001246
+  },
+  {
+   "audio_seconds": 9.66,
+   "position": 383,
+   "recording_id": "096090005",
+   "seconds": 6.691131524999946
+  },
+  {
+   "audio_seconds": 6.82,
+   "position": 384,
+   "recording_id": "096090006",
+   "seconds": 4.685592727999392
+  },
+  {
+   "audio_seconds": 11.7,
+   "position": 385,
+   "recording_id": "096090007",
+   "seconds": 8.017534154001623
+  },
+  {
+   "audio_seconds": 11.68,
+   "position": 386,
+   "recording_id": "096090008",
+   "seconds": 8.02706955299982
+  },
+  {
+   "audio_seconds": 12.52,
+   "position": 387,
+   "recording_id": "096090010",
+   "seconds": 8.61229405800077
+  },
+  {
+   "audio_seconds": 11.06,
+   "position": 388,
+   "recording_id": "096090011",
+   "seconds": 7.591058388999954
+  },
+  {
+   "audio_seconds": 8.4,
+   "position": 389,
+   "recording_id": "096090014",
+   "seconds": 5.773447715999282
+  },
+  {
+   "audio_seconds": 6.66,
+   "position": 390,
+   "recording_id": "096090015",
+   "seconds": 4.59331495799961
+  },
+  {
+   "audio_seconds": 14.38,
+   "position": 391,
+   "recording_id": "096090017",
+   "seconds": 10.012259727998753
+  },
+  {
+   "audio_seconds": 6.94,
+   "position": 392,
+   "recording_id": "096090018",
+   "seconds": 4.745605877000344
+  },
+  {
+   "audio_seconds": 11.24,
+   "position": 393,
+   "recording_id": "096090019",
+   "seconds": 7.708890975000031
+  },
+  {
+   "audio_seconds": 9.6,
+   "position": 394,
+   "recording_id": "096090020",
+   "seconds": 6.605981372000315
+  },
+  {
+   "audio_seconds": 11.86,
+   "position": 395,
+   "recording_id": "096090021",
+   "seconds": 8.135850132000996
+  },
+  {
+   "audio_seconds": 11.4,
+   "position": 396,
+   "recording_id": "096090023",
+   "seconds": 7.792765797001266
+  },
+  {
+   "audio_seconds": 9.28,
+   "position": 397,
+   "recording_id": "096090024",
+   "seconds": 6.361581913999544
+  },
+  {
+   "audio_seconds": 8.52,
+   "position": 398,
+   "recording_id": "096090025",
+   "seconds": 5.877267132998895
+  },
+  {
+   "audio_seconds": 5.06,
+   "position": 399,
+   "recording_id": "096090026",
+   "seconds": 3.662958210999932
+  },
+  {
+   "audio_seconds": 8.98,
+   "position": 400,
+   "recording_id": "096090027",
+   "seconds": 6.178620171998773
+  },
+  {
+   "audio_seconds": 5.16,
+   "position": 401,
+   "recording_id": "096110001",
+   "seconds": 3.750573205999899
+  },
+  {
+   "audio_seconds": 5.18,
+   "position": 402,
+   "recording_id": "096110002",
+   "seconds": 3.757367508000243
+  },
+  {
+   "audio_seconds": 3.74,
+   "position": 403,
+   "recording_id": "096110003",
+   "seconds": 2.9346949249993486
+  },
+  {
+   "audio_seconds": 2.98,
+   "position": 404,
+   "recording_id": "096110004",
+   "seconds": 2.526727963999292
+  },
+  {
+   "audio_seconds": 5.22,
+   "position": 405,
+   "recording_id": "096110005",
+   "seconds": 3.7974626249997527
+  },
+  {
+   "audio_seconds": 5.96,
+   "position": 406,
+   "recording_id": "096110006",
+   "seconds": 4.207243181999729
+  },
+  {
+   "audio_seconds": 3.32,
+   "position": 407,
+   "recording_id": "096110008",
+   "seconds": 2.709665578999193
+  },
+  {
+   "audio_seconds": 3.98,
+   "position": 408,
+   "recording_id": "096110009",
+   "seconds": 3.0645059590005985
+  },
+  {
+   "audio_seconds": 4.82,
+   "position": 409,
+   "recording_id": "096110011",
+   "seconds": 3.5400970810005674
+  },
+  {
+   "audio_seconds": 5.24,
+   "position": 410,
+   "recording_id": "096110012",
+   "seconds": 3.7937823310003296
+  },
+  {
+   "audio_seconds": 2.9,
+   "position": 411,
+   "recording_id": "096110013",
+   "seconds": 2.4866576719996374
+  },
+  {
+   "audio_seconds": 4.52,
+   "position": 412,
+   "recording_id": "096110014",
+   "seconds": 3.3689061570003105
+  },
+  {
+   "audio_seconds": 5.68,
+   "position": 413,
+   "recording_id": "096110015",
+   "seconds": 4.029670003001229
+  },
+  {
+   "audio_seconds": 5.92,
+   "position": 414,
+   "recording_id": "096110016",
+   "seconds": 4.173245255999063
+  },
+  {
+   "audio_seconds": 6.24,
+   "position": 415,
+   "recording_id": "096110017",
+   "seconds": 4.353929971999605
+  },
+  {
+   "audio_seconds": 3.56,
+   "position": 416,
+   "recording_id": "096110018",
+   "seconds": 2.8333095200014213
+  },
+  {
+   "audio_seconds": 4.96,
+   "position": 417,
+   "recording_id": "096110019",
+   "seconds": 3.6004796999986866
+  },
+  {
+   "audio_seconds": 5.0,
+   "position": 418,
+   "recording_id": "096110021",
+   "seconds": 3.647416700001486
+  },
+  {
+   "audio_seconds": 4.34,
+   "position": 419,
+   "recording_id": "096110022",
+   "seconds": 3.2716960220004694
+  },
+  {
+   "audio_seconds": 5.14,
+   "position": 420,
+   "recording_id": "096110023",
+   "seconds": 3.7238607499984937
+  },
+  {
+   "audio_seconds": 7.9,
+   "position": 421,
+   "recording_id": "096150003",
+   "seconds": 5.528054812000846
+  },
+  {
+   "audio_seconds": 14.44,
+   "position": 422,
+   "recording_id": "096150005",
+   "seconds": 10.117396068000744
+  },
+  {
+   "audio_seconds": 13.44,
+   "position": 423,
+   "recording_id": "096150006",
+   "seconds": 9.28330532399923
+  },
+  {
+   "audio_seconds": 12.5,
+   "position": 424,
+   "recording_id": "096150007",
+   "seconds": 8.612658596999609
+  },
+  {
+   "audio_seconds": 8.1,
+   "position": 425,
+   "recording_id": "096150009",
+   "seconds": 5.6277861739999935
+  },
+  {
+   "audio_seconds": 10.98,
+   "position": 426,
+   "recording_id": "096150010",
+   "seconds": 7.627841311999873
+  },
+  {
+   "audio_seconds": 11.72,
+   "position": 427,
+   "recording_id": "096150011",
+   "seconds": 8.044686425000691
+  },
+  {
+   "audio_seconds": 12.28,
+   "position": 428,
+   "recording_id": "096150012",
+   "seconds": 8.475109742001223
+  },
+  {
+   "audio_seconds": 9.66,
+   "position": 429,
+   "recording_id": "096150013",
+   "seconds": 6.616896585001086
+  },
+  {
+   "audio_seconds": 7.6,
+   "position": 430,
+   "recording_id": "096150016",
+   "seconds": 5.204207912998754
+  },
+  {
+   "audio_seconds": 9.26,
+   "position": 431,
+   "recording_id": "096150017",
+   "seconds": 6.3691101360000175
+  },
+  {
+   "audio_seconds": 8.72,
+   "position": 432,
+   "recording_id": "096150018",
+   "seconds": 5.993365875001473
+  },
+  {
+   "audio_seconds": 9.04,
+   "position": 433,
+   "recording_id": "096150019",
+   "seconds": 6.2704280960006145
+  },
+  {
+   "audio_seconds": 11.12,
+   "position": 434,
+   "recording_id": "096150020",
+   "seconds": 7.64033764099986
+  },
+  {
+   "audio_seconds": 10.04,
+   "position": 435,
+   "recording_id": "096150021",
+   "seconds": 6.898455602999093
+  },
+  {
+   "audio_seconds": 12.08,
+   "position": 436,
+   "recording_id": "096150024",
+   "seconds": 8.270113049999054
+  },
+  {
+   "audio_seconds": 13.3,
+   "position": 437,
+   "recording_id": "096150025",
+   "seconds": 9.170566072998554
+  },
+  {
+   "audio_seconds": 14.84,
+   "position": 438,
+   "recording_id": "096150026",
+   "seconds": 10.343534816998726
+  },
+  {
+   "audio_seconds": 6.5,
+   "position": 439,
+   "recording_id": "096150027",
+   "seconds": 4.508302907999678
+  },
+  {
+   "audio_seconds": 7.5,
+   "position": 440,
+   "recording_id": "096150028",
+   "seconds": 5.1103418599996075
+  },
+  {
+   "audio_seconds": 7.06,
+   "position": 441,
+   "recording_id": "096280011",
+   "seconds": 4.860569840999233
+  },
+  {
+   "audio_seconds": 5.02,
+   "position": 442,
+   "recording_id": "096280012",
+   "seconds": 3.6675430329996743
+  },
+  {
+   "audio_seconds": 9.98,
+   "position": 443,
+   "recording_id": "096280013",
+   "seconds": 6.817210576000434
+  },
+  {
+   "audio_seconds": 8.46,
+   "position": 444,
+   "recording_id": "096280014",
+   "seconds": 5.8785267589992145
+  },
+  {
+   "audio_seconds": 8.64,
+   "position": 445,
+   "recording_id": "096280015",
+   "seconds": 5.9159448179998435
+  },
+  {
+   "audio_seconds": 5.82,
+   "position": 446,
+   "recording_id": "096280016",
+   "seconds": 4.124489412000912
+  },
+  {
+   "audio_seconds": 8.68,
+   "position": 447,
+   "recording_id": "096280017",
+   "seconds": 5.975657470000442
+  },
+  {
+   "audio_seconds": 7.3,
+   "position": 448,
+   "recording_id": "096280018",
+   "seconds": 4.987705151999762
+  },
+  {
+   "audio_seconds": 5.08,
+   "position": 449,
+   "recording_id": "096280019",
+   "seconds": 3.6925557579997985
+  },
+  {
+   "audio_seconds": 10.04,
+   "position": 450,
+   "recording_id": "096280020",
+   "seconds": 6.909842876000766
+  },
+  {
+   "audio_seconds": 5.78,
+   "position": 451,
+   "recording_id": "096280021",
+   "seconds": 4.072778210000251
+  },
+  {
+   "audio_seconds": 11.76,
+   "position": 452,
+   "recording_id": "096280022",
+   "seconds": 8.095836577998853
+  },
+  {
+   "audio_seconds": 8.88,
+   "position": 453,
+   "recording_id": "096280023",
+   "seconds": 6.122378014999413
+  },
+  {
+   "audio_seconds": 10.7,
+   "position": 454,
+   "recording_id": "096280024",
+   "seconds": 7.326377765000871
+  },
+  {
+   "audio_seconds": 6.72,
+   "position": 455,
+   "recording_id": "096280025",
+   "seconds": 4.597430480000185
+  },
+  {
+   "audio_seconds": 4.94,
+   "position": 456,
+   "recording_id": "096280026",
+   "seconds": 3.581778661999124
+  },
+  {
+   "audio_seconds": 4.72,
+   "position": 457,
+   "recording_id": "096280027",
+   "seconds": 3.425643045999095
+  },
+  {
+   "audio_seconds": 6.0,
+   "position": 458,
+   "recording_id": "096280028",
+   "seconds": 4.193598564999775
+  },
+  {
+   "audio_seconds": 5.5,
+   "position": 459,
+   "recording_id": "096280029",
+   "seconds": 3.9025475190010184
+  },
+  {
+   "audio_seconds": 6.12,
+   "position": 460,
+   "recording_id": "096280030",
+   "seconds": 4.2344050939991575
+  },
+  {
+   "audio_seconds": 5.68,
+   "position": 461,
+   "recording_id": "096430002",
+   "seconds": 4.001201858000059
+  },
+  {
+   "audio_seconds": 7.64,
+   "position": 462,
+   "recording_id": "096430003",
+   "seconds": 5.162065423999593
+  },
+  {
+   "audio_seconds": 8.98,
+   "position": 463,
+   "recording_id": "096430004",
+   "seconds": 6.08355716799997
+  },
+  {
+   "audio_seconds": 11.18,
+   "position": 464,
+   "recording_id": "096430005",
+   "seconds": 7.653482776999226
+  },
+  {
+   "audio_seconds": 13.1,
+   "position": 465,
+   "recording_id": "096430006",
+   "seconds": 8.981406200999118
+  },
+  {
+   "audio_seconds": 10.06,
+   "position": 466,
+   "recording_id": "096430007",
+   "seconds": 6.917771755999638
+  },
+  {
+   "audio_seconds": 9.54,
+   "position": 467,
+   "recording_id": "096430008",
+   "seconds": 6.521748516999651
+  },
+  {
+   "audio_seconds": 6.06,
+   "position": 468,
+   "recording_id": "096430009",
+   "seconds": 4.259912515999531
+  },
+  {
+   "audio_seconds": 9.46,
+   "position": 469,
+   "recording_id": "096430010",
+   "seconds": 6.4977099589996214
+  },
+  {
+   "audio_seconds": 10.12,
+   "position": 470,
+   "recording_id": "096430011",
+   "seconds": 6.907982339998853
+  },
+  {
+   "audio_seconds": 7.62,
+   "position": 471,
+   "recording_id": "096430012",
+   "seconds": 5.186541900999146
+  },
+  {
+   "audio_seconds": 10.62,
+   "position": 472,
+   "recording_id": "096430013",
+   "seconds": 7.236596065999038
+  },
+  {
+   "audio_seconds": 8.0,
+   "position": 473,
+   "recording_id": "096430014",
+   "seconds": 5.492008973000338
+  },
+  {
+   "audio_seconds": 9.54,
+   "position": 474,
+   "recording_id": "096430015",
+   "seconds": 6.5809610599990265
+  },
+  {
+   "audio_seconds": 8.86,
+   "position": 475,
+   "recording_id": "096430016",
+   "seconds": 6.077660774999458
+  },
+  {
+   "audio_seconds": 10.72,
+   "position": 476,
+   "recording_id": "096430017",
+   "seconds": 7.304073449999123
+  },
+  {
+   "audio_seconds": 8.08,
+   "position": 477,
+   "recording_id": "096430018",
+   "seconds": 5.547568092999427
+  },
+  {
+   "audio_seconds": 8.46,
+   "position": 478,
+   "recording_id": "096430019",
+   "seconds": 5.818462437000562
+  },
+  {
+   "audio_seconds": 9.14,
+   "position": 479,
+   "recording_id": "096430020",
+   "seconds": 6.266187244997127
+  },
+  {
+   "audio_seconds": 6.76,
+   "position": 480,
+   "recording_id": "096430021",
+   "seconds": 4.636280462000286
+  },
+  {
+   "audio_seconds": 6.38,
+   "position": 481,
+   "recording_id": "096490001",
+   "seconds": 4.447865409998485
+  },
+  {
+   "audio_seconds": 8.76,
+   "position": 482,
+   "recording_id": "096490002",
+   "seconds": 6.066603184000996
+  },
+  {
+   "audio_seconds": 7.42,
+   "position": 483,
+   "recording_id": "096490003",
+   "seconds": 5.063908669999364
+  },
+  {
+   "audio_seconds": 7.08,
+   "position": 484,
+   "recording_id": "096490004",
+   "seconds": 4.860731387001579
+  },
+  {
+   "audio_seconds": 10.0,
+   "position": 485,
+   "recording_id": "096490005",
+   "seconds": 6.882124545998522
+  },
+  {
+   "audio_seconds": 4.48,
+   "position": 486,
+   "recording_id": "096490006",
+   "seconds": 3.312104779000947
+  },
+  {
+   "audio_seconds": 8.12,
+   "position": 487,
+   "recording_id": "096490007",
+   "seconds": 5.608884721998038
+  },
+  {
+   "audio_seconds": 6.04,
+   "position": 488,
+   "recording_id": "096490008",
+   "seconds": 4.2360779009977705
+  },
+  {
+   "audio_seconds": 6.08,
+   "position": 489,
+   "recording_id": "096490009",
+   "seconds": 4.234529379999003
+  },
+  {
+   "audio_seconds": 4.42,
+   "position": 490,
+   "recording_id": "096490010",
+   "seconds": 3.3038309769981424
+  },
+  {
+   "audio_seconds": 7.82,
+   "position": 491,
+   "recording_id": "096490011",
+   "seconds": 5.431072671999573
+  },
+  {
+   "audio_seconds": 4.84,
+   "position": 492,
+   "recording_id": "096490012",
+   "seconds": 3.553469762999157
+  },
+  {
+   "audio_seconds": 3.92,
+   "position": 493,
+   "recording_id": "096490013",
+   "seconds": 3.0207039489978342
+  },
+  {
+   "audio_seconds": 5.26,
+   "position": 494,
+   "recording_id": "096490014",
+   "seconds": 3.8070836909973877
+  },
+  {
+   "audio_seconds": 5.82,
+   "position": 495,
+   "recording_id": "096490015",
+   "seconds": 4.134029916000145
+  },
+  {
+   "audio_seconds": 5.94,
+   "position": 496,
+   "recording_id": "096490016",
+   "seconds": 4.19632826799716
+  },
+  {
+   "audio_seconds": 3.76,
+   "position": 497,
+   "recording_id": "096490017",
+   "seconds": 2.930281818000367
+  },
+  {
+   "audio_seconds": 3.26,
+   "position": 498,
+   "recording_id": "096490018",
+   "seconds": 2.6763266480011225
+  },
+  {
+   "audio_seconds": 4.64,
+   "position": 499,
+   "recording_id": "096490019",
+   "seconds": 3.418098115002067
+  },
+  {
+   "audio_seconds": 3.96,
+   "position": 500,
+   "recording_id": "096490020",
+   "seconds": 3.0439145819982514
+  }
+ ],
+ "timings_are_not_a_measurement": false,
+ "title": "The release with E1 applied",
+ "trim": true,
+ "utterances": 500,
+ "verify_once": {
+  "bytes": 5879927608,
+  "calls": 23543,
+  "enabled": true,
+  "misses": 50
+ }
+}

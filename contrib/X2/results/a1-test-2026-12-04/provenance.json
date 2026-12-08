@@ -1,0 +1,17 @@
+{
+ "what_this_is": "the single reading of the official test partition for option A1, which amendment 3 allows once per option and which had not been spent",
+ "read_on": "2026-12-04",
+ "features_not_committed": {
+  "path_when_read": "<repo>/work/x2-products/a1-test-2026-12-04/features-A1.npz",
+  "sha256": "8313bef6f253c540b574a7c2c8563dfe1f5113f77977ee0fabeb3ca67c85a8b9",
+  "bytes": 132899654,
+  "why_not_committed": "127 MiB, and rebuildable. The extraction is deterministic and no information flows from the test labels into it, so re-extracting is not a second reading of the partition. The reading itself is what cannot be taken again, and that is metrics.json",
+  "extraction_seconds": 8100.9,
+  "extraction_seconds_paused": 60.048643350601196
+ },
+ "committed": {
+  "metrics.json": "df883247ca89466f245c4da6ce1bcdd755956ad53674b70c9b45e1bc43ea515c",
+  "tables.md": "51f7da2e1f3076fd131f26cc9f71fb89a8468ceadc41878acb084dcd958dba3e",
+  "predictions.npz": "616b3e544a0fb94cb9ec78332e9f9b476dd8994f82a0d2b773fd66529fbea5ca"
+ }
+}

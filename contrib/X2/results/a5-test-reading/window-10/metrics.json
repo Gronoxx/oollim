@@ -1,0 +1,2339 @@
+{
+  "run": {
+    "schema_version": "x4-test-evaluation-v1",
+    "systems": [
+      "S1",
+      "S2"
+    ],
+    "resamples": 2000,
+    "seed": 42,
+    "train_manifest_sha256": "8f02a996288bcf02e820eef6f3d227318a280ba7c94327b5c5b2159bd394b3c1",
+    "test_manifest_sha256": "52838baa5633d957f889b88f37446172f54c4dcb1e50b036135bcd5f440813b4",
+    "code_sha256": "5d30e228f0373134b5953b8a04b3356cd1dbbe998fbe1079ed7781cb67ce1bb4",
+    "ridge_code_sha256": "071ce2bd21b49a83f8fdb009d658a5450aaf37a9f474f8df639051d92a1807fd",
+    "fusion_code_sha256": "df6abf011b72b17db36c7c12567915d013135207c85c8aa0d81077fc28465905",
+    "s4_configuration": {
+      "learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "epochs": 300,
+      "batch_size": 64,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "threads": 6
+    },
+    "coverage": {
+      "T-all": 2500,
+      "T-cov": 2483
+    },
+    "coverage_check": {
+      "covered": 2483,
+      "rows": 2500,
+      "official_partition_check": true,
+      "rows_where_indicators_diverge": []
+    },
+    "exposed_blocks": [
+      "phoneticxeus",
+      "ipa"
+    ],
+    "smoke_test": false,
+    "seconds": 72.7,
+    "predictions_sha256": "0dabfbb531ffb27aab9ea34d6e7b05c58d26ef06963998ebde305821ce00148e"
+  },
+  "records": [
+    {
+      "system": "S1",
+      "rule": "spearman",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 10,
+      "source": "models/selection-comparison-v1/spearman/speechocean/accuracy.npz",
+      "checkpoint_sha256": "4d8e4985c059e9d5bc4cb656b28bed3ce3b5deb0a713d3982fedc16668a28c7f",
+      "key": "S1|spearman|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7163905706189926,
+          "spearman": 0.7047100542670625,
+          "mae": 0.7848786331959927,
+          "pearson_clipped": 0.7163905706189926,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6539954148170004,
+              "high": 0.7625120382341414,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6432118930663192,
+              "high": 0.7528189481411665,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7232243006608722,
+              "high": 0.8547315574248766,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6539954148170004,
+              "high": 0.7625120382341414,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7174408222215836,
+          "spearman": 0.7048909881578126,
+          "mae": 0.7844078199029221,
+          "pearson_clipped": 0.7174408222215836,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.654966210143699,
+              "high": 0.7635011519885156,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6431271570974416,
+              "high": 0.7532937746488586,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7233755000928229,
+              "high": 0.8534897738288995,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.654966210143699,
+              "high": 0.7635011519885156,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "spearman",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 1,
+      "source": "models/selection-comparison-v1/spearman/speechocean/fluency.npz",
+      "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+      "key": "S1|spearman|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7878587649446203,
+          "spearman": 0.7882177828457945,
+          "mae": 0.6212504384312054,
+          "pearson_clipped": 0.7879302241547503,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7221754393315641,
+              "high": 0.8396195151575286,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7387635746327084,
+              "high": 0.82709236429052,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5733221239427038,
+              "high": 0.6818300153691083,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7222579525093675,
+              "high": 0.83976979074278,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7886592125021176,
+          "spearman": 0.7884291962490169,
+          "mae": 0.6206910203143504,
+          "pearson_clipped": 0.7887306519404733,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7229427047198808,
+              "high": 0.8400125605284002,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7392413684701694,
+              "high": 0.8272858934364574,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5737492169773724,
+              "high": 0.6777182670422911,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7230012579272626,
+              "high": 0.8400885424320007,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "spearman",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 1,
+      "source": "models/selection-comparison-v1/spearman/speechocean/prosody.npz",
+      "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+      "key": "S1|spearman|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7885435575551373,
+          "spearman": 0.7858974311731011,
+          "mae": 0.6325580910114613,
+          "pearson_clipped": 0.7885435575551373,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7318590280688007,
+              "high": 0.8345182809297609,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.730492690571758,
+              "high": 0.8271437845728365,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5818547566855553,
+              "high": 0.695975300739569,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7318590280688007,
+              "high": 0.8345182809297609,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7896508958628381,
+          "spearman": 0.7867034140839541,
+          "mae": 0.630870642561149,
+          "pearson_clipped": 0.7896508958628381,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.732370730866689,
+              "high": 0.8355195534187911,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7308108632294975,
+              "high": 0.8280341753147195,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.58134678385424,
+              "high": 0.6926856633578231,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.732370730866689,
+              "high": 0.8355195534187911,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "damae",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 10.0,
+      "source": "models/selection-comparison-v1/damae/speechocean/accuracy.npz",
+      "checkpoint_sha256": "352953b009203d8dace4de791be9f3ea8dbda419de955d204c819d1a28e1573e",
+      "key": "S1|damae|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7163905706189926,
+          "spearman": 0.7047100542670625,
+          "mae": 0.7848786331959926,
+          "pearson_clipped": 0.7163905706189926,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.653995414817001,
+              "high": 0.7625120382341417,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6432118930663192,
+              "high": 0.7528189481411665,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7232243006608716,
+              "high": 0.8547315574248769,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.653995414817001,
+              "high": 0.7625120382341417,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7174408222215837,
+          "spearman": 0.7048909881578126,
+          "mae": 0.784407819902922,
+          "pearson_clipped": 0.7174408222215837,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6549662101436987,
+              "high": 0.7635011519885155,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6431271570974416,
+              "high": 0.7532937746488586,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7233755000928224,
+              "high": 0.8534897738288995,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6549662101436987,
+              "high": 0.7635011519885155,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "damae",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 10.0,
+      "source": "models/selection-comparison-v1/damae/speechocean/fluency.npz",
+      "checkpoint_sha256": "def158fedba5e19e51fd9b55e9b5249b54d3fe3b4fe26cea2a48f3186e182676",
+      "key": "S1|damae|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.786599622145433,
+          "spearman": 0.795319604947701,
+          "mae": 0.6209988694410078,
+          "pearson_clipped": 0.786599622145433,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7183784696375483,
+              "high": 0.839935877343046,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7487451818446524,
+              "high": 0.8315738064614463,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5674544531859202,
+              "high": 0.686893267015789,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7183784696375483,
+              "high": 0.839935877343046,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.787685957384757,
+          "spearman": 0.7956253614462037,
+          "mae": 0.6201154937250885,
+          "pearson_clipped": 0.787685957384757,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7196463454054558,
+              "high": 0.8402085780358292,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7496174077421799,
+              "high": 0.831899247885173,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5677693936026053,
+              "high": 0.6838415343816328,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7196463454054558,
+              "high": 0.8402085780358292,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "damae",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 10.0,
+      "source": "models/selection-comparison-v1/damae/speechocean/prosody.npz",
+      "checkpoint_sha256": "def158fedba5e19e51fd9b55e9b5249b54d3fe3b4fe26cea2a48f3186e182676",
+      "key": "S1|damae|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7864027350211825,
+          "spearman": 0.7923165874584358,
+          "mae": 0.634855340487246,
+          "pearson_clipped": 0.7864027350211825,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7238360891024886,
+              "high": 0.8360450845291918,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7405711493805961,
+              "high": 0.8308924112232137,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5783485153937472,
+              "high": 0.7038774385763524,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7238360891024886,
+              "high": 0.8360450845291918,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7882925958954532,
+          "spearman": 0.7932414505567958,
+          "mae": 0.63248642123204,
+          "pearson_clipped": 0.7882925958954532,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7265046482846499,
+              "high": 0.8372961324604768,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7414366816354483,
+              "high": 0.8319404115636662,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5767569870498528,
+              "high": 0.6994359875538796,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7265046482846499,
+              "high": 0.8372961324604768,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "historical_grid_damae",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 5.0,
+      "source": "models/selection-comparison-v1/historical_grid_damae/speechocean/accuracy.npz",
+      "checkpoint_sha256": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+      "key": "S1|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7225710039631126,
+          "spearman": 0.7066029569899708,
+          "mae": 0.7809979778234821,
+          "pearson_clipped": 0.7225710039631126,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6596761371632075,
+              "high": 0.7671312474574792,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6459134081710042,
+              "high": 0.754450234683891,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7221773952325572,
+              "high": 0.8469563775659505,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6596761371632075,
+              "high": 0.7671312474574792,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7235031907053,
+          "spearman": 0.7066276138171441,
+          "mae": 0.780657608096715,
+          "pearson_clipped": 0.7235031907053,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6608194754807822,
+              "high": 0.7685072277265929,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.645464155956154,
+              "high": 0.7545997572674874,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.722179869134344,
+              "high": 0.8466291893703444,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6608194754807822,
+              "high": 0.7685072277265929,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "historical_grid_damae",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 5.0,
+      "source": "models/selection-comparison-v1/historical_grid_damae/speechocean/fluency.npz",
+      "checkpoint_sha256": "a4c861db27dda964606d2836b2c28f0c1ff6321306a0dee4c7707b2424252431",
+      "key": "S1|historical_grid_damae|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7917719804219353,
+          "spearman": 0.799164258002499,
+          "mae": 0.6119697975327867,
+          "pearson_clipped": 0.7917742587425018,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7243969043652853,
+              "high": 0.8434795920705206,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7525477635199933,
+              "high": 0.83593225493326,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5611353381723518,
+              "high": 0.676187902177719,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7243990685242515,
+              "high": 0.8434818299104713,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7927798255317734,
+          "spearman": 0.7994535171112687,
+          "mae": 0.6111271944927664,
+          "pearson_clipped": 0.7927820997755605,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7261034139522758,
+              "high": 0.8440442888946307,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7532450926382337,
+              "high": 0.835928843766626,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5604345022806423,
+              "high": 0.6725392226183765,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7261055522732071,
+              "high": 0.8440465245122791,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "historical_grid_damae",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 5.0,
+      "source": "models/selection-comparison-v1/historical_grid_damae/speechocean/prosody.npz",
+      "checkpoint_sha256": "a4c861db27dda964606d2836b2c28f0c1ff6321306a0dee4c7707b2424252431",
+      "key": "S1|historical_grid_damae|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7912197421151443,
+          "spearman": 0.7946812695482417,
+          "mae": 0.6260629271076471,
+          "pearson_clipped": 0.7912197421151443,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7315182234041073,
+              "high": 0.8397403781719781,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7418310989440042,
+              "high": 0.8339984068109296,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5719262628075633,
+              "high": 0.692193754391919,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7315182234041073,
+              "high": 0.8397403781719781,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.792833610857702,
+          "spearman": 0.7954979374312956,
+          "mae": 0.6238469157281021,
+          "pearson_clipped": 0.792833610857702,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7331912542385717,
+              "high": 0.8405450368215501,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7425704713042404,
+              "high": 0.8346918503510637,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5711065040653642,
+              "high": 0.687611046307649,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7331912542385717,
+              "high": 0.8405450368215501,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "banded_3ratio_spearman",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 5.0,
+      "source": "models/banded-3ratio-v1/banded_3ratio_spearman/speechocean/accuracy.npz",
+      "checkpoint_sha256": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+      "key": "S1|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7225710039631126,
+          "spearman": 0.7066029569899708,
+          "mae": 0.7809979778234821,
+          "pearson_clipped": 0.7225710039631126,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6596761371632075,
+              "high": 0.7671312474574792,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6459134081710042,
+              "high": 0.754450234683891,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7221773952325572,
+              "high": 0.8469563775659505,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6596761371632075,
+              "high": 0.7671312474574792,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7235031907053,
+          "spearman": 0.7066276138171441,
+          "mae": 0.780657608096715,
+          "pearson_clipped": 0.7235031907053,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6608194754807822,
+              "high": 0.7685072277265929,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.645464155956154,
+              "high": 0.7545997572674874,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.722179869134344,
+              "high": 0.8466291893703444,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6608194754807822,
+              "high": 0.7685072277265929,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "banded_3ratio_spearman",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 2.3713737056616555,
+      "source": "models/banded-3ratio-v1/banded_3ratio_spearman/speechocean/fluency.npz",
+      "checkpoint_sha256": "059d9f4f9e942bf30a4a601eabd2538ea71221109f7981d59060a9055a96ce66",
+      "key": "S1|banded_3ratio_spearman|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7930520527980921,
+          "spearman": 0.7978971883122449,
+          "mae": 0.6106351338408296,
+          "pearson_clipped": 0.7930610982272726,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7267547498642192,
+              "high": 0.8444235071515245,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7508591844230128,
+              "high": 0.8345685338809944,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5610852951872769,
+              "high": 0.6715003761887981,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7267762763488124,
+              "high": 0.8444354503574668,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7939554313251432,
+          "spearman": 0.7981527954657835,
+          "mae": 0.6099120180255776,
+          "pearson_clipped": 0.7939644387686062,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7278015882325188,
+              "high": 0.8449221039079347,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7508142369610405,
+              "high": 0.8351665896500021,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5614110373699877,
+              "high": 0.6690304334500823,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7278016474274953,
+              "high": 0.8449224414012729,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "banded_3ratio_spearman",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 2.3713737056616555,
+      "source": "models/banded-3ratio-v1/banded_3ratio_spearman/speechocean/prosody.npz",
+      "checkpoint_sha256": "059d9f4f9e942bf30a4a601eabd2538ea71221109f7981d59060a9055a96ce66",
+      "key": "S1|banded_3ratio_spearman|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7928807540530733,
+          "spearman": 0.7936436819190097,
+          "mae": 0.6240761735407897,
+          "pearson_clipped": 0.7928807540530733,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7353854461379736,
+              "high": 0.8399021926075705,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7394552456004391,
+              "high": 0.8333171108893641,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5718221410293134,
+              "high": 0.6887367335881892,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7353854461379736,
+              "high": 0.8399021926075705,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7942224142830481,
+          "spearman": 0.7944061911000854,
+          "mae": 0.6220926228245298,
+          "pearson_clipped": 0.7942224142830481,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7366295351992302,
+              "high": 0.8406998987980152,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7402769633279508,
+              "high": 0.8343581402664627,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5707211661406534,
+              "high": 0.6853493953751056,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7366295351992302,
+              "high": 0.8406998987980152,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "banded_3ratio_accuracy_mae",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 5.0,
+      "source": "models/banded-3ratio-v1/banded_3ratio_accuracy_mae/speechocean/accuracy.npz",
+      "checkpoint_sha256": "ec3611bada85b53436a8f292f6a22573232bc65e28e14dedf4a128b2418ec180",
+      "key": "S1|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7225710039631126,
+          "spearman": 0.7066029569899708,
+          "mae": 0.7809979778234821,
+          "pearson_clipped": 0.7225710039631126,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6596761371632075,
+              "high": 0.7671312474574792,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6459134081710042,
+              "high": 0.754450234683891,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7221773952325572,
+              "high": 0.8469563775659505,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6596761371632075,
+              "high": 0.7671312474574792,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7235031907053,
+          "spearman": 0.7066276138171441,
+          "mae": 0.780657608096715,
+          "pearson_clipped": 0.7235031907053,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6608194754807822,
+              "high": 0.7685072277265929,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.645464155956154,
+              "high": 0.7545997572674874,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.722179869134344,
+              "high": 0.8466291893703444,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6608194754807822,
+              "high": 0.7685072277265929,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "banded_3ratio_accuracy_mae",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 3.1622776601683795,
+      "source": "models/banded-3ratio-v1/banded_3ratio_accuracy_mae/speechocean/fluency.npz",
+      "checkpoint_sha256": "886781a631969a4f2742f97353925c042fffc6b5fc4017a1fac63f6d4b38a40b",
+      "key": "S1|banded_3ratio_accuracy_mae|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7931255665893845,
+          "spearman": 0.799166211852422,
+          "mae": 0.6102112493637395,
+          "pearson_clipped": 0.7931319842771873,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7265216549015552,
+              "high": 0.8449009825971538,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7525478735142955,
+              "high": 0.8358247200617951,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5603156881375582,
+              "high": 0.6720120088720407,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7265274324866788,
+              "high": 0.8449095165608567,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7940699521540038,
+          "spearman": 0.799439353140116,
+          "mae": 0.6094368946368832,
+          "pearson_clipped": 0.7940763462210136,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7277219662844068,
+              "high": 0.845162066154714,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7528398049809524,
+              "high": 0.8359852328704395,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5601271871619479,
+              "high": 0.6690839018902361,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7277220208424838,
+              "high": 0.845162229645013,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S1",
+      "rule": "banded_3ratio_accuracy_mae",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 3.1622776601683795,
+      "source": "models/banded-3ratio-v1/banded_3ratio_accuracy_mae/speechocean/prosody.npz",
+      "checkpoint_sha256": "886781a631969a4f2742f97353925c042fffc6b5fc4017a1fac63f6d4b38a40b",
+      "key": "S1|banded_3ratio_accuracy_mae|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7927346678041503,
+          "spearman": 0.7945242965119843,
+          "mae": 0.6240084781730626,
+          "pearson_clipped": 0.7927346678041503,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7344349918089199,
+              "high": 0.8403254441402388,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.740762309661377,
+              "high": 0.8340326395316875,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5708590779356935,
+              "high": 0.6891218677774009,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7344349918089199,
+              "high": 0.8403254441402388,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7941756142280396,
+          "spearman": 0.7952991120400955,
+          "mae": 0.6219295589752513,
+          "pearson_clipped": 0.7941756142280396,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.735841272370174,
+              "high": 0.8414369441846887,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7414258747475829,
+              "high": 0.8347514539223085,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5701490269352589,
+              "high": 0.6856580134162176,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.735841272370174,
+              "high": 0.8414369441846887,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "spearman",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 10,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/spearman/speechocean/accuracy.json",
+      "key": "S2|spearman|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.715466675368811,
+          "spearman": 0.7047659941216048,
+          "mae": 0.7875513446062674,
+          "pearson_clipped": 0.715466675368811,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6510645130017046,
+              "high": 0.7639830544622087,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6427923746720966,
+              "high": 0.7535818462811911,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7272322008372019,
+              "high": 0.8557833624766332,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6510645130017046,
+              "high": 0.7639830544622087,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7170232648734699,
+          "spearman": 0.7051183510056406,
+          "mae": 0.7864160087805102,
+          "pearson_clipped": 0.7170232648734699,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6524515974660984,
+              "high": 0.765749492495561,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6429570221053509,
+              "high": 0.7536754621329418,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7263950845131724,
+              "high": 0.8538339074821002,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6524515974660984,
+              "high": 0.765749492495561,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "spearman",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 1,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/spearman/speechocean/fluency.json",
+      "key": "S2|spearman|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7913872471316543,
+          "spearman": 0.7895040663198708,
+          "mae": 0.6125336656457481,
+          "pearson_clipped": 0.7914178397956173,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7180706534677896,
+              "high": 0.8459436801526887,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7402482652923744,
+              "high": 0.828615220116244,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5654552095667176,
+              "high": 0.6723925609612414,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7180952655496599,
+              "high": 0.8459601759604559,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7925398135134373,
+          "spearman": 0.7899026410381301,
+          "mae": 0.611660663767152,
+          "pearson_clipped": 0.7925703818174411,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7206165530399816,
+              "high": 0.846203970659784,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7405587448174514,
+              "high": 0.8291572094050947,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5659023641433792,
+              "high": 0.6695737386291719,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7206374341868363,
+              "high": 0.8462205149152561,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "spearman",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 1,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/spearman/speechocean/prosody.json",
+      "key": "S2|spearman|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7877948587965998,
+          "spearman": 0.7828876654314195,
+          "mae": 0.6263191350261366,
+          "pearson_clipped": 0.7877948587965998,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7240517585410808,
+              "high": 0.8371137967532581,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7276812503800025,
+              "high": 0.8255070327294637,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5769706166062182,
+              "high": 0.6894113966562886,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7240517585410808,
+              "high": 0.8371137967532581,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7892708112063093,
+          "spearman": 0.7839273411656392,
+          "mae": 0.6243386950389685,
+          "pearson_clipped": 0.7892708112063093,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7256189457586575,
+              "high": 0.8379029274461889,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7284873204379001,
+              "high": 0.8262205756952031,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5764379307605613,
+              "high": 0.6845930836475935,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7256189457586575,
+              "high": 0.8379029274461889,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "damae",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 10.0,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/damae/speechocean/accuracy.json",
+      "key": "S2|damae|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.715466675368811,
+          "spearman": 0.7047659941216048,
+          "mae": 0.7875513446062674,
+          "pearson_clipped": 0.715466675368811,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6510645130017046,
+              "high": 0.7639830544622087,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6427923746720966,
+              "high": 0.7535818462811911,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7272322008372019,
+              "high": 0.8557833624766332,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6510645130017046,
+              "high": 0.7639830544622087,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7170232648734699,
+          "spearman": 0.7051183510056406,
+          "mae": 0.7864160087805102,
+          "pearson_clipped": 0.7170232648734699,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6524515974660984,
+              "high": 0.765749492495561,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6429570221053509,
+              "high": 0.7536754621329418,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7263950845131724,
+              "high": 0.8538339074821002,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6524515974660984,
+              "high": 0.765749492495561,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "damae",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 10.0,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/damae/speechocean/fluency.json",
+      "key": "S2|damae|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7874563277708706,
+          "spearman": 0.7938850559420843,
+          "mae": 0.6174229437194002,
+          "pearson_clipped": 0.7874563277708706,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7147062606375874,
+              "high": 0.8421514584447258,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7475455261291865,
+              "high": 0.8307134525400681,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5673401193769954,
+              "high": 0.6809029015762978,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7147062606375874,
+              "high": 0.8421514584447258,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7887673303952518,
+          "spearman": 0.7942626179836174,
+          "mae": 0.6164940380292159,
+          "pearson_clipped": 0.7887673303952518,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7173060421244002,
+              "high": 0.8423133046410856,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7473604345698054,
+              "high": 0.8313554300660206,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5672354907447196,
+              "high": 0.6782928020504481,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7173060421244002,
+              "high": 0.8423133046410856,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "damae",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 10.0,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/damae/speechocean/prosody.json",
+      "key": "S2|damae|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7856490013745338,
+          "spearman": 0.7907510467027253,
+          "mae": 0.6275095791654857,
+          "pearson_clipped": 0.7856490013745338,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.718226408076624,
+              "high": 0.8377245765411193,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7388708730255739,
+              "high": 0.8299726355867691,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5737028799209638,
+              "high": 0.694457898895049,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.718226408076624,
+              "high": 0.8377245765411193,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7878216074418161,
+          "spearman": 0.7919094369408586,
+          "mae": 0.6248913618606008,
+          "pearson_clipped": 0.7878216074418161,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7215571560293732,
+              "high": 0.8387115063752243,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7398385102730288,
+              "high": 0.8307923656317707,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5722616680462287,
+              "high": 0.689190236968789,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7215571560293732,
+              "high": 0.8387115063752243,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "historical_grid_damae",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 5.0,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/historical_grid_damae/speechocean/accuracy.json",
+      "key": "S2|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.722261582307424,
+          "spearman": 0.7069634255867139,
+          "mae": 0.7819255156994295,
+          "pearson_clipped": 0.722261582307424,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6586686893031006,
+              "high": 0.7700269251436882,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6455365848149935,
+              "high": 0.7554894198669478,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7243495236925792,
+              "high": 0.8483555910443733,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6586686893031006,
+              "high": 0.7700269251436882,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7239279702442556,
+          "spearman": 0.707275326419764,
+          "mae": 0.780670171686314,
+          "pearson_clipped": 0.7239279702442556,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6600694521208464,
+              "high": 0.7712699130365764,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6448794371577881,
+              "high": 0.7559018920810643,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7231032444844133,
+              "high": 0.8458584777631314,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6600694521208464,
+              "high": 0.7712699130365764,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "historical_grid_damae",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 5.0,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/historical_grid_damae/speechocean/fluency.json",
+      "key": "S2|historical_grid_damae|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7924137800675148,
+          "spearman": 0.7979382215424036,
+          "mae": 0.6086673763534529,
+          "pearson_clipped": 0.7924138337726951,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7191844283985507,
+              "high": 0.8465787163749355,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7510299547105453,
+              "high": 0.834474558433473,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5596907903463049,
+              "high": 0.6707343327656793,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7191842116284316,
+              "high": 0.8465788628216542,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7937089022361955,
+          "spearman": 0.7983431438582198,
+          "mae": 0.6077241751020939,
+          "pearson_clipped": 0.7937089559838069,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7216845583748235,
+              "high": 0.846666068390069,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7507916499316765,
+              "high": 0.8350912323500177,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5595681285237425,
+              "high": 0.6678898966380048,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7216845581850554,
+              "high": 0.8466661860878674,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "historical_grid_damae",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 5.0,
+      "fit_rows": 2500,
+      "source": "models/selection-comparison-v1/historical_grid_damae/speechocean/prosody.json",
+      "key": "S2|historical_grid_damae|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7895918623630045,
+          "spearman": 0.792652585283169,
+          "mae": 0.6206661549106571,
+          "pearson_clipped": 0.7895918623630045,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.723465165119154,
+              "high": 0.8407787284680216,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7404388194021124,
+              "high": 0.8324311701769965,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.568697741068873,
+              "high": 0.6861857415206443,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.723465165119154,
+              "high": 0.8407787284680216,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7915695154474421,
+          "spearman": 0.79371211255341,
+          "mae": 0.6181759823893435,
+          "pearson_clipped": 0.7915695154474421,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7266128180320226,
+              "high": 0.8412885961868534,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7416862940498985,
+              "high": 0.8329562635237561,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5668950888785369,
+              "high": 0.681357187434833,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7266128180320226,
+              "high": 0.8412885961868534,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "banded_3ratio_spearman",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 5.0,
+      "fit_rows": 2500,
+      "source": "models/banded-3ratio-v1/banded_3ratio_spearman/speechocean/accuracy.json",
+      "key": "S2|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.722261582307424,
+          "spearman": 0.7069634255867139,
+          "mae": 0.7819255156994295,
+          "pearson_clipped": 0.722261582307424,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6586686893031006,
+              "high": 0.7700269251436882,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6455365848149935,
+              "high": 0.7554894198669478,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7243495236925792,
+              "high": 0.8483555910443733,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6586686893031006,
+              "high": 0.7700269251436882,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7239279702442556,
+          "spearman": 0.707275326419764,
+          "mae": 0.780670171686314,
+          "pearson_clipped": 0.7239279702442556,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6600694521208464,
+              "high": 0.7712699130365764,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6448794371577881,
+              "high": 0.7559018920810643,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7231032444844133,
+              "high": 0.8458584777631314,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6600694521208464,
+              "high": 0.7712699130365764,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "banded_3ratio_spearman",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 2.3713737056616555,
+      "fit_rows": 2500,
+      "source": "models/banded-3ratio-v1/banded_3ratio_spearman/speechocean/fluency.json",
+      "key": "S2|banded_3ratio_spearman|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.79443907357035,
+          "spearman": 0.7973063352829591,
+          "mae": 0.6059499955605344,
+          "pearson_clipped": 0.7944444229016681,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7208748106591796,
+              "high": 0.848594163968518,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7500060973510518,
+              "high": 0.8346042625431678,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5578863291207327,
+              "high": 0.6658445690780573,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7208782155412562,
+              "high": 0.8486049473053999,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7956707612360336,
+          "spearman": 0.7977070491068253,
+          "mae": 0.6050092371733958,
+          "pearson_clipped": 0.7956760978711607,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7235026259297771,
+              "high": 0.8486749019637134,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7504129878882936,
+              "high": 0.8349450957306317,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5580521738764793,
+              "high": 0.6634786921639778,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7235151134944199,
+              "high": 0.848685951490892,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "banded_3ratio_spearman",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 2.3713737056616555,
+      "fit_rows": 2500,
+      "source": "models/banded-3ratio-v1/banded_3ratio_spearman/speechocean/prosody.json",
+      "key": "S2|banded_3ratio_spearman|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.79095712976394,
+          "spearman": 0.7908104666230149,
+          "mae": 0.6196693169413829,
+          "pearson_clipped": 0.79095712976394,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7257581190806953,
+              "high": 0.840732563911574,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.737068184500494,
+              "high": 0.8314439853462681,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5688650661795487,
+              "high": 0.6847693920570568,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7257581190806953,
+              "high": 0.840732563911574,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7926950419175727,
+          "spearman": 0.7918184998093699,
+          "mae": 0.6174063472599248,
+          "pearson_clipped": 0.7926950419175727,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7283319395746274,
+              "high": 0.8416945431467312,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7379460796675039,
+              "high": 0.8323578059679074,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5677345832301794,
+              "high": 0.6791470738944428,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7283319395746274,
+              "high": 0.8416945431467312,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "banded_3ratio_accuracy_mae",
+      "construct": "accuracy",
+      "blocks": [
+        "xeus",
+        "phoneticxeus",
+        "ipa"
+      ],
+      "alpha": 5.0,
+      "fit_rows": 2500,
+      "source": "models/banded-3ratio-v1/banded_3ratio_accuracy_mae/speechocean/accuracy.json",
+      "key": "S2|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy",
+      "potentially_optimistic": true,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.722261582307424,
+          "spearman": 0.7069634255867139,
+          "mae": 0.7819255156994295,
+          "pearson_clipped": 0.722261582307424,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.6586686893031006,
+              "high": 0.7700269251436882,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6455365848149935,
+              "high": 0.7554894198669478,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7243495236925792,
+              "high": 0.8483555910443733,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6586686893031006,
+              "high": 0.7700269251436882,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7239279702442556,
+          "spearman": 0.707275326419764,
+          "mae": 0.780670171686314,
+          "pearson_clipped": 0.7239279702442556,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.6600694521208464,
+              "high": 0.7712699130365764,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.6448794371577881,
+              "high": 0.7559018920810643,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.7231032444844133,
+              "high": 0.8458584777631314,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.6600694521208464,
+              "high": 0.7712699130365764,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "banded_3ratio_accuracy_mae",
+      "construct": "fluency",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 3.1622776601683795,
+      "fit_rows": 2500,
+      "source": "models/banded-3ratio-v1/banded_3ratio_accuracy_mae/speechocean/fluency.json",
+      "key": "S2|banded_3ratio_accuracy_mae|xeus+xlsr|fluency",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7940942889135294,
+          "spearman": 0.7982151835401339,
+          "mae": 0.6061431983541057,
+          "pearson_clipped": 0.7940971204619508,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7204597324614824,
+              "high": 0.8485374938374284,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7512513715198278,
+              "high": 0.8352138319150265,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5572905530001351,
+              "high": 0.6669942880749004,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7204597170461575,
+              "high": 0.8485377474638985,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7953540472422622,
+          "spearman": 0.7986156132205059,
+          "mae": 0.6051920286609942,
+          "pearson_clipped": 0.7953568753293933,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7233367922376526,
+              "high": 0.8487162095441244,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7515374867046597,
+              "high": 0.8355111118201745,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5578269441894,
+              "high": 0.6641184832333161,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7233374491158427,
+              "high": 0.8487191074022211,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    },
+    {
+      "system": "S2",
+      "rule": "banded_3ratio_accuracy_mae",
+      "construct": "prosody",
+      "blocks": [
+        "xeus",
+        "xlsr"
+      ],
+      "alpha": 3.1622776601683795,
+      "fit_rows": 2500,
+      "source": "models/banded-3ratio-v1/banded_3ratio_accuracy_mae/speechocean/prosody.json",
+      "key": "S2|banded_3ratio_accuracy_mae|xeus+xlsr|prosody",
+      "potentially_optimistic": false,
+      "coverage": {
+        "T-all": {
+          "pearson": 0.7908111732478539,
+          "spearman": 0.7919702191272776,
+          "mae": 0.61939257509832,
+          "pearson_clipped": 0.7908111732478539,
+          "n": 2500,
+          "interval": {
+            "pearson": {
+              "low": 0.7254105327942639,
+              "high": 0.841312744905525,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.7385797560007638,
+              "high": 0.832108942872864,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.5680910754595493,
+              "high": 0.6847367216821623,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7254105327942639,
+              "high": 0.841312744905525,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        },
+        "T-cov": {
+          "pearson": 0.7926425897720811,
+          "spearman": 0.7930002360102825,
+          "mae": 0.6170327400448612,
+          "pearson_clipped": 0.7926425897720811,
+          "n": 2483,
+          "interval": {
+            "pearson": {
+              "low": 0.7279518808639442,
+              "high": 0.8421016200431877,
+              "nan_resamples": 0
+            },
+            "spearman": {
+              "low": 0.739801409323528,
+              "high": 0.8328256123738423,
+              "nan_resamples": 0
+            },
+            "mae": {
+              "low": 0.566929489956253,
+              "high": 0.6793127411413555,
+              "nan_resamples": 0
+            },
+            "pearson_clipped": {
+              "low": 0.7279518808639442,
+              "high": 0.8421016200431877,
+              "nan_resamples": 0
+            }
+          },
+          "speakers": 125
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "baseline": {
+  "keys": {
+   "accuracy": "A0-S2-spearman|xeus+phoneticxeus+ipa|accuracy",
+   "fluency": "A0-S2-spearman|xeus+xlsr|fluency",
+   "prosody": "A0-S2-spearman|xeus+xlsr|prosody"
+  },
+  "rows": 2500,
+  "store": "baseline/refit_predictions.npz"
+ },
+ "note": "predictions that already existed, regrouped. No reading of the partition happened here",
+ "option": {
+  "keys": {
+   "accuracy": "A5w5-S2-spearman|xeus+phoneticxeus+ipa|accuracy",
+   "fluency": "A5w5-S2-spearman|xeus+xlsr|fluency",
+   "prosody": "A5w5-S2-spearman|xeus+xlsr|prosody"
+  },
+  "rows": 2500,
+  "store": "option/refit_predictions.npz"
+ },
+ "read_from": {
+  "baseline": "results/predictions.npz",
+  "option": "window-5/predictions.npz"
+ },
+ "rule": "spearman",
+ "schema_version": "x2-reading-store-v1",
+ "system": "S2"
+}

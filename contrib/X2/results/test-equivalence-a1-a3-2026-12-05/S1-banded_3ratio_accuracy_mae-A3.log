@@ -1,0 +1,14 @@
+A3-test-S1-banded_3ratio_accuracy_mae: not shown to be equivalent, 22 of the 81 cells not equivalent (3 over everybody, 19 by group), of which 20 also exclude zero
+    accuracy/age/under 18/spearman: not shown, and excludes zero
+    accuracy/age/under 18/pearson: not shown
+    accuracy/gender/m/spearman: not shown
+    fluency/overall/spearman: not shown, and excludes zero
+    fluency/age/under 18/spearman: not shown, and excludes zero
+    fluency/age/under 18/pearson: not shown, and excludes zero
+    fluency/age/18 and over/spearman: not shown, and excludes zero
+    fluency/gender/f/spearman: not shown, and excludes zero
+    fluency/gender/f/pearson: not shown, and excludes zero
+    fluency/gender/m/spearman: not shown, and excludes zero
+    prosody/overall/spearman: not shown, and excludes zero
+    prosody/overall/signed_error: not shown, and excludes zero
+written: <repo>/work/x2-products/test-equivalence-2026-12-05/all/S1-banded_3ratio_accuracy_mae-A3/equivalence.json

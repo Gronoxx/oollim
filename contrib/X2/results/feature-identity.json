@@ -1,0 +1,22 @@
+{
+ "array_equal": true,
+ "bitwise_equal": true,
+ "columns_that_differ": 0,
+ "largest_absolute_difference": 0.0,
+ "one_bit_probe_detected_on": {
+  "array_equal": true,
+  "bitwise": true,
+  "rows": true
+ },
+ "rows_that_differ": 0,
+ "schema_version": "x2-e1-feature-identity-v2",
+ "utterances": [
+  "000010011",
+  "000010115",
+  "000260001"
+ ],
+ "verdict": "identical, so the hook does not touch the arithmetic and no feature already extracted needs redoing",
+ "width": 6161,
+ "with_hook": "features-A1.npz",
+ "without_hook": "features-A1.npz"
+}

@@ -1,0 +1,57 @@
+######## X2: the three equivalences with the driver that counts the 81 cells ########
+start 2026-12-04T10:49:43-03:00
+the inputs are the same as before, so that the only change is the driver
+
+=== A1 ===
+A1: equivalent, 0 of the 81 cells not equivalent (0 over everybody, 0 by group), of which 0 also exclude zero
+written: <repo>/work/x2-products/a1-equiv-2026-12-04/equivalence-A1-81/equivalence.json
+python exit status: 0
+
+=== A2 ===
+A2: not shown to be equivalent, 56 of the 81 cells not equivalent (8 over everybody, 48 by group), of which 16 also exclude zero
+    accuracy/overall/spearman: not shown
+    accuracy/overall/pearson: not shown
+    accuracy/age/under 18/spearman: not shown
+    accuracy/age/under 18/pearson: not shown
+    accuracy/age/under 18/signed_error: not shown, and excludes zero
+    accuracy/age/under 18/smd: not shown, and excludes zero
+    accuracy/age/18 and over/pearson: not shown
+    accuracy/age/18 and over/signed_error: not shown, and excludes zero
+    accuracy/age/18 and over/smd: not shown, and excludes zero
+    accuracy/age/csd: not shown
+    accuracy/gender/f/spearman: not shown
+    accuracy/gender/f/pearson: not shown
+written: <repo>/work/x2-products/a1-equiv-2026-12-04/equivalence-A2-81/equivalence.json
+python exit status: 0
+
+=== A4 ===
+A4: not shown to be equivalent, 47 of the 81 cells not equivalent (7 over everybody, 40 by group), of which 9 also exclude zero
+    accuracy/overall/spearman: not shown
+    accuracy/overall/pearson: not shown
+    accuracy/age/under 18/spearman: not shown, and excludes zero
+    accuracy/age/under 18/pearson: not shown, and excludes zero
+    accuracy/age/18 and over/spearman: not shown
+    accuracy/age/csd: not shown
+    accuracy/gender/f/spearman: not shown
+    accuracy/gender/f/pearson: not shown
+    accuracy/gender/m/spearman: not shown
+    accuracy/gender/m/pearson: not shown
+    fluency/overall/spearman: not shown
+    fluency/overall/pearson: not shown
+written: <repo>/work/x2-products/a1-equiv-2026-12-04/equivalence-A4-81/equivalence.json
+python exit status: 0
+
+=== the per-cell numbers did not move, only the count of failures ===
+A2: 915 cell leaves, 0 only in one of the two, 0 moved. the old failure list held 48 and the new one holds 56 of 81 cells (8 over everybody, 48 by group), of which 16 also exclude zero
+A4: 915 cell leaves, 0 only in one of the two, 0 moved. the old failure list held 40 and the new one holds 47 of 81 cells (7 over everybody, 40 by group), of which 9 also exclude zero
+A1: 0 of 81 cells not equivalent, verdict equivalent
+A2 against A4, two different options: 367 of 915 shared leaves move, so the comparison can fail
+
+end 2026-12-04T10:52:32-03:00
+
+######## Corrected at 22:01 on 6 December 2026 ########
+
+The wrapper lines of this log, the ones a person typed around what the
+programs printed, were in Portuguese. A published branch is read by people who
+do not read it, so they are now in English. Nothing any program printed has
+been altered, and no figure, status or timestamp has changed.

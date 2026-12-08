@@ -1,0 +1,164 @@
+{
+ "arm": "release without E1, whole application",
+ "by_option": {
+  "A0": {
+   "durations": {
+    "120": {
+     "completed": false,
+     "exit_code": 143,
+     "outcome": "terminated by SIGTERM before any figure was produced"
+    },
+    "15": {
+     "comparable": true,
+     "peak_resident_gib": 5.166141510009766,
+     "seconds": 31.012895698004286,
+     "seconds_per_minute_of_audio": 124.05158279201714
+    },
+    "30": {
+     "comparable": true,
+     "peak_resident_gib": 5.1967315673828125,
+     "seconds": 43.4664257169934,
+     "seconds_per_minute_of_audio": 86.9328514339868
+    },
+    "45": {
+     "comparable": true,
+     "peak_resident_gib": 6.7774658203125,
+     "seconds": 58.00360412101145,
+     "seconds_per_minute_of_audio": 77.33813882801526
+    },
+    "60": {
+     "comparable": true,
+     "peak_resident_gib": 9.213947296142578,
+     "seconds": 76.94167337100953,
+     "seconds_per_minute_of_audio": 76.94167337100953
+    },
+    "90": {
+     "comparable": false,
+     "exit_code": 0,
+     "peak_resident_gib": 13.059,
+     "seconds": 1034.1,
+     "seconds_per_minute_of_audio": 689.4,
+     "why_not_comparable": "the peak approaches the RAM of the host, so the run paged. The wall time measures the swap device and the resident peak understates the allocation."
+    }
+   },
+   "scorer_width": 6161,
+   "warmup": {
+    "discarded": true,
+    "done": true,
+    "on_duration_s": 15,
+    "seconds": 60.52256113399926,
+    "why": "the weights are read from disk once per call, so without this the first measured duration carries the cost of filling the page cache"
+   },
+   "weights_footprint_gib": 5.47300383169204
+  },
+  "A1": {
+   "durations": {
+    "120": {
+     "completed": false,
+     "exit_code": 143,
+     "outcome": "terminated by SIGTERM before any figure was produced"
+    },
+    "15": {
+     "comparable": true,
+     "peak_resident_gib": 5.166740417480469,
+     "seconds": 30.900637223996455,
+     "seconds_per_minute_of_audio": 123.60254889598582
+    },
+    "30": {
+     "comparable": true,
+     "peak_resident_gib": 5.2021484375,
+     "seconds": 42.46102358400822,
+     "seconds_per_minute_of_audio": 84.92204716801643
+    },
+    "45": {
+     "comparable": true,
+     "peak_resident_gib": 6.668540954589844,
+     "seconds": 55.72086570299871,
+     "seconds_per_minute_of_audio": 74.29448760399828
+    },
+    "60": {
+     "comparable": true,
+     "peak_resident_gib": 7.969566345214844,
+     "seconds": 258.78377426399675,
+     "seconds_per_minute_of_audio": 258.78377426399675
+    },
+    "90": {
+     "comparable": false,
+     "exit_code": 0,
+     "peak_resident_gib": 13.71,
+     "seconds": 299.7,
+     "seconds_per_minute_of_audio": 199.8,
+     "why_not_comparable": "the peak approaches the RAM of the host, so the run paged. The wall time measures the swap device and the resident peak understates the allocation."
+    }
+   },
+   "scorer_width": 6161,
+   "warmup": {
+    "discarded": true,
+    "done": true,
+    "on_duration_s": 15,
+    "seconds": 53.24493826099206,
+    "why": "the weights are read from disk once per call, so without this the first measured duration carries the cost of filling the page cache"
+   },
+   "weights_footprint_gib": 5.47300383169204
+  },
+  "A3": {
+   "durations": {
+    "120": {
+     "completed": false,
+     "exit_code": 143,
+     "outcome": "terminated by SIGTERM before any figure was produced"
+    },
+    "15": {
+     "comparable": true,
+     "peak_resident_gib": 5.419750213623047,
+     "seconds": 37.75712962599937,
+     "seconds_per_minute_of_audio": 151.02851850399747
+    },
+    "30": {
+     "comparable": true,
+     "peak_resident_gib": 6.187202453613281,
+     "seconds": 48.14951451300294,
+     "seconds_per_minute_of_audio": 96.29902902600588
+    },
+    "45": {
+     "comparable": true,
+     "peak_resident_gib": 7.657238006591797,
+     "seconds": 62.5288165959937,
+     "seconds_per_minute_of_audio": 83.37175546132494
+    },
+    "60": {
+     "comparable": true,
+     "peak_resident_gib": 9.819721221923828,
+     "seconds": 82.4327865709929,
+     "seconds_per_minute_of_audio": 82.4327865709929
+    },
+    "90": {
+     "comparable": false,
+     "exit_code": 0,
+     "peak_resident_gib": 13.805,
+     "seconds": 736.0,
+     "seconds_per_minute_of_audio": 490.6,
+     "why_not_comparable": "the peak approaches the RAM of the host, so the run paged. The wall time measures the swap device and the resident peak understates the allocation."
+    }
+   },
+   "scorer_width": 6161,
+   "warmup": {
+    "discarded": true,
+    "done": true,
+    "on_duration_s": 15,
+    "seconds": 54.385302959999535,
+    "why": "the weights are read from disk once per call, so without this the first measured duration carries the cost of filling the page cache"
+   },
+   "weights_footprint_gib": 5.47300383169204
+  }
+ },
+ "durations_with_a_figure": 15,
+ "host": {
+  "note": "a run whose peak approaches the RAM figure paged, and its wall time then measures the swap device",
+  "ram_gib": 15.52,
+  "swap_gib": 11.88
+ },
+ "schema_version": "x2-cost-without-e1-v1",
+ "what_this_is_not": "not A0, A1 and A3 as the protocol defines them, because the runner did not install the E1 hook. The protocol defines A0 as the release with E1 applied.",
+ "why_it_is_kept": "the E1 evidence measures one encoder per process. This is the whole application, three encoders and the heads, with the defect present, which is the arm the other measurement is compared against."
+}

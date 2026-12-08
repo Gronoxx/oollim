@@ -1,0 +1,22 @@
+=== score-check-A1 start 2026-11-19T16:14:04-03:00, MemAvailable 9.97 GiB, with the checker of that date ===
+block xeus           width  2048  max abs difference 5.722e-06  range    49.266  ratio 1.16e-07
+block xlsr           width  2048  max abs difference 0.000e+00  range   296.303  ratio 0.00e+00
+block phoneticxeus   width  2048  max abs difference 1.639e-06  range     5.033  ratio 3.26e-07
+block ipa            width    17  max abs difference 3.391e-06  range     7.738  ratio 4.38e-07
+accuracy  spearman  max 1.036e-06  mean 1.530e-07  spread 4.236  ratio 2.45e-07
+fluency   spearman  max 4.418e-07  mean 9.955e-08  spread 5.714  ratio 7.73e-08
+prosody   spearman  max 3.548e-07  mean 1.149e-07  spread 5.310  ratio 6.68e-08
+
+heads compared 3  utterances 50  inside the 0.01 score margin 3 of 3  baseline A0 through this runner, protocol grade True
+written: <repo>/work/x2-products/a1a3-redo/score-check-A1.json/score-check-A1.json
+=== score-check-A1 exit 0 at 2026-11-19T16:14:06-03:00 ===
+
+######## Corrected at 22:17 on 6 December 2026 ########
+
+The run header of this log was partly in Portuguese and named a commit of the
+repository holding this module's development, which a reader of a published
+branch cannot fetch. The header now says the checker was the one of that date,
+in English.
+
+Nothing else is touched: the start time, the MemAvailable figure and
+everything the checker printed are exactly what the run produced.

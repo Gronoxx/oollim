@@ -1,0 +1,185 @@
+{
+ "by_block": {
+  "ipa": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 17
+  },
+  "phoneticxeus": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  },
+  "xeus": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  },
+  "xlsr": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  }
+ },
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "identical": true,
+ "machine_after": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 8.15869140625,
+  "memory_available_kb": 8555008,
+  "memory_available_without_us_gib": 13.512008666992188,
+  "memory_available_without_us_kb": 14168368,
+  "own_rss_gib": 5.3533172607421875,
+  "own_rss_kb": 5613360,
+  "swap_in_use_kb": 890556,
+  "swap_in_use_mib": 869.68359375
+ },
+ "machine_before": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 12.810447692871094,
+  "memory_available_kb": 13432728,
+  "memory_available_without_us_gib": 13.36996841430664,
+  "memory_available_without_us_kb": 14019428,
+  "own_rss_gib": 0.5595207214355469,
+  "own_rss_kb": 586700,
+  "swap_in_use_kb": 925660,
+  "swap_in_use_mib": 903.96484375
+ },
+ "note": "Identity only. Both paths ran on a shared machine, so neither time here is a measurement of either path, and the peak is not the peak of a pass: the release path ran first in the same process and left its own high-water mark behind.",
+ "one_bit_probe_detected": true,
+ "option": "A3",
+ "option_receipts": {
+  "per_call": {
+   "after": {
+    "plain": 0,
+    "quantized": 210
+   },
+   "already_converted": 4680,
+   "before": {
+    "plain": 210,
+    "quantized": 0
+   },
+   "engine": "fbgemm",
+   "engine_pinned_from": "x86",
+   "engines_supported": [
+    "qnnpack",
+    "onednn",
+    "x86",
+    "fbgemm"
+   ],
+   "first_names": [
+    "preencoder.linear_out",
+    "encoder.encoders.0.attn.linear_q",
+    "encoder.encoders.0.attn.linear_k",
+    "encoder.encoders.0.attn.linear_v",
+    "encoder.encoders.0.attn.linear_out"
+   ],
+   "layers_replaced": 11340,
+   "linear_layers_named": 11340,
+   "linear_layers_quantized": 11340,
+   "modules_converted": 60
+  },
+  "persistent": {
+   "after": {
+    "plain": 0,
+    "quantized": 210
+   },
+   "already_converted": 28012,
+   "before": {
+    "plain": 210,
+    "quantized": 0
+   },
+   "engine": "fbgemm",
+   "engine_pinned_from": "fbgemm",
+   "engines_supported": [
+    "qnnpack",
+    "onednn",
+    "x86",
+    "fbgemm"
+   ],
+   "first_names": [
+    "preencoder.linear_out",
+    "encoder.encoders.0.attn.linear_q",
+    "encoder.encoders.0.attn.linear_k",
+    "encoder.encoders.0.attn.linear_v",
+    "encoder.encoders.0.attn.linear_out"
+   ],
+   "layers_replaced": 567,
+   "linear_layers_named": 567,
+   "linear_layers_quantized": 567,
+   "modules_converted": 3
+  },
+  "verify_once_on_the_test_path": {
+   "bytes": 5879927608,
+   "calls": 983,
+   "enabled": true,
+   "misses": 50
+  }
+ },
+ "passes": true,
+ "persistent_record": {
+  "builds_avoided": 38,
+  "builds_done": 2,
+  "encoders_held": {},
+  "held_at_the_end": {
+   "encoders": 2,
+   "phonetic": 1
+  },
+  "phonetic_builds_avoided": 19,
+  "phonetic_builds_done": 1,
+  "weights_held_gib": 5.470000000000001
+ },
+ "problems": [],
+ "recording_ids": [
+  "000030012",
+  "000050003",
+  "001040022",
+  "001200146",
+  "009810029",
+  "010120008",
+  "011560192",
+  "013360001",
+  "015010004",
+  "021680007",
+  "022520226",
+  "024500006",
+  "029370015",
+  "030830001",
+  "050290126",
+  "054140003",
+  "080020001",
+  "081530002",
+  "096100011",
+  "096140002"
+ ],
+ "recordings": 20,
+ "recordings_that_differ": [],
+ "schema_version": "x2-persistent-identity-v1",
+ "seconds_for_both_paths": 722.0541237130001,
+ "timings_are_not_a_measurement": true,
+ "touched_per_build": {
+  "agree": true,
+  "build_calls": 60,
+  "builds_held": 3,
+  "field": "layers_replaced",
+  "per_call_per_build": 189.0,
+  "per_call_total": 11340,
+  "persistent_per_build": 189.0,
+  "persistent_total": 567
+ },
+ "verify_once_on_the_test_path": true,
+ "weights_gib": {
+  "phoneticxeus": 2.14,
+  "xeus": 2.15,
+  "xlsr": 1.18
+ },
+ "window_seconds": null
+}

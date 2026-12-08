@@ -1,0 +1,52 @@
+######## X2: A0 refitted again, A1 refitted, and the equivalence ########
+start 2026-12-04T10:42:25-03:00
+A0 runs again because refit.py was refactored and the extraction of the
+match_option_store was moved out of main. The equivalence of A1 rests on this reproduction.
+no time figure here is a cost measurement
+refit.py as it stands in this branch
+MemAvailable 18.92 GiB
+load: 1.34 2.64 3.43
+
+=== A0, the refit of the reproduction ===
+A0 accuracy  rho 0.6821  blocks xeus+phoneticxeus+ipa
+A0 fluency   rho 0.7728  blocks xeus+xlsr
+A0 prosody   rho 0.7658  blocks xeus+xlsr
+
+written: <repo>/work/x2-products/a1-equiv-2026-12-04/refit-A0/refit.json and <repo>/work/x2-products/a1-equiv-2026-12-04/refit-A0/refit_predictions.npz
+python exit status: 0
+
+=== the reproduction is bitwise, and the check shows that it can fail ===
+the two A0 stores hold the same 6 arrays and every one is bitwise equal: True
+the same comparison against the A2 store of the same run moves 0 of its 3 shared arrays, so it is a comparison that can fail
+  by_option                identical: False
+  a4_layers                identical: True
+  features_sha256          identical: True
+  seed                     identical: True
+  resamples                identical: True
+  training_utterances      identical: True
+  development_utterances   identical: True
+  margins                  identical: True
+check exit status: 0
+
+=== A1, refit over today's extraction store ===
+option store: 2500 recordings matched by id, blocks ['ipa', 'phoneticxeus', 'xeus', 'xlsr']
+A1 accuracy  rho 0.6821  blocks xeus+phoneticxeus+ipa
+A1 fluency   rho 0.7728  blocks xeus+xlsr
+A1 prosody   rho 0.7658  blocks xeus+xlsr
+
+written: <repo>/work/x2-products/a1-equiv-2026-12-04/refit-A1/refit.json and <repo>/work/x2-products/a1-equiv-2026-12-04/refit-A1/refit_predictions.npz
+python exit status: 0
+
+=== equivalence of A1 against A0 ===
+A1 scaled dot product attention at inference: equivalent, 0 cell(s) not equivalent
+written: <repo>/work/x2-products/a1-equiv-2026-12-04/equivalence-A1/equivalence.json
+python exit status: 0
+
+end 2026-12-04T10:44:20-03:00
+
+######## Corrected at 22:02 on 6 December 2026 ########
+
+The wrapper lines of this log, the ones a person typed around what the
+programs printed, were in Portuguese. A published branch is read by people who
+do not read it, so they are now in English. Nothing any program printed has
+been altered, and no figure, status or timestamp has changed.

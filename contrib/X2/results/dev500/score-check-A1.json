@@ -1,0 +1,169 @@
+{
+ "acceptance_rule": "a score change of at most 0.01 on the 0 to 10 scale and a Spearman change of at most 0.001 on the development utterances, with the heads unchanged",
+ "accepts_on": "scores, as the protocol does, not features",
+ "baseline": {
+  "environments": {
+   "baseline": {
+    "cuda_available": true,
+    "interop_threads": 4,
+    "memory_cap": "not set by this process",
+    "omp_num_threads": null,
+    "python": "3.11.15",
+    "threads": 4,
+    "torch": "2.11.0+cu130"
+   },
+   "option": {
+    "cuda_available": true,
+    "interop_threads": 4,
+    "memory_cap": "not set by this process",
+    "omp_num_threads": null,
+    "python": "3.11.15",
+    "threads": 4,
+    "torch": "2.11.0+cu130"
+   }
+  },
+  "environments_compared": true,
+  "kind": "A0 through this runner",
+  "path": "<repo>/work/x2-products/dev500/per-utterance-A0/features-A0.npz",
+  "protocol_grade": true
+ },
+ "block_judgement": {
+  "bounded_by_reach": true,
+  "problems": [],
+  "reach": "the scaled dot product path only"
+ },
+ "blocks": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus",
+  "ipa"
+ ],
+ "by_block": {
+  "ipa": {
+   "baseline_range": 9.531819456125595,
+   "difference_over_range": 8.004132439108457e-07,
+   "max_abs_difference": 7.62939453125e-06,
+   "touched_by_the_option": true,
+   "width": 17
+  },
+  "phoneticxeus": {
+   "baseline_range": 5.7652387619018555,
+   "difference_over_range": 4.885000573173401e-07,
+   "max_abs_difference": 2.816319465637207e-06,
+   "touched_by_the_option": true,
+   "width": 2048
+  },
+  "xeus": {
+   "baseline_range": 51.092559814453125,
+   "difference_over_range": 1.493249615786874e-07,
+   "max_abs_difference": 7.62939453125e-06,
+   "touched_by_the_option": true,
+   "width": 2048
+  },
+  "xlsr": {
+   "baseline_range": 330.85459899902344,
+   "difference_over_range": 0.0,
+   "max_abs_difference": 0.0,
+   "touched_by_the_option": false,
+   "width": 2048
+  }
+ },
+ "by_head": [
+  {
+   "blocks": [
+    "xeus",
+    "phoneticxeus",
+    "ipa"
+   ],
+   "checkpoint_sha256": "4d8e4985c059e9d5bc4cb656b28bed3ce3b5deb0a713d3982fedc16668a28c7f",
+   "construct": "accuracy",
+   "difference_over_spread": 2.43296234842265e-07,
+   "max_abs_difference": 1.5120290726144958e-06,
+   "mean_abs_difference": 1.537935837347959e-07,
+   "rule": "spearman",
+   "score_spread_of_the_release": 6.214765607017231,
+   "spearman_change": 0.0,
+   "spearman_inside_the_0_001_margin": true,
+   "spearman_of_the_option": 0.8163457095653589,
+   "spearman_of_the_release": 0.8163457095653589
+  },
+  {
+   "blocks": [
+    "xeus",
+    "xlsr"
+   ],
+   "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+   "construct": "fluency",
+   "difference_over_spread": 7.262331073588694e-08,
+   "max_abs_difference": 4.4180506186819457e-07,
+   "mean_abs_difference": 1.0144916416265915e-07,
+   "rule": "spearman",
+   "score_spread_of_the_release": 6.083515848994142,
+   "spearman_change": 0.0,
+   "spearman_inside_the_0_001_margin": true,
+   "spearman_of_the_option": 0.8864773468432806,
+   "spearman_of_the_release": 0.8864773468432806
+  },
+  {
+   "blocks": [
+    "xeus",
+    "xlsr"
+   ],
+   "checkpoint_sha256": "1986b9c694d47e13326b43f85d35fd20f4c62c94c79700426ae514f3314d65ee",
+   "construct": "prosody",
+   "difference_over_spread": 9.289902533743536e-08,
+   "max_abs_difference": 5.3795625643005e-07,
+   "mean_abs_difference": 1.0757336455302635e-07,
+   "rule": "spearman",
+   "score_spread_of_the_release": 5.790763191282596,
+   "spearman_change": 0.0,
+   "spearman_inside_the_0_001_margin": true,
+   "spearman_of_the_option": 0.8901339443641066,
+   "spearman_of_the_release": 0.8901339443641066
+  }
+ ],
+ "option": "A1",
+ "reach_of_the_option": "the scaled dot product path only",
+ "schema_version": "x2-score-check-v1",
+ "spearman_condition_measured": true,
+ "spearman_condition_note": "the second half of the acceptance is a Spearman change of at most 0.001 on the development utterances. It is measured here, on these rows, from the targets the manifest carries",
+ "split_verified": {
+  "baseline": {
+   "bitwise_equal": true,
+   "blocks": [
+    "xeus",
+    "xlsr",
+    "phoneticxeus",
+    "ipa"
+   ],
+   "checked": true,
+   "mismatched": {},
+   "what_this_rules_out": "a cut that reads one block where another begins, which would make every per-block figure a comparison of different columns"
+  },
+  "option": {
+   "bitwise_equal": true,
+   "blocks": [
+    "xeus",
+    "xlsr",
+    "phoneticxeus",
+    "ipa"
+   ],
+   "checked": true,
+   "mismatched": {},
+   "what_this_rules_out": "a cut that reads one block where another begins, which would make every per-block figure a comparison of different columns"
+  }
+ },
+ "targets": {
+  "file": "results/dev500-manifest.json",
+  "rows_in_the_file": 500,
+  "rows_matched": 500,
+  "rule_of_the_manifest": "dev[:]",
+  "target_order": [
+   "accuracy",
+   "fluency",
+   "prosody"
+  ],
+  "target_scale": "0..10"
+ },
+ "utterances": 500
+}

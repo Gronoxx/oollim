@@ -1,0 +1,49 @@
+{
+ "cases": {
+  "large": {
+   "after_free_mib": 19.1015625,
+   "after_trim_mib": 19.1875,
+   "allocated_mib": 403.2890625,
+   "base_mib": 19.09765625,
+   "case": "large",
+   "malloc_trim_said_released": 1,
+   "piece_bytes": 8388608,
+   "pieces": 48,
+   "returned_by_free_mib": 384.1875,
+   "returned_by_trim_mib": -0.0859375
+  },
+  "pinned": {
+   "after_free_mib": 394.7265625,
+   "after_trim_mib": 19.5078125,
+   "allocated_mib": 394.7265625,
+   "base_mib": 19.1796875,
+   "case": "pinned",
+   "malloc_trim_said_released": 1,
+   "piece_bytes": 65536,
+   "pieces": 6000,
+   "returned_by_free_mib": 0.0,
+   "returned_by_trim_mib": 375.21875
+  },
+  "small": {
+   "after_free_mib": 19.58984375,
+   "after_trim_mib": 19.4921875,
+   "allocated_mib": 394.6484375,
+   "base_mib": 19.1015625,
+   "case": "small",
+   "malloc_trim_said_released": 1,
+   "piece_bytes": 65536,
+   "pieces": 6000,
+   "returned_by_free_mib": 375.05859375,
+   "returned_by_trim_mib": 0.09765625
+  }
+ },
+ "control": {
+  "case": "pinned",
+  "floor": 0.5,
+  "passed": true,
+  "share_returned": 0.9991262741834824
+ },
+ "reading": "What this establishes, and only this: the call resolves, it runs, and the reading detects a return of hundreds of MiB when there is one. In the three synthetic patterns here glibc gives the memory back on free and the explicit call finds almost nothing, except where the automatic trim is pinned off.",
+ "schema_version": "x2-trim-control-v1",
+ "what_it_does_not_establish": "What the model does. These are bytearrays in a loop and the model is torch with a caching allocator and a different pattern, and the two need not behave alike. An earlier version of this file read the synthetic result as a prediction that the trim would find little inside the model. The measurement refuted it: in A0 at 15 s the trim returned 2.17 GiB at the xeus boundary and 4.80 GiB over one call, and the resident floor between phases fell from about 3.0 GiB to 0.83. The prediction was wrong and the control was not: a control says what an instrument can see, never what the subject will do."
+}

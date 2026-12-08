@@ -1,0 +1,5 @@
+=== w10 S2 banded_3ratio_accuracy_mae start 2026-11-18T21:09:37-03:00 ===
+S2 banded_3ratio_accuracy_mae: 2500 rows per side, written under <repo>/work/x2-products/a5-test-equivalence/w10-S2-banded_3ratio_accuracy_mae/stores
+A5 window 10 s, S2, banded_3ratio_accuracy_mae: equivalent, 0 cell(s) not equivalent
+written: <repo>/work/x2-products/a5-test-equivalence/w10-S2-banded_3ratio_accuracy_mae/equivalence.json
+=== w10 S2 banded_3ratio_accuracy_mae exit 0 at 2026-11-18T21:10:40-03:00 ===

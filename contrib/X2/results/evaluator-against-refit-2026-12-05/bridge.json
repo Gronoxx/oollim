@@ -1,0 +1,37 @@
+{
+ "bridgeable": false,
+ "by_construct": {
+  "accuracy": {
+   "evaluator_key": "S1|spearman|xeus+phoneticxeus+ipa|accuracy",
+   "identical": false,
+   "max_absolute_difference": 1.7038674354553223,
+   "mean_absolute_difference": 0.19657607736587523,
+   "pearson": 0.9705257858284355,
+   "times_the_margin": 170.38674354553223
+  },
+  "fluency": {
+   "evaluator_key": "S1|spearman|xeus+xlsr|fluency",
+   "identical": false,
+   "max_absolute_difference": 0.3884315490722656,
+   "mean_absolute_difference": 0.06891740531921386,
+   "pearson": 0.9970053100673594,
+   "times_the_margin": 38.84315490722656
+  },
+  "prosody": {
+   "evaluator_key": "S1|spearman|xeus+xlsr|prosody",
+   "identical": false,
+   "max_absolute_difference": 0.30552005767822266,
+   "mean_absolute_difference": 0.06532915630340576,
+   "pearson": 0.9970979557583343,
+   "times_the_margin": 30.552005767822266
+  }
+ },
+ "evaluator": "wt-x4/contrib/X4/results/predictions.npz",
+ "margin_points": 0.01,
+ "read_on": "2026-12-05",
+ "recordings": 2500,
+ "schema_version": "x2-bridge-v1",
+ "store": "x2-products/test-reading-2026-12-04/A0/refit_predictions.npz",
+ "what": "whether the evaluator predictions may be read into the refit step shape and tested by equivalence.py",
+ "worst_absolute_difference": 1.7038674354553223
+}

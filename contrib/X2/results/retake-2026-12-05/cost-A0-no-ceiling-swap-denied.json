@@ -1,0 +1,427 @@
+{
+ "applied": {
+  "changed": "nothing",
+  "option": "A0"
+ },
+ "arm": "the release with E1 applied",
+ "device": "cpu",
+ "durations_completed": 6,
+ "durations_missing": {
+  "durations": [],
+  "reason": null
+ },
+ "e1": {
+  "attention_forwards": 266,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_installed": true,
+ "environment": {
+  "card": "NVIDIA GeForce GTX 1660 SUPER",
+  "card_memory_total_mib": [
+   6144
+  ],
+  "cgroup_memory_max": "max",
+  "cgroup_memory_swap_max": "0",
+  "compute_capability": [
+   "7.5"
+  ],
+  "cpu": "Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz",
+  "cuda_available": true,
+  "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "memory_total_gib": 15.52,
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "swap_total_gib": 11.88,
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "host_block": "HOST.json",
+ "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+ "mechanism": "nothing is changed. It is the baseline every other option is measured against.",
+ "option": "A0",
+ "protocol_durations": [
+  15,
+  30,
+  45,
+  60,
+  90,
+  120
+ ],
+ "recordings_verified": {
+  "15": {
+   "frames": 749,
+   "path": "<repo>/work/E1/recordings/so-015s.wav",
+   "samples": 240000,
+   "sha256": "54ab6f43262c222509ba0db4f2baf8ce1a9e095d3a80f4af59ae88c220e4197f"
+  },
+  "30": {
+   "frames": 1499,
+   "path": "<repo>/work/E1/recordings/so-030s.wav",
+   "samples": 480000,
+   "sha256": "0fb05c3d0e0b5f90e5ee0e93d22151120be766505f718420a5b14a0c03fbd350"
+  },
+  "45": {
+   "frames": 2249,
+   "path": "<repo>/work/E1/recordings/so-045s.wav",
+   "samples": 720000,
+   "sha256": "bc1aa3279001c984eed96893cdd8d60782a6d26125e4aa2cd180ef3fc0a80938"
+  },
+  "60": {
+   "frames": 2999,
+   "path": "<repo>/work/E1/recordings/so-060s.wav",
+   "samples": 960000,
+   "sha256": "e471406ddac399a2b95962147474d48c1baebf5facaf29fa3cbe1ab2dc23854c"
+  },
+  "90": {
+   "frames": 4499,
+   "path": "<repo>/work/E1/recordings/so-090s.wav",
+   "samples": 1440000,
+   "sha256": "c850644a9829440d0931936767205d8dcedb0ce48d39edb369e1d7640a64178a"
+  },
+  "120": {
+   "frames": 5999,
+   "path": "<repo>/work/E1/recordings/so-120s.wav",
+   "samples": 1920000,
+   "sha256": "746eeb00581937643e50e7e2dd9f9532aa7fb815c763a2047c8057d120ed0141"
+  }
+ },
+ "replicate": "no-ceiling-swap-denied",
+ "runs": [
+  {
+   "audio_seconds": 15,
+   "label": "A0 at 15 s",
+   "machine_after": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 10.478187561035156,
+    "memory_available_kb": 10987176,
+    "memory_available_without_us_gib": 12.156147003173828,
+    "memory_available_without_us_kb": 12746644,
+    "own_rss_gib": 1.6779594421386719,
+    "own_rss_kb": 1759468,
+    "swap_in_use_kb": 2479452,
+    "swap_in_use_mib": 2421.33984375
+   },
+   "machine_before": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 10.555194854736328,
+    "memory_available_kb": 11067924,
+    "memory_available_without_us_gib": 12.17996597290039,
+    "memory_available_without_us_kb": 12771620,
+    "own_rss_gib": 1.6247711181640625,
+    "own_rss_kb": 1703696,
+    "swap_in_use_kb": 2553896,
+    "swap_in_use_mib": 2494.0390625,
+    "swap_out_pages_per_second": 0.0,
+    "swap_rate_sampled_over_seconds": 2.0
+   },
+   "peak_before_work_kb": 1703700,
+   "peak_resident_gib": 5.148601531982422,
+   "peak_resident_kb": 5398700,
+   "seconds": 32.816672119999566,
+   "seconds_per_minute_of_audio": 131.26668847999827,
+   "status": {
+    "phone": {
+     "ctc_alignable": true,
+     "greedy_tokens": 49,
+     "reference_complete": true,
+     "reference_tokens": 51,
+     "unknown_phones": []
+    },
+    "text": {
+     "complete": true,
+     "normalization": "cmudict-first-entry-text-v1",
+     "unknown_words": [],
+     "words": 15
+    }
+   },
+   "vector_sha256": "e95ce0a3d90b23e86d26e503c242195b487b15dba01e6dc41f302505f8c1bd32",
+   "vector_width": 6161
+  },
+  {
+   "audio_seconds": 30,
+   "label": "A0 at 30 s",
+   "machine_after": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.21109390258789,
+    "memory_available_kb": 9658532,
+    "memory_available_without_us_gib": 12.141170501708984,
+    "memory_available_without_us_kb": 12730940,
+    "own_rss_gib": 2.9300765991210938,
+    "own_rss_kb": 3072408,
+    "swap_in_use_kb": 2456324,
+    "swap_in_use_mib": 2398.75390625
+   },
+   "machine_before": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 10.478187561035156,
+    "memory_available_kb": 10987176,
+    "memory_available_without_us_gib": 12.156147003173828,
+    "memory_available_without_us_kb": 12746644,
+    "own_rss_gib": 1.6779594421386719,
+    "own_rss_kb": 1759468,
+    "swap_in_use_kb": 2479452,
+    "swap_in_use_mib": 2421.33984375,
+    "swap_out_pages_per_second": 0.0,
+    "swap_rate_sampled_over_seconds": 2.0
+   },
+   "peak_before_work_kb": 1759468,
+   "peak_resident_gib": 5.169269561767578,
+   "peak_resident_kb": 5420372,
+   "seconds": 45.546737750999455,
+   "seconds_per_minute_of_audio": 91.09347550199891,
+   "status": {
+    "phone": {
+     "ctc_alignable": true,
+     "greedy_tokens": 135,
+     "reference_complete": true,
+     "reference_tokens": 137,
+     "unknown_phones": []
+    },
+    "text": {
+     "complete": true,
+     "normalization": "cmudict-first-entry-text-v1",
+     "unknown_words": [],
+     "words": 41
+    }
+   },
+   "vector_sha256": "134c572e0644e6972eaab446053455a9a46262b91df7bbf0a7833e1486766394",
+   "vector_width": 6161
+  },
+  {
+   "audio_seconds": 45,
+   "label": "A0 at 45 s",
+   "machine_after": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.181941986083984,
+    "memory_available_kb": 9627964,
+    "memory_available_without_us_gib": 12.121891021728516,
+    "memory_available_without_us_kb": 12710724,
+    "own_rss_gib": 2.9399490356445312,
+    "own_rss_kb": 3082760,
+    "swap_in_use_kb": 2419732,
+    "swap_in_use_mib": 2363.01953125
+   },
+   "machine_before": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.21109390258789,
+    "memory_available_kb": 9658532,
+    "memory_available_without_us_gib": 12.140209197998047,
+    "memory_available_without_us_kb": 12729932,
+    "own_rss_gib": 2.9291152954101562,
+    "own_rss_kb": 3071400,
+    "swap_in_use_kb": 2456324,
+    "swap_in_use_mib": 2398.75390625,
+    "swap_out_pages_per_second": 0.0,
+    "swap_rate_sampled_over_seconds": 2.0
+   },
+   "peak_before_work_kb": 3071400,
+   "peak_resident_gib": 5.230869293212891,
+   "peak_resident_kb": 5484964,
+   "seconds": 60.00261042299826,
+   "seconds_per_minute_of_audio": 80.00348056399768,
+   "status": {
+    "phone": {
+     "ctc_alignable": true,
+     "greedy_tokens": 203,
+     "reference_complete": true,
+     "reference_tokens": 209,
+     "unknown_phones": []
+    },
+    "text": {
+     "complete": true,
+     "normalization": "cmudict-first-entry-text-v1",
+     "unknown_words": [],
+     "words": 61
+    }
+   },
+   "vector_sha256": "f700fb9a78561566f5274d66a95398c7febb18fbc742b8c6260dda18ea5cfd1c",
+   "vector_width": 6161
+  },
+  {
+   "audio_seconds": 60,
+   "label": "A0 at 60 s",
+   "machine_after": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.095954895019531,
+    "memory_available_kb": 9537800,
+    "memory_available_without_us_gib": 12.113121032714844,
+    "memory_available_without_us_kb": 12701528,
+    "own_rss_gib": 3.0171661376953125,
+    "own_rss_kb": 3163728,
+    "swap_in_use_kb": 2404408,
+    "swap_in_use_mib": 2348.0546875
+   },
+   "machine_before": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.181941986083984,
+    "memory_available_kb": 9627964,
+    "memory_available_without_us_gib": 12.121891021728516,
+    "memory_available_without_us_kb": 12710724,
+    "own_rss_gib": 2.9399490356445312,
+    "own_rss_kb": 3082760,
+    "swap_in_use_kb": 2419732,
+    "swap_in_use_mib": 2363.01953125,
+    "swap_out_pages_per_second": 0.0,
+    "swap_rate_sampled_over_seconds": 2.0
+   },
+   "peak_before_work_kb": 3082760,
+   "peak_resident_gib": 5.284828186035156,
+   "peak_resident_kb": 5541544,
+   "seconds": 76.18701211200096,
+   "seconds_per_minute_of_audio": 76.18701211200096,
+   "status": {
+    "phone": {
+     "ctc_alignable": true,
+     "greedy_tokens": 274,
+     "reference_complete": true,
+     "reference_tokens": 280,
+     "unknown_phones": []
+    },
+    "text": {
+     "complete": true,
+     "normalization": "cmudict-first-entry-text-v1",
+     "unknown_words": [],
+     "words": 81
+    }
+   },
+   "vector_sha256": "ed72ac43c0e1b367405973d1f9814b90cc31973758592b0e13a91ea69b5ad1f4",
+   "vector_width": 6161
+  },
+  {
+   "audio_seconds": 90,
+   "label": "A0 at 90 s",
+   "machine_after": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.116321563720703,
+    "memory_available_kb": 9559156,
+    "memory_available_without_us_gib": 12.273677825927734,
+    "memory_available_without_us_kb": 12869884,
+    "own_rss_gib": 3.1573562622070312,
+    "own_rss_kb": 3310728,
+    "swap_in_use_kb": 2585168,
+    "swap_in_use_mib": 2524.578125
+   },
+   "machine_before": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.095954895019531,
+    "memory_available_kb": 9537800,
+    "memory_available_without_us_gib": 12.113121032714844,
+    "memory_available_without_us_kb": 12701528,
+    "own_rss_gib": 3.0171661376953125,
+    "own_rss_kb": 3163728,
+    "swap_in_use_kb": 2404408,
+    "swap_in_use_mib": 2348.0546875,
+    "swap_out_pages_per_second": 0.0,
+    "swap_rate_sampled_over_seconds": 2.0
+   },
+   "peak_before_work_kb": 3163728,
+   "peak_resident_gib": 6.063690185546875,
+   "peak_resident_kb": 6358240,
+   "seconds": 119.0168977659996,
+   "seconds_per_minute_of_audio": 79.3445985106664,
+   "status": {
+    "phone": {
+     "ctc_alignable": true,
+     "greedy_tokens": 401,
+     "reference_complete": true,
+     "reference_tokens": 417,
+     "unknown_phones": []
+    },
+    "text": {
+     "complete": true,
+     "normalization": "cmudict-first-entry-text-v1",
+     "unknown_words": [],
+     "words": 119
+    }
+   },
+   "vector_sha256": "995c1ff42799d5e9634d0f6f8f5c28f9a3057bcae48682fb85c99b67884c0e8f",
+   "vector_width": 6161
+  },
+  {
+   "audio_seconds": 120,
+   "label": "A0 at 120 s",
+   "machine_after": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 8.825908660888672,
+    "memory_available_kb": 9254636,
+    "memory_available_without_us_gib": 12.295166015625,
+    "memory_available_without_us_kb": 12892416,
+    "own_rss_gib": 3.469257354736328,
+    "own_rss_kb": 3637780,
+    "swap_in_use_kb": 2652004,
+    "swap_in_use_mib": 2589.84765625
+   },
+   "machine_before": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.118057250976562,
+    "memory_available_kb": 9560976,
+    "memory_available_without_us_gib": 12.274452209472656,
+    "memory_available_without_us_kb": 12870696,
+    "own_rss_gib": 3.1563949584960938,
+    "own_rss_kb": 3309720,
+    "swap_in_use_kb": 2585152,
+    "swap_in_use_mib": 2524.5625,
+    "swap_out_pages_per_second": 0.0,
+    "swap_rate_sampled_over_seconds": 2.0
+   },
+   "peak_before_work_kb": 3309720,
+   "peak_resident_gib": 8.20859146118164,
+   "peak_resident_kb": 8607332,
+   "seconds": 174.39964120500008,
+   "seconds_per_minute_of_audio": 87.19982060250004,
+   "status": {
+    "phone": {
+     "ctc_alignable": true,
+     "greedy_tokens": 543,
+     "reference_complete": true,
+     "reference_tokens": 568,
+     "unknown_phones": []
+    },
+    "text": {
+     "complete": true,
+     "normalization": "cmudict-first-entry-text-v1",
+     "unknown_words": [],
+     "words": 161
+    }
+   },
+   "vector_sha256": "6a3c5259cd2c1b98fa5e14cc232f544c85622c544fa6d7000d9926bfd0d5d86f",
+   "vector_width": 6161
+  }
+ ],
+ "schema_version": "x2-cost-v1",
+ "scorer": {
+  "blocks": [
+   "xeus",
+   "xlsr",
+   "phoneticxeus",
+   "ipa"
+  ],
+  "build_is_outside_the_measured_work": true,
+  "build_seconds": 3.817648014999577,
+  "extractor": "<repo>/configs/extractor.json",
+  "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+  "model_load_is_inside_each_call": true,
+  "width": 6161
+ },
+ "title": "The release with E1 applied",
+ "trim_between_phases": false,
+ "warmup": {
+  "discarded": true,
+  "done": true,
+  "on_duration_s": 15,
+  "seconds": 58.51693719300238,
+  "why": "the weights are read from disk once per call, so without this the first measured duration carries the cost of filling the page cache"
+ },
+ "weights_footprint": {
+  "per_path": {
+   "<repo>/speech/resources/phoneticxeus": 2300577634,
+   "<repo>/speech/resources/xeus": 2306271220,
+   "<repo>/speech/resources/xlsr-300m": 1269744263
+  },
+  "total_bytes": 5876593117,
+  "total_gib": 5.47300383169204
+ }
+}

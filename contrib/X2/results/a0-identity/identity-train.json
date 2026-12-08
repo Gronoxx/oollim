@@ -1,0 +1,146 @@
+{
+ "note": "every 200th row of the train partition in store order, first ten, a rule fixed before any figure was read",
+ "rule": "train[::200][:10]",
+ "rows": [
+  {
+   "recording_id": "000050003",
+   "speaker_id": "0005",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0005/000050003.WAV",
+   "audio_sha256": "a3f378894f5d6604c89239038dc857bfe50ee590b14739fa397efee4405e00ba",
+   "reference_text": "MIKE LIKES THE WHITE ONE",
+   "targets": [
+    8,
+    6,
+    7
+   ],
+   "duration_s": 4.343
+  },
+  {
+   "recording_id": "001040022",
+   "speaker_id": "0104",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0104/001040022.WAV",
+   "audio_sha256": "4d6e254c26d0d79f9b27aaa318a3ecabc76dabece0b2710294440a607d287367",
+   "reference_text": "MANDY LIVES IN LAOS",
+   "targets": [
+    9,
+    8,
+    8
+   ],
+   "duration_s": 3.28
+  },
+  {
+   "recording_id": "010120008",
+   "speaker_id": "1012",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1012/010120008.WAV",
+   "audio_sha256": "288fcfce6678d9d997c68296fa65ccd04b5e976f6276f901c089b981cc310d28",
+   "reference_text": "IT'S SOMETHING TO WATCH FOR",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "duration_s": 3.22
+  },
+  {
+   "recording_id": "013360001",
+   "speaker_id": "1336",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1336/013360001.WAV",
+   "audio_sha256": "d8bd087ab396b9b9b3c34e8b6c0b2482659e13c8ee9a8970c489891010f6eeaf",
+   "reference_text": "OUR FUTURE IS NEVER TRAPPED IN THE HANDS OF FATE",
+   "targets": [
+    3,
+    8,
+    8
+   ],
+   "duration_s": 5.122
+  },
+  {
+   "recording_id": "021680007",
+   "speaker_id": "2168",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2168/021680007.WAV",
+   "audio_sha256": "3bb143b113e4b87e0ea552ea1c635dc150373fc292f17d2c3e522a449f1a36a5",
+   "reference_text": "I HAD HOPED TO DO BETTER",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "duration_s": 3.186
+  },
+  {
+   "recording_id": "024500006",
+   "speaker_id": "2450",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2450/024500006.WAV",
+   "audio_sha256": "58f4aa34bfa1db7a404f28c7d29a5bad844df03d60085aa1b96d1f2bc7366638",
+   "reference_text": "THREE AND FOUR ARE THE BEST",
+   "targets": [
+    9,
+    10,
+    9
+   ],
+   "duration_s": 2.712
+  },
+  {
+   "recording_id": "030830001",
+   "speaker_id": "3083",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER3083/030830001.WAV",
+   "audio_sha256": "c402241c9247c85c3f28de5c479a279d06408b3c1eef558f864908ec3ab08723",
+   "reference_text": "TELL ME WHAT YOU WANT ME TO DO",
+   "targets": [
+    8,
+    8,
+    7
+   ],
+   "duration_s": 3.16
+  },
+  {
+   "recording_id": "054140003",
+   "speaker_id": "5414",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER5414/054140003.WAV",
+   "audio_sha256": "0d3ef02436a1a7c5e911fd8bb6dfcbfaccd870595f441a04673aa68861759188",
+   "reference_text": "YOU SHALL GO WITH HIM",
+   "targets": [
+    8,
+    8,
+    8
+   ],
+   "duration_s": 2.408
+  },
+  {
+   "recording_id": "080020001",
+   "speaker_id": "8002",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER8002/080020001.WAV",
+   "audio_sha256": "752a0dac53eb0b8b830865c52b77ffdd80fd00a4e4ac802e45a583c967ee7d77",
+   "reference_text": "BUT THAT'S ANOTHER STORY ALTOGETHER",
+   "targets": [
+    5,
+    5,
+    5
+   ],
+   "duration_s": 10.517
+  },
+  {
+   "recording_id": "096140002",
+   "speaker_id": "9614",
+   "split": "train",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9614/096140002.WAV",
+   "audio_sha256": "e41af5aae070d32a7997004e2ee76298046a68564a0a50bb3920809a936e84e2",
+   "reference_text": "I NEVER THOUGHT YOU WOULD BE ONE FOR THE SUBURBS.",
+   "targets": [
+    3,
+    5,
+    5
+   ],
+   "duration_s": 5.622
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "by_block": {
+  "ipa": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 17
+  },
+  "phoneticxeus": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  },
+  "xeus": {
+   "max_abs_difference": 3.814697265625e-06,
+   "recordings_that_differ": 19,
+   "width": 2048
+  },
+  "xlsr": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  }
+ },
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "identical": false,
+ "machine_after": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 4.994789123535156,
+  "memory_available_kb": 5237416,
+  "memory_available_without_us_gib": 10.325389862060547,
+  "memory_available_without_us_kb": 10826956,
+  "own_rss_gib": 5.330600738525391,
+  "own_rss_kb": 5589540,
+  "swap_in_use_kb": 5276172,
+  "swap_in_use_mib": 5152.51171875
+ },
+ "machine_before": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 11.687183380126953,
+  "memory_available_kb": 12254900,
+  "memory_available_without_us_gib": 12.301246643066406,
+  "memory_available_without_us_kb": 12898792,
+  "own_rss_gib": 0.6140632629394531,
+  "own_rss_kb": 643892,
+  "swap_in_use_kb": 2064504,
+  "swap_in_use_mib": 2016.1171875
+ },
+ "note": "Identity only. Both paths ran on a shared machine, so neither time here is a measurement of either path, and the peak is not the peak of a pass: the release path ran first in the same process and left its own high-water mark behind.",
+ "one_bit_probe_detected": true,
+ "option": "A1",
+ "option_receipts": {
+  "per_call": {
+   "already_patched": 0,
+   "patched": 760,
+   "refused": 0
+  },
+  "persistent": {
+   "already_patched": 722,
+   "patched": 38,
+   "refused": 0
+  }
+ },
+ "passes": false,
+ "persistent_record": {
+  "builds_avoided": 38,
+  "builds_done": 2,
+  "encoders_held": {},
+  "held_at_the_end": {
+   "encoders": 2,
+   "phonetic": 1
+  },
+  "phonetic_builds_avoided": 19,
+  "phonetic_builds_done": 1,
+  "weights_held_gib": 5.470000000000001
+ },
+ "problems": [
+  "19 of 20 recordings differ between the release path and the persistent one: ['000050003', '001040022', '001200146', '009810029', '010120008']. Per block, the largest differences are {'xeus': 3.814697265625e-06, 'xlsr': 0.0, 'phoneticxeus': 0.0, 'ipa': 0.0}. No pass may use the persistent path until this is nil."
+ ],
+ "recording_ids": [
+  "000030012",
+  "000050003",
+  "001040022",
+  "001200146",
+  "009810029",
+  "010120008",
+  "011560192",
+  "013360001",
+  "015010004",
+  "021680007",
+  "022520226",
+  "024500006",
+  "029370015",
+  "030830001",
+  "050290126",
+  "054140003",
+  "080020001",
+  "081530002",
+  "096100011",
+  "096140002"
+ ],
+ "recordings": 20,
+ "recordings_that_differ": [
+  "000050003",
+  "001040022",
+  "001200146",
+  "009810029",
+  "010120008",
+  "011560192",
+  "013360001",
+  "015010004",
+  "021680007",
+  "022520226",
+  "024500006",
+  "029370015",
+  "030830001",
+  "050290126",
+  "054140003",
+  "080020001",
+  "081530002",
+  "096100011",
+  "096140002"
+ ],
+ "schema_version": "x2-persistent-identity-v1",
+ "seconds_for_both_paths": 730.8010525389982,
+ "timings_are_not_a_measurement": true,
+ "touched_per_build": {
+  "agree": true,
+  "build_calls": 60,
+  "builds_held": 3,
+  "field": "patched",
+  "per_call_per_build": 12.666666666666666,
+  "per_call_total": 760,
+  "persistent_per_build": 12.666666666666666,
+  "persistent_total": 38
+ },
+ "weights_gib": {
+  "phoneticxeus": 2.14,
+  "xeus": 2.15,
+  "xlsr": 1.18
+ },
+ "window_seconds": null
+}

@@ -1,0 +1,8 @@
+=== refit A0 start 2026-11-13T18:04:40-03:00 ===
+the baseline for the three A5 cells, by the same code and the same folds
+A0 accuracy  rho 0.6821  blocks xeus+phoneticxeus+ipa
+A0 fluency   rho 0.7728  blocks xeus+xlsr
+A0 prosody   rho 0.7658  blocks xeus+xlsr
+
+written: <scratch>/x2cost/refit-a0/refit.json and <scratch>/x2cost/refit-a0/refit_predictions.npz
+=== exit 0 at 2026-11-13T18:05:09-03:00 ===

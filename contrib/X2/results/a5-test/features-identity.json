@@ -1,0 +1,27 @@
+{
+ "schema_version": "x2-a5-test-features-identity-v1",
+ "measured_on": "2026-11-18",
+ "what": "how far the features of each window differ from the release on the official test partition, read through the loader of the test module itself",
+ "by_window": {
+  "20": {
+   "recordings_longer_than_the_window": 0,
+   "largest_absolute_difference_per_block": {
+    "xeus": 0.0,
+    "xlsr": 0.0,
+    "phoneticxeus": 0.0,
+    "ipa": 0.0
+   },
+   "identical_to_the_release": true
+  },
+  "10": {
+   "recordings_longer_than_the_window": 12,
+   "largest_absolute_difference_per_block": {
+    "xeus": 1.5048847198486328,
+    "xlsr": 35.01618957519531,
+    "phoneticxeus": 0.9057418256998062,
+    "ipa": 0.8361122131347658
+   },
+   "identical_to_the_release": false
+  }
+ }
+}

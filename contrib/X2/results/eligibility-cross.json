@@ -1,0 +1,226 @@
+{
+ "basis": "Eligibility against the 8 GB target: two readings of the unit, two provenances.\n\nTwo things the protocol leaves open decide this, and both are reported rather\nthan chosen, because the measurements already exist and a choice made now\nwould be a choice made after seeing them.\n\nThe unit. PROTOCOL.md line 15 fixes the target as scoring a 120 second\nrecording on CPU \"within 8 GB of memory\", and AMENDMENT-3 line 43 repeats it in\nthe eligibility rule. Neither says whether GB means 10^9 bytes or 2^30.\n\nThe provenance of the 120 second figure. The protocol run measures the six\ndurations inside one process, so its 120 s peak carries whatever the process\nheld from the five before it. A run that measures 120 s alone does not. The two\ndiffer by up to 0.425 GiB and unequally between options, which is two hundred\ntimes the margin that was in question for A1. The runner's own docstring gives\nthe argument for separating them: it puts each option in its own process\nbecause \"the peak of a process that already loaded another option is not the\npeak of this one\", and the same holds between durations.\n\nEach provenance is a real mode of use, and they are different modes.\n\n- One recording per process is what the application does.\n  `oollim_app/worker.py` line 1: \"One recording per subprocess; JSONL progress,\n  full diagnostic log, no retained decoded audio.\" Line 16 calls assess once\n  per process and returns. The target sentence speaks of scoring a recording,\n  which is that unit of work.\n- Several recordings in one process is what a batch extraction does.\n  `reproduce/extract.py` installs the hook at line 18 and loops over every\n  manifest row at line 26, in one process. That is the path our own corpus\n  passes take, and the target sentence does not mention it.\n\nDecidability. A margin smaller than the spread of the measurement it rests on\nis not a verdict. The spreads here are unequal: 0.075 GiB over four runs of A0,\n0.116 over three of A1 and 0.683 over three of A3. The classification below\ncalls a row clear when the margin exceeds twice the spread, marginal between\none and two, and not decidable below one. That factor of two is a convention\nthis file states, not something the protocol fixes.",
+ "cells": {
+  "8 GB as 10^9 bytes | one process per duration": {
+   "by_option": {
+    "A0": {
+     "best_gib": 7.656623840332031,
+     "margin_gib": -0.28079986572265625,
+     "n": 3,
+     "note": null,
+     "peaks_gib": [
+      7.6671295166015625,
+      7.731380462646484,
+      7.656623840332031
+     ],
+     "spread_gib": 0.07475662231445312,
+     "strength": "clear",
+     "verdict": "not eligible",
+     "worst_gib": 7.731380462646484
+    },
+    "A1": {
+     "best_gib": 7.456413269042969,
+     "margin_gib": -0.1220245361328125,
+     "n": 3,
+     "note": "the margin is 0.122 GiB against a spread of 0.116, a ratio of 1.05",
+     "peaks_gib": [
+      7.572605133056641,
+      7.456413269042969,
+      7.5583343505859375
+     ],
+     "spread_gib": 0.11619186401367188,
+     "strength": "marginal",
+     "verdict": "not eligible",
+     "worst_gib": 7.572605133056641
+    },
+    "A3": {
+     "best_gib": 8.093387603759766,
+     "margin_gib": -1.3253822326660156,
+     "n": 3,
+     "note": "the margin is 1.325 GiB against a spread of 0.683, a ratio of 1.94",
+     "peaks_gib": [
+      8.32180404663086,
+      8.093387603759766,
+      8.775962829589844
+     ],
+     "spread_gib": 0.6825752258300781,
+     "strength": "marginal",
+     "verdict": "not eligible",
+     "worst_gib": 8.775962829589844
+    }
+   },
+   "default_profile": "A0 stays the default, because no option is eligible",
+   "eligible": [],
+   "not_decidable": [],
+   "target_gib": 7.450580596923828
+  },
+  "8 GB as 10^9 bytes | the sixth duration of one process": {
+   "by_option": {
+    "A0": {
+     "best_gib": 7.722557067871094,
+     "margin_gib": -0.2719764709472656,
+     "n": 1,
+     "note": "one measurement gives no spread",
+     "peaks_gib": [
+      7.722557067871094
+     ],
+     "spread_gib": 0.0,
+     "strength": "not decidable",
+     "verdict": "not eligible",
+     "worst_gib": 7.722557067871094
+    },
+    "A1": {
+     "best_gib": 7.997718811035156,
+     "margin_gib": -0.5471382141113281,
+     "n": 1,
+     "note": "one measurement gives no spread",
+     "peaks_gib": [
+      7.997718811035156
+     ],
+     "spread_gib": 0.0,
+     "strength": "not decidable",
+     "verdict": "not eligible",
+     "worst_gib": 7.997718811035156
+    },
+    "A3": {
+     "best_gib": 8.504993438720703,
+     "margin_gib": -1.054412841796875,
+     "n": 1,
+     "note": "one measurement gives no spread",
+     "peaks_gib": [
+      8.504993438720703
+     ],
+     "spread_gib": 0.0,
+     "strength": "not decidable",
+     "verdict": "not eligible",
+     "worst_gib": 8.504993438720703
+    }
+   },
+   "default_profile": "A0 stays the default, because no option is eligible",
+   "default_profile_caveat": "['A0', 'A1', 'A3'] cannot be placed on either side of the target by these measurements, so this cell is incomplete rather than settled",
+   "eligible": [],
+   "not_decidable": [
+    "A0",
+    "A1",
+    "A3"
+   ],
+   "target_gib": 7.450580596923828
+  },
+  "8 GB as 8 GiB | one process per duration": {
+   "by_option": {
+    "A0": {
+     "best_gib": 7.656623840332031,
+     "margin_gib": 0.2686195373535156,
+     "n": 3,
+     "note": null,
+     "peaks_gib": [
+      7.6671295166015625,
+      7.731380462646484,
+      7.656623840332031
+     ],
+     "spread_gib": 0.07475662231445312,
+     "strength": "clear",
+     "verdict": "eligible",
+     "worst_gib": 7.731380462646484
+    },
+    "A1": {
+     "best_gib": 7.456413269042969,
+     "margin_gib": 0.4273948669433594,
+     "n": 3,
+     "note": null,
+     "peaks_gib": [
+      7.572605133056641,
+      7.456413269042969,
+      7.5583343505859375
+     ],
+     "spread_gib": 0.11619186401367188,
+     "strength": "clear",
+     "verdict": "eligible",
+     "worst_gib": 7.572605133056641
+    },
+    "A3": {
+     "best_gib": 8.093387603759766,
+     "margin_gib": -0.7759628295898438,
+     "n": 3,
+     "note": "the margin is 0.776 GiB against a spread of 0.683, a ratio of 1.14",
+     "peaks_gib": [
+      8.32180404663086,
+      8.093387603759766,
+      8.775962829589844
+     ],
+     "spread_gib": 0.6825752258300781,
+     "strength": "marginal",
+     "verdict": "not eligible",
+     "worst_gib": 8.775962829589844
+    }
+   },
+   "default_profile": "A1, the eligible option with the lowest peak at 120 s",
+   "eligible": [
+    "A0",
+    "A1"
+   ],
+   "not_decidable": [],
+   "target_gib": 8.0
+  },
+  "8 GB as 8 GiB | the sixth duration of one process": {
+   "by_option": {
+    "A0": {
+     "best_gib": 7.722557067871094,
+     "margin_gib": 0.27744293212890625,
+     "n": 1,
+     "note": "one measurement gives no spread",
+     "peaks_gib": [
+      7.722557067871094
+     ],
+     "spread_gib": 0.0,
+     "strength": "not decidable",
+     "verdict": "eligible",
+     "worst_gib": 7.722557067871094
+    },
+    "A1": {
+     "best_gib": 7.997718811035156,
+     "margin_gib": 0.00228118896484375,
+     "n": 1,
+     "note": "one measurement gives no spread",
+     "peaks_gib": [
+      7.997718811035156
+     ],
+     "spread_gib": 0.0,
+     "strength": "not decidable",
+     "verdict": "eligible",
+     "worst_gib": 7.997718811035156
+    },
+    "A3": {
+     "best_gib": 8.504993438720703,
+     "margin_gib": -0.5049934387207031,
+     "n": 1,
+     "note": "one measurement gives no spread",
+     "peaks_gib": [
+      8.504993438720703
+     ],
+     "spread_gib": 0.0,
+     "strength": "not decidable",
+     "verdict": "not eligible",
+     "worst_gib": 8.504993438720703
+    }
+   },
+   "default_profile": "A0, the eligible option with the lowest peak at 120 s",
+   "default_profile_caveat": "['A0', 'A1', 'A3'] cannot be placed on either side of the target by these measurements, so this cell is incomplete rather than settled",
+   "eligible": [
+    "A0",
+    "A1"
+   ],
+   "not_decidable": [
+    "A0",
+    "A1",
+    "A3"
+   ],
+   "target_gib": 8.0
+  }
+ },
+ "decidability_convention": "clear above twice the spread, marginal between one and two, not decidable below one. Stated here, not fixed by the protocol.",
+ "nothing_chosen_here": "both questions go to the people who wrote the target",
+ "provenance_undefined_by_the_protocol": true,
+ "schema_version": "x2-eligibility-cross-v1",
+ "unit_undefined_by_the_protocol": true
+}

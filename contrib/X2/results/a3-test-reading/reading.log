@@ -1,0 +1,131 @@
+=== A3 test reading start 2026-12-05T15:38:06-03:00, MemAvailable 10.57 GiB ===
+=== matched to the A0 baseline: systems S1,S2,S3,S4, resamples 2000, seed 42, threads 6, s4 epochs 300 ===
+=== the machine is shared with another job on this machine. No figure here is a timing figure ===
+=== ceiling 8 GiB with no swap, both halves, though nothing here is a cost figure ===
+adapter <repo>/contrib/X2/x4_cache_adapter.py sha256 3bb0bab87381543c82218b70f6effaebe10199124bb014e94fdbe368bfc82395
+evaluator <repo>/work/wt-x4/contrib/X4/evaluate.py sha256 880cc11e15544b0cf4818001fceaba2988cc347f55020b56f8ba945e8205689f
+--- adapting the A3 train store ---
+2500 rows, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], reordered by identifier: False
+written: <repo>/work/x2-products/a3-train-2026-12-05/adapted/manifest.json
+manifest <repo>/work/x2-products/a3-train-2026-12-05/adapted/manifest.json sha256 7a39b47137dcbecfbc4424d5c11b1002c93cb9ede8fbd4873e1103df239653f1
+manifest <repo>/work/x2-products/a3-test-2026-12-05/adapted/manifest.json sha256 ea995b681501f4bff40dc6a0fac12bdf349a829d5a9d5e7a6bf0e11e42a97090
+extractor_sha256   same  train c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee  test c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee
+wrapper_sha256     same  train ea87226c6fe1dcbac6d7935545f8f086d9b1033f50f9ff0f6df37a3906da6fed  test ea87226c6fe1dcbac6d7935545f8f086d9b1033f50f9ff0f6df37a3906da6fed
+the manifests differ by design, train 25062d3e2f2f68521fe7fbb81a71553cae43f22bb17310d3ec80c1689ed171e9 against test 300b5ec88fd362b27035c084d7517001c5aa109430d1c8252922afed1412995b
+--- the reading ---
+Running as unit: run-p1185843-i1185844.scope; invocation ID: 66b6ecc67755463eb389243a139affcd
+S1|spearman|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7162  mae 0.788
+S1|spearman|xeus+xlsr|fluency  T-all pearson 0.7828  mae 0.636
+S1|spearman|xeus+xlsr|prosody  T-all pearson 0.7825  mae 0.647
+S1|damae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7162  mae 0.788
+S1|damae|xeus+xlsr|fluency  T-all pearson 0.7827  mae 0.657
+S1|damae|xeus+xlsr|prosody  T-all pearson 0.7809  mae 0.673
+S1|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7216  mae 0.782
+S1|historical_grid_damae|xeus+xlsr|fluency  T-all pearson 0.7873  mae 0.632
+S1|historical_grid_damae|xeus+xlsr|prosody  T-all pearson 0.7853  mae 0.650
+S1|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7216  mae 0.782
+S1|banded_3ratio_spearman|xeus+xlsr|fluency  T-all pearson 0.7882  mae 0.623
+S1|banded_3ratio_spearman|xeus+xlsr|prosody  T-all pearson 0.7868  mae 0.640
+S1|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7216  mae 0.782
+S1|banded_3ratio_accuracy_mae|xeus+xlsr|fluency  T-all pearson 0.7884  mae 0.624
+S1|banded_3ratio_accuracy_mae|xeus+xlsr|prosody  T-all pearson 0.7867  mae 0.642
+S2|spearman|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7164  mae 0.786
+S2|spearman|xeus+xlsr|fluency  T-all pearson 0.7898  mae 0.611
+S2|spearman|xeus+xlsr|prosody  T-all pearson 0.7852  mae 0.631
+S2|damae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7164  mae 0.786
+S2|damae|xeus+xlsr|fluency  T-all pearson 0.7872  mae 0.619
+S2|damae|xeus+xlsr|prosody  T-all pearson 0.7844  mae 0.631
+S2|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7231  mae 0.781
+S2|historical_grid_damae|xeus+xlsr|fluency  T-all pearson 0.7925  mae 0.608
+S2|historical_grid_damae|xeus+xlsr|prosody  T-all pearson 0.7884  mae 0.623
+S2|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7231  mae 0.781
+S2|banded_3ratio_spearman|xeus+xlsr|fluency  T-all pearson 0.7941  mae 0.605
+S2|banded_3ratio_spearman|xeus+xlsr|prosody  T-all pearson 0.7893  mae 0.622
+S2|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7231  mae 0.781
+S2|banded_3ratio_accuracy_mae|xeus+xlsr|fluency  T-all pearson 0.7940  mae 0.605
+S2|banded_3ratio_accuracy_mae|xeus+xlsr|prosody  T-all pearson 0.7894  mae 0.622
+S3|development-selected|xeus|accuracy  T-all pearson 0.6826  mae 0.809
+S3|development-selected|xeus|fluency  T-all pearson 0.7686  mae 0.637
+S3|development-selected|xeus|prosody  T-all pearson 0.7730  mae 0.646
+S3|development-selected|xlsr|accuracy  T-all pearson 0.6799  mae 0.828
+S3|development-selected|xlsr|fluency  T-all pearson 0.7782  mae 0.651
+S3|development-selected|xlsr|prosody  T-all pearson 0.7741  mae 0.667
+S3|development-selected|phoneticxeus|accuracy  T-all pearson 0.6470  mae 0.856
+S3|development-selected|phoneticxeus|fluency  T-all pearson 0.7516  mae 0.651
+S3|development-selected|phoneticxeus|prosody  T-all pearson 0.7477  mae 0.660
+S3|development-selected|ipa|accuracy  T-all pearson 0.5770  mae 0.927
+S3|development-selected|ipa|fluency  T-all pearson 0.6134  mae 0.843
+S3|development-selected|ipa|prosody  T-all pearson 0.6105  mae 0.833
+S3|development-selected|xeus+xlsr|accuracy  T-all pearson 0.7018  mae 0.794
+S3|development-selected|xeus+xlsr|fluency  T-all pearson 0.7843  mae 0.623
+S3|development-selected|xeus+xlsr|prosody  T-all pearson 0.7846  mae 0.635
+S3|development-selected|xeus+phoneticxeus|accuracy  T-all pearson 0.6807  mae 0.810
+S3|development-selected|xeus+phoneticxeus|fluency  T-all pearson 0.7746  mae 0.627
+S3|development-selected|xeus+phoneticxeus|prosody  T-all pearson 0.7694  mae 0.641
+S3|development-selected|xeus+ipa|accuracy  T-all pearson 0.7101  mae 0.795
+S3|development-selected|xeus+ipa|fluency  T-all pearson 0.7873  mae 0.621
+S3|development-selected|xeus+ipa|prosody  T-all pearson 0.7775  mae 0.638
+S3|development-selected|xlsr+phoneticxeus|accuracy  T-all pearson 0.6701  mae 0.832
+S3|development-selected|xlsr+phoneticxeus|fluency  T-all pearson 0.7834  mae 0.627
+S3|development-selected|xlsr+phoneticxeus|prosody  T-all pearson 0.7827  mae 0.635
+S3|development-selected|xlsr+ipa|accuracy  T-all pearson 0.7099  mae 0.807
+S3|development-selected|xlsr+ipa|fluency  T-all pearson 0.7904  mae 0.636
+S3|development-selected|xlsr+ipa|prosody  T-all pearson 0.7818  mae 0.645
+S3|development-selected|phoneticxeus+ipa|accuracy  T-all pearson 0.6963  mae 0.813
+S3|development-selected|phoneticxeus+ipa|fluency  T-all pearson 0.7753  mae 0.637
+S3|development-selected|phoneticxeus+ipa|prosody  T-all pearson 0.7652  mae 0.648
+S3|development-selected|xeus+xlsr+phoneticxeus|accuracy  T-all pearson 0.6977  mae 0.798
+S3|development-selected|xeus+xlsr+phoneticxeus|fluency  T-all pearson 0.7857  mae 0.618
+S3|development-selected|xeus+xlsr+phoneticxeus|prosody  T-all pearson 0.7840  mae 0.628
+S3|development-selected|xeus+xlsr+ipa|accuracy  T-all pearson 0.7227  mae 0.785
+S3|development-selected|xeus+xlsr+ipa|fluency  T-all pearson 0.7939  mae 0.620
+S3|development-selected|xeus+xlsr+ipa|prosody  T-all pearson 0.7867  mae 0.632
+S3|development-selected|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7175  mae 0.784
+S3|development-selected|xeus+phoneticxeus+ipa|fluency  T-all pearson 0.7925  mae 0.613
+S3|development-selected|xeus+phoneticxeus+ipa|prosody  T-all pearson 0.7827  mae 0.631
+S3|development-selected|xlsr+phoneticxeus+ipa|accuracy  T-all pearson 0.7119  mae 0.799
+S3|development-selected|xlsr+phoneticxeus+ipa|fluency  T-all pearson 0.7985  mae 0.619
+S3|development-selected|xlsr+phoneticxeus+ipa|prosody  T-all pearson 0.7932  mae 0.627
+S3|development-selected|xeus+xlsr+phoneticxeus+ipa|accuracy  T-all pearson 0.7297  mae 0.773
+S3|development-selected|xeus+xlsr+phoneticxeus+ipa|fluency  T-all pearson 0.8017  mae 0.606
+S3|development-selected|xeus+xlsr+phoneticxeus+ipa|prosody  T-all pearson 0.7954  mae 0.619
+S4|seed-0|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.6929  mae 0.822
+S4|seed-0|xeus+phoneticxeus+ipa|fluency  T-all pearson 0.7654  mae 0.660
+S4|seed-0|xeus+phoneticxeus+ipa|prosody  T-all pearson 0.7693  mae 0.663
+S4|seed-1|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7077  mae 0.804
+S4|seed-1|xeus+phoneticxeus+ipa|fluency  T-all pearson 0.7751  mae 0.650
+S4|seed-1|xeus+phoneticxeus+ipa|prosody  T-all pearson 0.7671  mae 0.679
+S4|seed-2|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.6901  mae 0.814
+S4|seed-2|xeus+phoneticxeus+ipa|fluency  T-all pearson 0.7370  mae 0.681
+S4|seed-2|xeus+phoneticxeus+ipa|prosody  T-all pearson 0.7537  mae 0.679
+S4|seed-3|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.6965  mae 0.833
+S4|seed-3|xeus+phoneticxeus+ipa|fluency  T-all pearson 0.7775  mae 0.650
+S4|seed-3|xeus+phoneticxeus+ipa|prosody  T-all pearson 0.7700  mae 0.671
+S4|seed-4|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7024  mae 0.804
+S4|seed-4|xeus+phoneticxeus+ipa|fluency  T-all pearson 0.7763  mae 0.650
+S4|seed-4|xeus+phoneticxeus+ipa|prosody  T-all pearson 0.7813  mae 0.645
+S4|seed-0|xeus+xlsr|accuracy  T-all pearson 0.6858  mae 0.824
+S4|seed-0|xeus+xlsr|fluency  T-all pearson 0.7659  mae 0.642
+S4|seed-0|xeus+xlsr|prosody  T-all pearson 0.7672  mae 0.652
+S4|seed-1|xeus+xlsr|accuracy  T-all pearson 0.6894  mae 0.823
+S4|seed-1|xeus+xlsr|fluency  T-all pearson 0.7682  mae 0.652
+S4|seed-1|xeus+xlsr|prosody  T-all pearson 0.7692  mae 0.663
+S4|seed-2|xeus+xlsr|accuracy  T-all pearson 0.6917  mae 0.806
+S4|seed-2|xeus+xlsr|fluency  T-all pearson 0.7713  mae 0.653
+S4|seed-2|xeus+xlsr|prosody  T-all pearson 0.7772  mae 0.658
+S4|seed-3|xeus+xlsr|accuracy  T-all pearson 0.6845  mae 0.826
+S4|seed-3|xeus+xlsr|fluency  T-all pearson 0.7669  mae 0.646
+S4|seed-3|xeus+xlsr|prosody  T-all pearson 0.7716  mae 0.644
+S4|seed-4|xeus+xlsr|accuracy  T-all pearson 0.6849  mae 0.831
+S4|seed-4|xeus+xlsr|fluency  T-all pearson 0.7646  mae 0.657
+S4|seed-4|xeus+xlsr|prosody  T-all pearson 0.7562  mae 0.672
+{"systems": ["S1", "S2", "S3", "S4"], "coverage": {"T-all": 2500, "T-cov": 2483}, "seconds": 823.4, "records": 105, "table_lines": 358}
+resamples                same  A1 2000  A3 2000
+seed                     same  A1 42  A3 42
+smoke_test               same  A1 False  A3 False
+code_sha256              DIFFERS  A1 61f9e9c382681d5d4980d81887626bc8810e68628b1beb4225c4904cc1ec3b28  A3 880cc11e15544b0cf4818001fceaba2988cc347f55020b56f8ba945e8205689f
+ridge_code_sha256        same  A1 071ce2bd21b49a83f8fdb009d658a5450aaf37a9f474f8df639051d92a1807fd  A3 071ce2bd21b49a83f8fdb009d658a5450aaf37a9f474f8df639051d92a1807fd
+fusion_code_sha256       same  A1 df6abf011b72b17db36c7c12567915d013135207c85c8aa0d81077fc28465905  A3 df6abf011b72b17db36c7c12567915d013135207c85c8aa0d81077fc28465905
+test_manifest_sha256     DIFFERS  A1 5175b0f626a865260257c850bafd61b6f49a158bbd60d57585d3741a846e7fd1  A3 ea995b681501f4bff40dc6a0fac12bdf349a829d5a9d5e7a6bf0e11e42a97090
+the train manifests differ by design, since each option fits on its own store: A1 48b965f23632ec6326c0ec5682a7b4592d0de18a3a824f2c030da98f739584f5 against A3 7a39b47137dcbecfbc4424d5c11b1002c93cb9ede8fbd4873e1103df239653f1
+=== A3 test reading exit 0 at 2026-12-05T15:51:52-03:00, MemAvailable 10.84 GiB ===

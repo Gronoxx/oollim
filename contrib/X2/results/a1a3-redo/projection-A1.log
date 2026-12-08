@@ -1,0 +1,12 @@
+sample: 50 utterances over 25 speakers, mean 4.66 s against the development mean of 4.74 s, -1.65%
+  test         2500 utterances,   161.48 minutes
+  train        2000 utterances,   133.04 minutes
+  validation    500 utterances,    39.53 minutes
+
+A1: measured 9.367951369660013 s per utterance over 50 utterances
+  derived fit: 7.37 s per utterance plus 0.43 s per second of audio, largest residual 267.9% of the mean
+  derived pass over test          6.27 hours,   5.80 without the first utterance
+  derived pass over train         5.04 hours,   4.68 without the first utterance
+  derived pass over validation    1.31 hours,   1.24 without the first utterance
+
+written: <repo>/work/x2-products/projection-A1.json

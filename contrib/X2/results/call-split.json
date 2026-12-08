@@ -1,0 +1,79 @@
+{
+ "by_step": {
+  "build_encoder": {
+   "calls": 10,
+   "seconds_exclusive": 14.795922268999675,
+   "share_of_the_call": 0.12202337372866286
+  },
+  "build_phoneticxeus": {
+   "calls": 5,
+   "seconds_exclusive": 12.381956633003028,
+   "share_of_the_call": 0.1021151702646227
+  },
+  "load_dictionary": {
+   "calls": 5,
+   "seconds_exclusive": 1.4176667249994352,
+   "share_of_the_call": 0.011691631887641095
+  },
+  "masked_pool": {
+   "calls": 15,
+   "seconds_exclusive": 0.006630973001847451,
+   "share_of_the_call": 5.468626301750698e-05
+  },
+  "read_audio": {
+   "calls": 5,
+   "seconds_exclusive": 0.0023514320000685984,
+   "share_of_the_call": 1.9392482639833884e-05
+  },
+  "sha256": {
+   "calls": 450,
+   "seconds_exclusive": 80.7307890829843,
+   "share_of_the_call": 0.6657944715161619
+  },
+  "text_to_phones": {
+   "calls": 5,
+   "seconds_exclusive": 0.0003564279995771358,
+   "share_of_the_call": 2.9394955048449964e-06
+  }
+ },
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "machine": {
+  "foreign_processes_above_1_gib": [
+   {
+    "command": "another process, command withheld",
+    "pid": 105494,
+    "rss_gib": 1.1005172729492188,
+    "rss_kb": 1153976
+   }
+  ],
+  "memory_available_gib": 9.203941345214844,
+  "memory_available_kb": 9651032,
+  "memory_available_without_us_gib": 12.329143524169922,
+  "memory_available_without_us_kb": 12928044,
+  "own_rss_gib": 3.125202178955078,
+  "own_rss_kb": 3277012,
+  "swap_in_use_kb": 1436156,
+  "swap_in_use_mib": 1402.49609375
+ },
+ "note": "the ratio is the figure this is for. The absolute times share the machine with other work and are not a measurement.",
+ "recordings": 5,
+ "schema_version": "x2-call-split-v1",
+ "seconds_in_the_calls": 121.25482042400017,
+ "seconds_per_call": 24.250964084800035,
+ "the_rest": {
+  "seconds": 11.919146881012239,
+  "share_of_the_call": 0.09829833436174931,
+  "what_it_is": "the forwards and the pooling, which is everything not named above"
+ },
+ "threads": 4,
+ "times_are_exclusive": "each step excludes the time of the wrapped steps it calls, so the shares partition the call instead of overlapping",
+ "timings_are_not_a_measurement": true
+}

@@ -1,0 +1,167 @@
+######## X2 A1, pass over the official training split, persistent path ########
+start 2026-12-04T08:11:00-03:00
+MemAvailable 18.03 GiB
+load: 4.32 7.15 7.99
+the machine is shared, so this pass runs with --not-a-measurement and no time of it is a cost measurement
+the machine guard is bypassed: the A1 equivalence pass of amendment 3, whose product is wanted and whose timing is not, on a machine shared with another project
+the timings of this pass are not a measurement and are marked as such
+the three encoders are held across calls, re-checked against train-features as the pass runs
+scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161
+checking xlsr against train-features every 200 recordings
+<repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 422/422 [00:00<00:00, 26804.72it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/work/../speech/resources/xlsr-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+project_q.weight             | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+25/2500  4.87 s per utterance  instances touched 38
+50/2500  3.98 s per utterance  instances touched 38
+75/2500  3.57 s per utterance  instances touched 38
+100/2500  3.42 s per utterance  instances touched 38
+######## X2 A1, pass over the official training split, persistent path ########
+start 2026-12-04T08:19:39-03:00
+second attempt. The first was launched into a pipe that closed after 30 lines and took the pass with it at 151 recordings, which the cache keeps, so this one resumes from there
+MemAvailable 18.38 GiB
+load: 2.52 4.12 6.07
+the machine is shared, so this pass runs with --not-a-measurement and no time of it is a cost measurement
+the machine guard is bypassed: the A1 equivalence pass of amendment 3, whose product is wanted and whose timing is not, on a machine shared with another project
+the timings of this pass are not a measurement and are marked as such
+the three encoders are held across calls, re-checked against train-features as the pass runs
+scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161
+150 of 2500 already in the cache, 2350 to do
+checking xlsr against train-features every 200 recordings
+<repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 422/422 [00:00<00:00, 28568.60it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/work/../speech/resources/xlsr-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+project_hid.weight           | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+175/2500  0.71 s per utterance  instances touched 38
+200/2500  1.75 s per utterance  instances touched 38
+225/2500  2.72 s per utterance  instances touched 38
+250/2500  2.94 s per utterance  instances touched 38
+275/2500  2.96 s per utterance  instances touched 38
+300/2500  2.95 s per utterance  instances touched 38
+325/2500  3.01 s per utterance  instances touched 38
+350/2500  3.01 s per utterance  instances touched 38
+375/2500  3.02 s per utterance  instances touched 38
+400/2500  3.03 s per utterance  instances touched 38
+425/2500  3.06 s per utterance  instances touched 38
+450/2500  3.06 s per utterance  instances touched 38
+475/2500  3.06 s per utterance  instances touched 38
+500/2500  3.05 s per utterance  instances touched 38
+525/2500  3.04 s per utterance  instances touched 38
+550/2500  3.03 s per utterance  instances touched 38
+575/2500  3.02 s per utterance  instances touched 38
+600/2500  3.03 s per utterance  instances touched 38
+625/2500  3.04 s per utterance  instances touched 38
+650/2500  3.05 s per utterance  instances touched 38
+675/2500  3.06 s per utterance  instances touched 38
+700/2500  3.05 s per utterance  instances touched 38
+725/2500  3.05 s per utterance  instances touched 38
+750/2500  3.05 s per utterance  instances touched 38
+775/2500  3.05 s per utterance  instances touched 38
+800/2500  3.05 s per utterance  instances touched 38
+825/2500  3.05 s per utterance  instances touched 38
+850/2500  3.06 s per utterance  instances touched 38
+875/2500  3.07 s per utterance  instances touched 38
+900/2500  3.06 s per utterance  instances touched 38
+925/2500  3.06 s per utterance  instances touched 38
+950/2500  3.05 s per utterance  instances touched 38
+975/2500  3.05 s per utterance  instances touched 38
+1000/2500  3.05 s per utterance  instances touched 38
+1025/2500  3.04 s per utterance  instances touched 38
+1050/2500  3.04 s per utterance  instances touched 38
+1075/2500  3.04 s per utterance  instances touched 38
+1100/2500  3.03 s per utterance  instances touched 38
+1125/2500  3.03 s per utterance  instances touched 38
+1150/2500  3.02 s per utterance  instances touched 38
+1175/2500  3.02 s per utterance  instances touched 38
+1200/2500  3.02 s per utterance  instances touched 38
+1225/2500  3.02 s per utterance  instances touched 38
+1250/2500  3.02 s per utterance  instances touched 38
+1275/2500  3.02 s per utterance  instances touched 38
+1300/2500  3.02 s per utterance  instances touched 38
+1325/2500  3.01 s per utterance  instances touched 38
+1350/2500  3.00 s per utterance  instances touched 38
+1375/2500  3.00 s per utterance  instances touched 38
+1400/2500  2.99 s per utterance  instances touched 38
+1425/2500  2.99 s per utterance  instances touched 38
+1450/2500  2.99 s per utterance  instances touched 38
+1475/2500  2.99 s per utterance  instances touched 38
+1500/2500  2.98 s per utterance  instances touched 38
+1525/2500  2.98 s per utterance  instances touched 38
+1550/2500  2.98 s per utterance  instances touched 38
+1575/2500  2.97 s per utterance  instances touched 38
+1600/2500  2.98 s per utterance  instances touched 38
+1625/2500  2.98 s per utterance  instances touched 38
+1650/2500  2.98 s per utterance  instances touched 38
+1675/2500  2.97 s per utterance  instances touched 38
+1700/2500  2.97 s per utterance  instances touched 38
+1725/2500  2.97 s per utterance  instances touched 38
+1750/2500  2.96 s per utterance  instances touched 38
+1775/2500  2.96 s per utterance  instances touched 38
+1800/2500  2.96 s per utterance  instances touched 38
+1825/2500  2.96 s per utterance  instances touched 38
+1850/2500  2.96 s per utterance  instances touched 38
+1875/2500  2.96 s per utterance  instances touched 38
+1900/2500  2.96 s per utterance  instances touched 38
+1925/2500  2.98 s per utterance  instances touched 38
+1950/2500  3.04 s per utterance  instances touched 38
+1975/2500  3.06 s per utterance  instances touched 38
+2000/2500  3.07 s per utterance  instances touched 38
+2025/2500  3.07 s per utterance  instances touched 38
+2050/2500  3.07 s per utterance  instances touched 38
+2075/2500  3.07 s per utterance  instances touched 38
+2100/2500  3.09 s per utterance  instances touched 38
+2125/2500  3.10 s per utterance  instances touched 38
+2150/2500  3.12 s per utterance  instances touched 38
+2175/2500  3.16 s per utterance  instances touched 38
+2200/2500  3.17 s per utterance  instances touched 38
+2225/2500  3.18 s per utterance  instances touched 38
+2250/2500  3.21 s per utterance  instances touched 38
+2275/2500  3.24 s per utterance  instances touched 38
+2300/2500  3.26 s per utterance  instances touched 38
+2325/2500  3.27 s per utterance  instances touched 38
+2350/2500  3.28 s per utterance  instances touched 38
+2375/2500  3.29 s per utterance  instances touched 38
+2400/2500  3.31 s per utterance  instances touched 38
+2425/2500  3.31 s per utterance  instances touched 38
+2450/2500  3.33 s per utterance  instances touched 38
+2475/2500  3.34 s per utterance  instances touched 38
+2500/2500  3.35 s per utterance  instances touched 38
+
+written: <repo>/work/x2-products/a1-train-2026-12-04/features-A1.npz
+python exited with 0
+end 2026-12-04T10:39:44-03:00
+
+######## Corrected at 22:02 on 6 December 2026 ########
+
+The wrapper lines of this log, the ones a person typed around what the
+programs printed, were in Portuguese. A published branch is read by people who
+do not read it, so they are now in English. Nothing any program printed has
+been altered, and no figure, status or timestamp has changed.

@@ -1,0 +1,183 @@
+{
+ "applied": {
+  "changed": "nothing",
+  "option": "A0"
+ },
+ "arm": "the release with E1 applied",
+ "device": "cpu",
+ "durations_completed": 1,
+ "durations_missing": {
+  "durations": [
+   15,
+   45,
+   60,
+   90,
+   120
+  ],
+  "reason": "this run measures one duration on purpose and is not a ladder. It replaces the 30 s duration of cost-A0-no-ceiling-swap-denied.json, which contained the instant 03:00:00 when the other job on this machine wakes to check a remote pod. The five other durations of that arm are in that file and are not affected."
+ },
+ "e1": {
+  "attention_forwards": 76,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_installed": true,
+ "environment": {
+  "card": "NVIDIA GeForce GTX 1660 SUPER",
+  "card_memory_total_mib": [
+   6144
+  ],
+  "cgroup_memory_max": "max",
+  "cgroup_memory_swap_max": "0",
+  "compute_capability": [
+   "7.5"
+  ],
+  "cpu": "Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz",
+  "cuda_available": true,
+  "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "memory_total_gib": 15.52,
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "swap_total_gib": 11.88,
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "host_block": "HOST.json",
+ "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+ "mechanism": "nothing is changed. It is the baseline every other option is measured against.",
+ "option": "A0",
+ "protocol_durations": [
+  15,
+  30,
+  45,
+  60,
+  90,
+  120
+ ],
+ "recordings_verified": {
+  "15": {
+   "frames": 749,
+   "path": "<repo>/work/E1/recordings/so-015s.wav",
+   "samples": 240000,
+   "sha256": "54ab6f43262c222509ba0db4f2baf8ce1a9e095d3a80f4af59ae88c220e4197f"
+  },
+  "30": {
+   "frames": 1499,
+   "path": "<repo>/work/E1/recordings/so-030s.wav",
+   "samples": 480000,
+   "sha256": "0fb05c3d0e0b5f90e5ee0e93d22151120be766505f718420a5b14a0c03fbd350"
+  },
+  "45": {
+   "frames": 2249,
+   "path": "<repo>/work/E1/recordings/so-045s.wav",
+   "samples": 720000,
+   "sha256": "bc1aa3279001c984eed96893cdd8d60782a6d26125e4aa2cd180ef3fc0a80938"
+  },
+  "60": {
+   "frames": 2999,
+   "path": "<repo>/work/E1/recordings/so-060s.wav",
+   "samples": 960000,
+   "sha256": "e471406ddac399a2b95962147474d48c1baebf5facaf29fa3cbe1ab2dc23854c"
+  },
+  "90": {
+   "frames": 4499,
+   "path": "<repo>/work/E1/recordings/so-090s.wav",
+   "samples": 1440000,
+   "sha256": "c850644a9829440d0931936767205d8dcedb0ce48d39edb369e1d7640a64178a"
+  },
+  "120": {
+   "frames": 5999,
+   "path": "<repo>/work/E1/recordings/so-120s.wav",
+   "samples": 1920000,
+   "sha256": "746eeb00581937643e50e7e2dd9f9532aa7fb815c763a2047c8057d120ed0141"
+  }
+ },
+ "replicate": "no-ceiling-swap-denied-30s-redo",
+ "runs": [
+  {
+   "audio_seconds": 30,
+   "label": "A0 at 30 s",
+   "machine_after": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 9.120506286621094,
+    "memory_available_kb": 9563544,
+    "memory_available_without_us_gib": 12.28912353515625,
+    "memory_available_without_us_kb": 12886080,
+    "own_rss_gib": 3.1686172485351562,
+    "own_rss_kb": 3322536,
+    "swap_in_use_kb": 2557468,
+    "swap_in_use_mib": 2497.52734375
+   },
+   "machine_before": {
+    "foreign_processes_above_1_gib": [],
+    "memory_available_gib": 10.554492950439453,
+    "memory_available_kb": 11067188,
+    "memory_available_without_us_gib": 12.259376525878906,
+    "memory_available_without_us_kb": 12854888,
+    "own_rss_gib": 1.7048835754394531,
+    "own_rss_kb": 1787700,
+    "swap_in_use_kb": 2623848,
+    "swap_in_use_mib": 2562.3515625,
+    "swap_out_pages_per_second": 0.0,
+    "swap_rate_sampled_over_seconds": 2.0
+   },
+   "peak_before_work_kb": 1787704,
+   "peak_resident_gib": 5.363670349121094,
+   "peak_resident_kb": 5624216,
+   "seconds": 45.143564722999145,
+   "seconds_per_minute_of_audio": 90.28712944599829,
+   "status": {
+    "phone": {
+     "ctc_alignable": true,
+     "greedy_tokens": 135,
+     "reference_complete": true,
+     "reference_tokens": 137,
+     "unknown_phones": []
+    },
+    "text": {
+     "complete": true,
+     "normalization": "cmudict-first-entry-text-v1",
+     "unknown_words": [],
+     "words": 41
+    }
+   },
+   "vector_sha256": "134c572e0644e6972eaab446053455a9a46262b91df7bbf0a7833e1486766394",
+   "vector_width": 6161
+  }
+ ],
+ "schema_version": "x2-cost-v1",
+ "scorer": {
+  "blocks": [
+   "xeus",
+   "xlsr",
+   "phoneticxeus",
+   "ipa"
+  ],
+  "build_is_outside_the_measured_work": true,
+  "build_seconds": 3.967827002998092,
+  "extractor": "<repo>/configs/extractor.json",
+  "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+  "model_load_is_inside_each_call": true,
+  "width": 6161
+ },
+ "title": "The release with E1 applied",
+ "trim_between_phases": false,
+ "warmup": {
+  "discarded": true,
+  "done": true,
+  "on_duration_s": 15,
+  "seconds": 57.888988814000186,
+  "why": "the weights are read from disk once per call, so without this the first measured duration carries the cost of filling the page cache"
+ },
+ "weights_footprint": {
+  "per_path": {
+   "<repo>/speech/resources/phoneticxeus": 2300577634,
+   "<repo>/speech/resources/xeus": 2306271220,
+   "<repo>/speech/resources/xlsr-300m": 1269744263
+  },
+  "total_bytes": 5876593117,
+  "total_gib": 5.47300383169204
+ }
+}

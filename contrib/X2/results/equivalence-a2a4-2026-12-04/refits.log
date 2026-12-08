@@ -1,0 +1,38 @@
+######## X2: one refit per option, because equivalence.py requires one per store ########
+start 2026-12-04T05:36:52-03:00
+the driver refuses a store with more than one option, and the refusal is correct: it pairs by
+identifier and needs to know which column is the option. The combined refit of 05:29 stands
+as the reading of the correlations and these three as the input of the equivalence.
+
+=== A0 ===
+A0 accuracy  rho 0.6821  blocks xeus+phoneticxeus+ipa
+A0 fluency   rho 0.7728  blocks xeus+xlsr
+A0 prosody   rho 0.7658  blocks xeus+xlsr
+written: <repo>/work/x2-products/equiv-2026-12-04/refit-A0/refit.json and <repo>/work/x2-products/equiv-2026-12-04/refit-A0/refit_predictions.npz
+python exit status: 0
+
+=== A2 ===
+A2 accuracy  rho 0.6845  blocks xeus+ipa
+A2 fluency   rho 0.7809  blocks xeus
+A2 prosody   rho 0.7735  blocks xeus
+written: <repo>/work/x2-products/equiv-2026-12-04/refit-A2/refit.json and <repo>/work/x2-products/equiv-2026-12-04/refit-A2/refit_predictions.npz
+python exit status: 0
+
+=== A4 ===
+A4 layer chosen on development, xeus: accuracy 16, fluency 15, prosody 15
+A4 layer chosen on development, xlsr: accuracy 16, fluency 11, prosody 18
+A4 layer chosen on development, phoneticxeus: accuracy 15, fluency 13, prosody 13
+A4 accuracy  rho 0.6748  blocks xeus@layer16+phoneticxeus@layer15+ipa
+A4 fluency   rho 0.7752  blocks xeus@layer15+xlsr@layer11
+A4 prosody   rho 0.7732  blocks xeus@layer15+xlsr@layer18
+written: <repo>/work/x2-products/equiv-2026-12-04/refit-A4/refit.json and <repo>/work/x2-products/equiv-2026-12-04/refit-A4/refit_predictions.npz
+python exit status: 0
+
+end 2026-12-04T05:43:31-03:00
+
+######## Corrected at 22:02 on 6 December 2026 ########
+
+The wrapper lines of this log, the ones a person typed around what the
+programs printed, were in Portuguese. A published branch is read by people who
+do not read it, so they are now in English. Nothing any program printed has
+been altered, and no figure, status or timestamp has changed.

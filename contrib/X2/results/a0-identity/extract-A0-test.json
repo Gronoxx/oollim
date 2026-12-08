@@ -1,0 +1,197 @@
+{
+ "applied": {
+  "baseline": true,
+  "changed": "nothing",
+  "option": "A0",
+  "patched": 0
+ },
+ "applied_note": "the instance count proves the option was applied and is not a count of distinct layers, because module identities are reused across utterances",
+ "cache": "<scratch>/x2cost/identity64/cache-test",
+ "cache_key": {
+  "blocks": [
+   "xeus",
+   "xlsr",
+   "phoneticxeus",
+   "ipa"
+  ],
+  "e1_installed": true,
+  "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+  "option": "A0",
+  "runner_sha256": "dd6b5c716ecb6fdc0c0aae94952c11c0d80a4afdf6f057a4ae45b844c47439b0",
+  "width": 6161
+ },
+ "comparison": {
+  "bitwise_identical": true,
+  "by_block": {
+   "ipa": {
+    "bitwise_identical": true,
+    "columns_that_differ": 0,
+    "max_abs_difference": 0.0,
+    "utterances_identical": 10,
+    "width": 17
+   },
+   "phoneticxeus": {
+    "bitwise_identical": true,
+    "columns_that_differ": 0,
+    "max_abs_difference": 0.0,
+    "utterances_identical": 10,
+    "width": 2048
+   },
+   "xeus": {
+    "bitwise_identical": true,
+    "columns_that_differ": 0,
+    "max_abs_difference": 0.0,
+    "utterances_identical": 10,
+    "width": 2048
+   },
+   "xlsr": {
+    "bitwise_identical": true,
+    "columns_that_differ": 0,
+    "max_abs_difference": 0.0,
+    "utterances_identical": 10,
+    "width": 2048
+   }
+  },
+  "max_abs_difference": 0.0,
+  "recording_ids": [
+   "000030012",
+   "001200146",
+   "009810029",
+   "011560192",
+   "015010004",
+   "022520226",
+   "029370015",
+   "050290126",
+   "081530002",
+   "096100011"
+  ],
+  "store": "<repo>/work/X4/test-features",
+  "utterances": 10,
+  "utterances_identical": 10
+ },
+ "e1": {
+  "attention_forwards": 380,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_absent_note": null,
+ "e1_installed": true,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "extracted_in_this_run": 10,
+ "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+ "failures": [],
+ "first_utterance_seconds": 30.572958433000167,
+ "machine_after": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 11.248481750488281,
+  "memory_available_kb": 11794888,
+  "memory_available_without_us_gib": 12.10818099975586,
+  "memory_available_without_us_kb": 12696348,
+  "own_rss_gib": 0.8596992492675781,
+  "own_rss_kb": 901460,
+  "swap_in_use_kb": 1558872,
+  "swap_in_use_mib": 1522.3359375
+ },
+ "machine_before": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 11.686100006103516,
+  "memory_available_kb": 12253764,
+  "memory_available_without_us_gib": 12.245746612548828,
+  "memory_available_without_us_kb": 12840596,
+  "own_rss_gib": 0.5596466064453125,
+  "own_rss_kb": 586832,
+  "swap_in_use_kb": 1559088,
+  "swap_in_use_mib": 1522.546875
+ },
+ "manifest": "<scratch>/x2cost/identity-test.json",
+ "mechanism": "nothing is changed. It is the baseline every other option is measured against.",
+ "not_a_measurement_reason": "an identity check against the X4 store, run beside another project's GPU work. No time is read from it.",
+ "option": "A0",
+ "pauses": [],
+ "schema_version": "x2-option-features-v1",
+ "seconds": 107.8,
+ "seconds_paused": 0,
+ "seconds_per_utterance": 10.749510253400013,
+ "taken_from_the_cache": 0,
+ "timing_note": "the first utterance carries the cold page cache and is reported separately rather than dropped, since dropping it would be a choice made inside the data",
+ "timings": [
+  {
+   "audio_seconds": 3.36,
+   "position": 1,
+   "recording_id": "000030012",
+   "seconds": 30.572958433000167
+  },
+  {
+   "audio_seconds": 3.82,
+   "position": 2,
+   "recording_id": "001200146",
+   "seconds": 8.669361225999637
+  },
+  {
+   "audio_seconds": 3.95,
+   "position": 3,
+   "recording_id": "009810029",
+   "seconds": 8.612737493000168
+  },
+  {
+   "audio_seconds": 3.628,
+   "position": 4,
+   "recording_id": "011560192",
+   "seconds": 8.439227583000047
+  },
+  {
+   "audio_seconds": 3.273,
+   "position": 5,
+   "recording_id": "015010004",
+   "seconds": 8.308727364999868
+  },
+  {
+   "audio_seconds": 2.646,
+   "position": 6,
+   "recording_id": "022520226",
+   "seconds": 7.821654533000128
+  },
+  {
+   "audio_seconds": 2.724,
+   "position": 7,
+   "recording_id": "029370015",
+   "seconds": 7.9166167240000505
+  },
+  {
+   "audio_seconds": 3.96,
+   "position": 8,
+   "recording_id": "050290126",
+   "seconds": 8.714023693999934
+  },
+  {
+   "audio_seconds": 2.518,
+   "position": 9,
+   "recording_id": "081530002",
+   "seconds": 7.85313029100007
+  },
+  {
+   "audio_seconds": 7.02,
+   "position": 10,
+   "recording_id": "096100011",
+   "seconds": 10.586665192000055
+  }
+ ],
+ "timings_are_not_a_measurement": true,
+ "title": "The release with E1 applied",
+ "trim": true,
+ "utterances": 10,
+ "verify_once": {
+  "bytes": 5879927608,
+  "calls": 900,
+  "enabled": true,
+  "misses": 50
+ }
+}

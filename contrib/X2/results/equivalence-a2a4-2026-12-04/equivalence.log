@@ -1,0 +1,28 @@
+start 2026-12-04T05:43:48-03:00
+=== the self-check of the driver first ===
+self-check ok: pairing follows the recording identifier and refuses a different set, the verdict is equivalent only when the whole interval lies inside the margin with the margin itself outside, and the speaker tables are read from every partition and refuse a speaker who carries two values
+exit status: 0
+
+######## A2 against A0 ########
+    accuracy/age/18 and over/signed_error: not shown, and excludes zero
+    accuracy/age/18 and over/smd: not shown, and excludes zero
+    accuracy/age/csd: not shown
+    accuracy/gender/f/spearman: not shown
+    accuracy/gender/f/pearson: not shown
+    accuracy/gender/f/signed_error: not shown
+    accuracy/gender/m/spearman: not shown
+written: <repo>/work/x2-products/equiv-2026-12-04/equivalence-A2/equivalence.json
+python exit status: 0
+
+######## A4 against A0 ########
+    accuracy/gender/f/pearson: not shown
+    accuracy/gender/m/spearman: not shown
+    accuracy/gender/m/pearson: not shown
+    fluency/age/under 18/spearman: not shown
+    fluency/age/under 18/pearson: not shown, and excludes zero
+    fluency/age/under 18/signed_error: not shown, and excludes zero
+    fluency/age/under 18/smd: not shown, and excludes zero
+written: <repo>/work/x2-products/equiv-2026-12-04/equivalence-A4/equivalence.json
+python exit status: 0
+
+end 2026-12-04T05:45:44-03:00

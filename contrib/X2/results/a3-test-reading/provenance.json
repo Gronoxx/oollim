@@ -1,0 +1,27 @@
+{
+ "what_this_is": "the single reading of the official test partition for option A3, which amendment 3 allows once per option and which amendment 13 records as the last one owed. The heads are refitted on A3's own training features and evaluated on A3's test features, which is the primary reading amendment 7 defines",
+ "read_on": "2026-12-05",
+ "why_two_passes": "A3 had features on neither side. The scorer of this reading is fitted on features produced the same way as the ones it predicts on, so the training partition had to be extracted too. Writing features of training rows spends no reading of the test labels",
+ "features_not_committed": {
+  "train": {
+   "path_when_read": "<repo>/work/x2-products/a3-train-2026-12-05/features/features-A3.npz",
+   "sha256": "6af00bb1c535728b4c2c53f5a9c02fcfd5f850d9047b448c1b99b8858095f154",
+   "bytes": 132896628
+  },
+  "test": {
+   "path_when_read": "<repo>/work/x2-products/a3-test-2026-12-05/features/features-A3.npz",
+   "sha256": "aaa3e90dc1a2e58d3dd2a58614d806576e7ec94c46329699c02db22ba980f7bc",
+   "bytes": 132913070
+  },
+  "why_not_committed": "127 MiB each, and rebuildable. The extraction is deterministic and no information flows from the test labels into it, so re-extracting is the cheaper way to carry them"
+ },
+ "committed": {
+  "metrics.json": "da937a2208ba1d3c6cee67f6de22a8c74de969fa99de01a7b17d7ac43cc6b75a",
+  "tables.md": "e6f3cd6f714468f943ee2921e27eb6d8b641ed2fb723cd831b7f1693a2da5b32",
+  "predictions.npz": "7adb4abc4955287394c1ebdf054719ab1de96c72d4d2974c9ca5d554a8981f3b"
+ },
+ "drivers": {
+  "extract-driver.sh": "676aceaaf6d24f23d33c9eb81d5193c6674d4fdaa25b1195f03a7f6234d63d19",
+  "reading-driver.sh": "abbd0b077041754ea8c06bc8d574797ab8d24a377d04a390f34008de85c26666"
+ }
+}

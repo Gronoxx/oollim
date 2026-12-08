@@ -1,0 +1,771 @@
+17:34:45 
+17:34:45 ######## the quiet window, 2026-12-05T17:34:45-0300, deadline 19:40 ########
+17:34:45 MemTotal 16271460 kB  SwapTotal 12456440 kB
+17:34:45 the pod watch opens one ssh connection on the full hour and is not suspended
+17:34:45 ceiling 11 GiB on the process with swap denied, both halves, four threads
+17:34:45 quiet gate: MemAvailable 10.92 GiB, load 0.79, waiting (0)
+17:34:55 quiet gate: MemAvailable 10.88 GiB, load 0.74, waiting (1)
+17:35:05 quiet gate: MemAvailable 11.06 GiB, load 0.70, waiting (2)
+17:35:15 quiet gate: MemAvailable 10.86 GiB, load 0.74, waiting (3)
+17:35:25 quiet gate: MemAvailable 10.86 GiB, load 0.71, waiting (4)
+17:35:35 quiet gate: MemAvailable 10.92 GiB, load 0.60, both inside the gate
+17:35:35 
+17:35:35 ######## A0/gate-not-a-measurement  start 17:35:35 ########
+17:35:35 MemAvailable 10.92 GiB   load 0.60   swap in use 2280708 kB
+17:35:38 6 recordings verified against the record
+17:35:40 scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161, in 0.949 s
+17:35:52 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+17:35:52   WeightNorm.apply(module, name, dim)
+17:36:27 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 28440.99it/s]
+17:36:27 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:36:27 Key                          | Status     |  | 
+17:36:27 -----------------------------+------------+--+-
+17:36:27 project_q.bias               | UNEXPECTED |  | 
+17:36:27 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:36:27 quantizer.codevectors        | UNEXPECTED |  | 
+17:36:27 project_hid.weight           | UNEXPECTED |  | 
+17:36:27 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:36:27 project_q.weight             | UNEXPECTED |  | 
+17:36:27 project_hid.bias             | UNEXPECTED |  | 
+17:36:27 
+17:36:27 Notes:
+17:36:27 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:37:05 warmed up on the 15 s recording in 84.7 s, discarded
+17:37:13 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+17:37:13   WeightNorm.apply(module, name, dim)
+17:37:26 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 23253.02it/s]
+17:37:26 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:37:26 Key                          | Status     |  | 
+17:37:26 -----------------------------+------------+--+-
+17:37:26 project_q.bias               | UNEXPECTED |  | 
+17:37:26 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:37:26 quantizer.codevectors        | UNEXPECTED |  | 
+17:37:26 project_hid.weight           | UNEXPECTED |  | 
+17:37:26 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:37:26 project_q.weight             | UNEXPECTED |  | 
+17:37:26 project_hid.bias             | UNEXPECTED |  | 
+17:37:26 
+17:37:26 Notes:
+17:37:26 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:37:51 A0  15 s  peak 5.142 GiB  44.9 s  179.4 s per minute
+17:37:51 
+17:37:51 written: <repo>/work/x2-products/rung-spread-quiet-2026-12-05/cost-A0-gate-not-a-measurement.json
+17:37:52 A0/gate-not-a-measurement: exit 0 in 137 s, end 17:37:52, MemAvailable 11.33 GiB
+17:37:52 hour gate: 1328 s to the full hour, a ladder fits before it
+17:37:52 
+17:37:52 ######## A0/q1  start 17:37:52 ########
+17:37:52 MemAvailable 11.32 GiB   load 1.97   swap in use 2552296 kB
+17:37:55 6 recordings verified against the record
+17:37:56 scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161, in 0.810 s
+17:38:06 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+17:38:06   WeightNorm.apply(module, name, dim)
+17:38:34 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 28008.04it/s]
+17:38:34 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:38:34 Key                          | Status     |  | 
+17:38:34 -----------------------------+------------+--+-
+17:38:34 project_q.weight             | UNEXPECTED |  | 
+17:38:34 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:38:34 quantizer.codevectors        | UNEXPECTED |  | 
+17:38:34 project_hid.weight           | UNEXPECTED |  | 
+17:38:34 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:38:34 project_q.bias               | UNEXPECTED |  | 
+17:38:34 project_hid.bias             | UNEXPECTED |  | 
+17:38:34 
+17:38:34 Notes:
+17:38:34 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:38:57 warmed up on the 15 s recording in 61.0 s, discarded
+17:39:06 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+17:39:06   WeightNorm.apply(module, name, dim)
+17:39:19 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29717.37it/s]
+17:39:19 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:39:19 Key                          | Status     |  | 
+17:39:19 -----------------------------+------------+--+-
+17:39:19 project_q.weight             | UNEXPECTED |  | 
+17:39:19 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:39:19 quantizer.codevectors        | UNEXPECTED |  | 
+17:39:19 project_hid.weight           | UNEXPECTED |  | 
+17:39:19 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:39:19 project_q.bias               | UNEXPECTED |  | 
+17:39:19 project_hid.bias             | UNEXPECTED |  | 
+17:39:19 
+17:39:19 Notes:
+17:39:19 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:39:42 A0  15 s  peak 5.159 GiB  42.5 s  169.8 s per minute
+17:40:06 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 25546.97it/s]
+17:40:06 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:40:06 Key                          | Status     |  | 
+17:40:06 -----------------------------+------------+--+-
+17:40:06 project_q.weight             | UNEXPECTED |  | 
+17:40:06 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:40:06 quantizer.codevectors        | UNEXPECTED |  | 
+17:40:06 project_hid.weight           | UNEXPECTED |  | 
+17:40:06 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:40:06 project_q.bias               | UNEXPECTED |  | 
+17:40:06 project_hid.bias             | UNEXPECTED |  | 
+17:40:06 
+17:40:06 Notes:
+17:40:06 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:40:32 A0  30 s  peak 5.158 GiB  47.7 s  95.4 s per minute
+17:41:01 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 26862.08it/s]
+17:41:01 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:41:01 Key                          | Status     |  | 
+17:41:01 -----------------------------+------------+--+-
+17:41:01 project_q.weight             | UNEXPECTED |  | 
+17:41:01 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:41:01 quantizer.codevectors        | UNEXPECTED |  | 
+17:41:01 project_hid.weight           | UNEXPECTED |  | 
+17:41:01 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:41:01 project_q.bias               | UNEXPECTED |  | 
+17:41:01 project_hid.bias             | UNEXPECTED |  | 
+17:41:01 
+17:41:01 Notes:
+17:41:01 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:41:35 A0  45 s  peak 5.226 GiB  61.7 s  82.2 s per minute
+17:42:11 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27655.33it/s]
+17:42:12 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:42:12 Key                          | Status     |  | 
+17:42:12 -----------------------------+------------+--+-
+17:42:12 project_q.weight             | UNEXPECTED |  | 
+17:42:12 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:42:12 quantizer.codevectors        | UNEXPECTED |  | 
+17:42:12 project_hid.weight           | UNEXPECTED |  | 
+17:42:12 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:42:12 project_q.bias               | UNEXPECTED |  | 
+17:42:12 project_hid.bias             | UNEXPECTED |  | 
+17:42:12 
+17:42:12 Notes:
+17:42:12 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:42:56 A0  60 s  peak 5.278 GiB  79.1 s  79.1 s per minute
+17:43:46 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24132.80it/s]
+17:43:46 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:43:46 Key                          | Status     |  | 
+17:43:46 -----------------------------+------------+--+-
+17:43:46 project_q.weight             | UNEXPECTED |  | 
+17:43:46 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:43:46 quantizer.codevectors        | UNEXPECTED |  | 
+17:43:46 project_hid.weight           | UNEXPECTED |  | 
+17:43:46 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:43:46 project_q.bias               | UNEXPECTED |  | 
+17:43:46 project_hid.bias             | UNEXPECTED |  | 
+17:43:46 
+17:43:46 Notes:
+17:43:46 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:44:53 A0  90 s  peak 6.027 GiB  114.5 s  76.3 s per minute
+17:46:04 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24499.57it/s]
+17:46:04 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+17:46:04 Key                          | Status     |  | 
+17:46:04 -----------------------------+------------+--+-
+17:46:04 project_q.weight             | UNEXPECTED |  | 
+17:46:04 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+17:46:04 quantizer.codevectors        | UNEXPECTED |  | 
+17:46:04 project_hid.weight           | UNEXPECTED |  | 
+17:46:04 quantizer.weight_proj.weight | UNEXPECTED |  | 
+17:46:04 project_q.bias               | UNEXPECTED |  | 
+17:46:04 project_hid.bias             | UNEXPECTED |  | 
+17:46:04 
+17:46:04 Notes:
+17:46:04 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+17:47:39 A0 120 s  peak 8.126 GiB  164.5 s  82.2 s per minute
+17:47:40 
+17:47:40 written: <repo>/work/x2-products/rung-spread-quiet-2026-12-05/cost-A0-q1.json
+17:47:50 A0/q1: exit 0 in 598 s, end 17:47:50, MemAvailable 11.62 GiB
+17:47:50 hour gate: 730 s to the full hour, which is less than 840, so waiting 755 s for it to pass
+18:00:25 hour gate: the hour has passed, 3575 s to the next one
+18:00:25 
+18:00:25 ######## A1/q1  start 18:00:25 ########
+18:00:25 MemAvailable 11.54 GiB   load 0.07   swap in use 2647496 kB
+18:00:28 6 recordings verified against the record
+18:00:32 scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161, in 3.843 s
+18:00:46 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:00:46   WeightNorm.apply(module, name, dim)
+18:01:13 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 28921.98it/s]
+18:01:13 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:01:13 Key                          | Status     |  | 
+18:01:13 -----------------------------+------------+--+-
+18:01:13 project_hid.weight           | UNEXPECTED |  | 
+18:01:13 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:01:13 quantizer.codevectors        | UNEXPECTED |  | 
+18:01:13 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:01:13 project_q.weight             | UNEXPECTED |  | 
+18:01:13 project_q.bias               | UNEXPECTED |  | 
+18:01:13 project_hid.bias             | UNEXPECTED |  | 
+18:01:13 
+18:01:13 Notes:
+18:01:13 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:01:31 warmed up on the 15 s recording in 58.6 s, discarded
+18:01:38 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:01:38   WeightNorm.apply(module, name, dim)
+18:01:47 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24970.32it/s]
+18:01:47 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:01:47 Key                          | Status     |  | 
+18:01:47 -----------------------------+------------+--+-
+18:01:47 project_hid.weight           | UNEXPECTED |  | 
+18:01:47 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:01:47 quantizer.codevectors        | UNEXPECTED |  | 
+18:01:47 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:01:47 project_q.weight             | UNEXPECTED |  | 
+18:01:47 project_q.bias               | UNEXPECTED |  | 
+18:01:47 project_hid.bias             | UNEXPECTED |  | 
+18:01:47 
+18:01:47 Notes:
+18:01:47 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:02:05 A1  15 s  peak 5.149 GiB  31.3 s  125.3 s per minute
+18:02:24 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 23151.73it/s]
+18:02:24 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:02:24 Key                          | Status     |  | 
+18:02:24 -----------------------------+------------+--+-
+18:02:24 project_hid.weight           | UNEXPECTED |  | 
+18:02:24 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:02:24 quantizer.codevectors        | UNEXPECTED |  | 
+18:02:24 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:02:24 project_q.weight             | UNEXPECTED |  | 
+18:02:24 project_q.bias               | UNEXPECTED |  | 
+18:02:24 project_hid.bias             | UNEXPECTED |  | 
+18:02:24 
+18:02:24 Notes:
+18:02:24 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:02:49 A1  30 s  peak 5.187 GiB  41.9 s  83.8 s per minute
+18:03:13 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24629.46it/s]
+18:03:13 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:03:13 Key                          | Status     |  | 
+18:03:13 -----------------------------+------------+--+-
+18:03:13 project_hid.weight           | UNEXPECTED |  | 
+18:03:13 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:03:13 quantizer.codevectors        | UNEXPECTED |  | 
+18:03:13 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:03:13 project_q.weight             | UNEXPECTED |  | 
+18:03:13 project_q.bias               | UNEXPECTED |  | 
+18:03:13 project_hid.bias             | UNEXPECTED |  | 
+18:03:13 
+18:03:13 Notes:
+18:03:13 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:03:45 A1  45 s  peak 5.252 GiB  54.1 s  72.1 s per minute
+18:04:14 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 25770.14it/s]
+18:04:14 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:04:14 Key                          | Status     |  | 
+18:04:14 -----------------------------+------------+--+-
+18:04:14 project_hid.weight           | UNEXPECTED |  | 
+18:04:14 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:04:14 quantizer.codevectors        | UNEXPECTED |  | 
+18:04:14 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:04:14 project_q.weight             | UNEXPECTED |  | 
+18:04:14 project_q.bias               | UNEXPECTED |  | 
+18:04:14 project_hid.bias             | UNEXPECTED |  | 
+18:04:14 
+18:04:14 Notes:
+18:04:14 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:04:54 A1  60 s  peak 5.323 GiB  67.2 s  67.2 s per minute
+18:05:35 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27561.88it/s]
+18:05:36 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:05:36 Key                          | Status     |  | 
+18:05:36 -----------------------------+------------+--+-
+18:05:36 project_hid.weight           | UNEXPECTED |  | 
+18:05:36 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:05:36 quantizer.codevectors        | UNEXPECTED |  | 
+18:05:36 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:05:36 project_q.weight             | UNEXPECTED |  | 
+18:05:36 project_q.bias               | UNEXPECTED |  | 
+18:05:36 project_hid.bias             | UNEXPECTED |  | 
+18:05:36 
+18:05:36 Notes:
+18:05:36 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:06:39 A1  90 s  peak 5.413 GiB  103.3 s  68.8 s per minute
+18:07:36 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24821.50it/s]
+18:07:36 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:07:36 Key                          | Status     |  | 
+18:07:36 -----------------------------+------------+--+-
+18:07:36 project_hid.weight           | UNEXPECTED |  | 
+18:07:36 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:07:36 quantizer.codevectors        | UNEXPECTED |  | 
+18:07:36 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:07:36 project_q.weight             | UNEXPECTED |  | 
+18:07:36 project_q.bias               | UNEXPECTED |  | 
+18:07:36 project_hid.bias             | UNEXPECTED |  | 
+18:07:36 
+18:07:36 Notes:
+18:07:36 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:09:02 A1 120 s  peak 5.759 GiB  140.4 s  70.2 s per minute
+18:09:02 
+18:09:02 written: <repo>/work/x2-products/rung-spread-quiet-2026-12-05/cost-A1-q1.json
+18:09:09 A1/q1: exit 0 in 524 s, end 18:09:09, MemAvailable 11.51 GiB
+18:09:09 hour gate: 3051 s to the full hour, a ladder fits before it
+18:09:09 
+18:09:09 ######## A0/q2  start 18:09:09 ########
+18:09:09 MemAvailable 11.51 GiB   load 3.25   swap in use 2640808 kB
+18:09:12 6 recordings verified against the record
+18:09:16 scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161, in 1.992 s
+18:09:24 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:09:24   WeightNorm.apply(module, name, dim)
+18:09:49 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27417.15it/s]
+18:09:49 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:09:49 Key                          | Status     |  | 
+18:09:49 -----------------------------+------------+--+-
+18:09:49 project_q.bias               | UNEXPECTED |  | 
+18:09:49 project_q.weight             | UNEXPECTED |  | 
+18:09:49 project_hid.weight           | UNEXPECTED |  | 
+18:09:49 project_hid.bias             | UNEXPECTED |  | 
+18:09:49 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:09:49 quantizer.codevectors        | UNEXPECTED |  | 
+18:09:49 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:09:49 
+18:09:49 Notes:
+18:09:49 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:10:07 warmed up on the 15 s recording in 50.5 s, discarded
+18:10:13 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:10:13   WeightNorm.apply(module, name, dim)
+18:10:22 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29179.93it/s]
+18:10:23 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:10:23 Key                          | Status     |  | 
+18:10:23 -----------------------------+------------+--+-
+18:10:23 project_q.bias               | UNEXPECTED |  | 
+18:10:23 project_q.weight             | UNEXPECTED |  | 
+18:10:23 project_hid.weight           | UNEXPECTED |  | 
+18:10:23 project_hid.bias             | UNEXPECTED |  | 
+18:10:23 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:10:23 quantizer.codevectors        | UNEXPECTED |  | 
+18:10:23 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:10:23 
+18:10:23 Notes:
+18:10:23 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:10:40 A0  15 s  peak 5.141 GiB  31.4 s  125.7 s per minute
+18:11:01 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29979.61it/s]
+18:11:01 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:11:01 Key                          | Status     |  | 
+18:11:01 -----------------------------+------------+--+-
+18:11:01 project_q.bias               | UNEXPECTED |  | 
+18:11:01 project_q.weight             | UNEXPECTED |  | 
+18:11:01 project_hid.weight           | UNEXPECTED |  | 
+18:11:01 project_hid.bias             | UNEXPECTED |  | 
+18:11:01 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:11:01 quantizer.codevectors        | UNEXPECTED |  | 
+18:11:01 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:11:01 
+18:11:01 Notes:
+18:11:01 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:11:26 A0  30 s  peak 5.177 GiB  43.5 s  87.0 s per minute
+18:11:52 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 26387.14it/s]
+18:11:52 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:11:52 Key                          | Status     |  | 
+18:11:52 -----------------------------+------------+--+-
+18:11:52 project_q.bias               | UNEXPECTED |  | 
+18:11:52 project_q.weight             | UNEXPECTED |  | 
+18:11:52 project_hid.weight           | UNEXPECTED |  | 
+18:11:52 project_hid.bias             | UNEXPECTED |  | 
+18:11:52 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:11:52 quantizer.codevectors        | UNEXPECTED |  | 
+18:11:52 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:11:52 
+18:11:52 Notes:
+18:11:52 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:12:25 A0  45 s  peak 5.272 GiB  57.6 s  76.9 s per minute
+18:12:57 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29123.76it/s]
+18:12:58 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:12:58 Key                          | Status     |  | 
+18:12:58 -----------------------------+------------+--+-
+18:12:58 project_q.bias               | UNEXPECTED |  | 
+18:12:58 project_q.weight             | UNEXPECTED |  | 
+18:12:58 project_hid.weight           | UNEXPECTED |  | 
+18:12:58 project_hid.bias             | UNEXPECTED |  | 
+18:12:58 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:12:58 quantizer.codevectors        | UNEXPECTED |  | 
+18:12:58 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:12:58 
+18:12:58 Notes:
+18:12:58 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:13:41 A0  60 s  peak 5.307 GiB  73.6 s  73.6 s per minute
+18:14:32 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27970.42it/s]
+18:14:32 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:14:32 Key                          | Status     |  | 
+18:14:32 -----------------------------+------------+--+-
+18:14:32 project_q.bias               | UNEXPECTED |  | 
+18:14:32 project_q.weight             | UNEXPECTED |  | 
+18:14:32 project_hid.weight           | UNEXPECTED |  | 
+18:14:32 project_hid.bias             | UNEXPECTED |  | 
+18:14:32 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:14:32 quantizer.codevectors        | UNEXPECTED |  | 
+18:14:32 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:14:32 
+18:14:32 Notes:
+18:14:32 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:15:45 A0  90 s  peak 6.118 GiB  121.7 s  81.2 s per minute
+18:16:58 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 26492.19it/s]
+18:16:58 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:16:58 Key                          | Status     |  | 
+18:16:58 -----------------------------+------------+--+-
+18:16:58 project_q.bias               | UNEXPECTED |  | 
+18:16:58 project_q.weight             | UNEXPECTED |  | 
+18:16:58 project_hid.weight           | UNEXPECTED |  | 
+18:16:58 project_hid.bias             | UNEXPECTED |  | 
+18:16:58 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:16:58 quantizer.codevectors        | UNEXPECTED |  | 
+18:16:58 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:16:58 
+18:16:58 Notes:
+18:16:58 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:18:39 A0 120 s  peak 8.279 GiB  172.4 s  86.2 s per minute
+18:18:39 
+18:18:39 written: <repo>/work/x2-products/rung-spread-quiet-2026-12-05/cost-A0-q2.json
+18:18:47 A0/q2: exit 0 in 578 s, end 18:18:47, MemAvailable 11.44 GiB
+18:18:47 hour gate: 2473 s to the full hour, a ladder fits before it
+18:18:47 
+18:18:47 ######## A1/q2  start 18:18:47 ########
+18:18:47 MemAvailable 11.44 GiB   load 3.10   swap in use 2636380 kB
+18:18:49 6 recordings verified against the record
+18:18:56 scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161, in 3.880 s
+18:19:08 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:19:08   WeightNorm.apply(module, name, dim)
+18:19:36 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 28155.96it/s]
+18:19:36 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:19:36 Key                          | Status     |  | 
+18:19:36 -----------------------------+------------+--+-
+18:19:36 project_hid.weight           | UNEXPECTED |  | 
+18:19:36 project_hid.bias             | UNEXPECTED |  | 
+18:19:36 project_q.weight             | UNEXPECTED |  | 
+18:19:36 project_q.bias               | UNEXPECTED |  | 
+18:19:36 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:19:36 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:19:36 quantizer.codevectors        | UNEXPECTED |  | 
+18:19:36 
+18:19:36 Notes:
+18:19:36 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:19:58 warmed up on the 15 s recording in 62.5 s, discarded
+18:20:05 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:20:05   WeightNorm.apply(module, name, dim)
+18:20:14 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 21533.85it/s]
+18:20:14 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:20:14 Key                          | Status     |  | 
+18:20:14 -----------------------------+------------+--+-
+18:20:14 project_hid.weight           | UNEXPECTED |  | 
+18:20:14 project_hid.bias             | UNEXPECTED |  | 
+18:20:14 project_q.weight             | UNEXPECTED |  | 
+18:20:14 project_q.bias               | UNEXPECTED |  | 
+18:20:14 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:20:14 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:20:14 quantizer.codevectors        | UNEXPECTED |  | 
+18:20:14 
+18:20:14 Notes:
+18:20:14 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:20:31 A1  15 s  peak 5.157 GiB  31.2 s  124.7 s per minute
+18:20:51 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24040.37it/s]
+18:20:51 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:20:51 Key                          | Status     |  | 
+18:20:51 -----------------------------+------------+--+-
+18:20:51 project_hid.weight           | UNEXPECTED |  | 
+18:20:51 project_hid.bias             | UNEXPECTED |  | 
+18:20:51 project_q.weight             | UNEXPECTED |  | 
+18:20:51 project_q.bias               | UNEXPECTED |  | 
+18:20:51 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:20:51 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:20:51 quantizer.codevectors        | UNEXPECTED |  | 
+18:20:51 
+18:20:51 Notes:
+18:20:51 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:21:15 A1  30 s  peak 5.178 GiB  42.0 s  84.1 s per minute
+18:21:40 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 26091.52it/s]
+18:21:40 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:21:40 Key                          | Status     |  | 
+18:21:40 -----------------------------+------------+--+-
+18:21:40 project_hid.weight           | UNEXPECTED |  | 
+18:21:40 project_hid.bias             | UNEXPECTED |  | 
+18:21:40 project_q.weight             | UNEXPECTED |  | 
+18:21:40 project_q.bias               | UNEXPECTED |  | 
+18:21:40 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:21:40 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:21:40 quantizer.codevectors        | UNEXPECTED |  | 
+18:21:40 
+18:21:40 Notes:
+18:21:40 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:22:12 A1  45 s  peak 5.273 GiB  54.1 s  72.1 s per minute
+18:22:41 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 26150.88it/s]
+18:22:41 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:22:41 Key                          | Status     |  | 
+18:22:41 -----------------------------+------------+--+-
+18:22:41 project_hid.weight           | UNEXPECTED |  | 
+18:22:41 project_hid.bias             | UNEXPECTED |  | 
+18:22:41 project_q.weight             | UNEXPECTED |  | 
+18:22:41 project_q.bias               | UNEXPECTED |  | 
+18:22:41 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:22:41 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:22:41 quantizer.codevectors        | UNEXPECTED |  | 
+18:22:41 
+18:22:41 Notes:
+18:22:41 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:23:21 A1  60 s  peak 5.330 GiB  67.1 s  67.1 s per minute
+18:24:01 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27319.82it/s]
+18:24:02 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:24:02 Key                          | Status     |  | 
+18:24:02 -----------------------------+------------+--+-
+18:24:02 project_hid.weight           | UNEXPECTED |  | 
+18:24:02 project_hid.bias             | UNEXPECTED |  | 
+18:24:02 project_q.weight             | UNEXPECTED |  | 
+18:24:02 project_q.bias               | UNEXPECTED |  | 
+18:24:02 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:24:02 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:24:02 quantizer.codevectors        | UNEXPECTED |  | 
+18:24:02 
+18:24:02 Notes:
+18:24:02 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:25:04 A1  90 s  peak 5.387 GiB  101.4 s  67.6 s per minute
+18:25:55 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27839.32it/s]
+18:25:55 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:25:55 Key                          | Status     |  | 
+18:25:55 -----------------------------+------------+--+-
+18:25:55 project_hid.weight           | UNEXPECTED |  | 
+18:25:55 project_hid.bias             | UNEXPECTED |  | 
+18:25:55 project_q.weight             | UNEXPECTED |  | 
+18:25:55 project_q.bias               | UNEXPECTED |  | 
+18:25:55 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:25:55 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:25:55 quantizer.codevectors        | UNEXPECTED |  | 
+18:25:55 
+18:25:55 Notes:
+18:25:55 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:27:21 A1 120 s  peak 5.871 GiB  134.9 s  67.4 s per minute
+18:27:21 
+18:27:21 written: <repo>/work/x2-products/rung-spread-quiet-2026-12-05/cost-A1-q2.json
+18:27:29 A1/q2: exit 0 in 522 s, end 18:27:29, MemAvailable 11.61 GiB
+18:27:29 hour gate: 1951 s to the full hour, a ladder fits before it
+18:27:29 
+18:27:29 ######## A0/q3  start 18:27:29 ########
+18:27:29 MemAvailable 11.61 GiB   load 3.32   swap in use 2652276 kB
+18:27:32 6 recordings verified against the record
+18:27:40 scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161, in 4.126 s
+18:27:46 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:27:46   WeightNorm.apply(module, name, dim)
+18:28:11 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29175.12it/s]
+18:28:11 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:28:11 Key                          | Status     |  | 
+18:28:11 -----------------------------+------------+--+-
+18:28:11 project_q.weight             | UNEXPECTED |  | 
+18:28:11 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:28:11 project_hid.bias             | UNEXPECTED |  | 
+18:28:11 project_hid.weight           | UNEXPECTED |  | 
+18:28:11 project_q.bias               | UNEXPECTED |  | 
+18:28:11 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:28:11 quantizer.codevectors        | UNEXPECTED |  | 
+18:28:11 
+18:28:11 Notes:
+18:28:11 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:28:31 warmed up on the 15 s recording in 51.1 s, discarded
+18:28:38 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:28:38   WeightNorm.apply(module, name, dim)
+18:28:47 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27297.06it/s]
+18:28:47 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:28:47 Key                          | Status     |  | 
+18:28:47 -----------------------------+------------+--+-
+18:28:47 project_q.weight             | UNEXPECTED |  | 
+18:28:47 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:28:47 project_hid.bias             | UNEXPECTED |  | 
+18:28:47 project_hid.weight           | UNEXPECTED |  | 
+18:28:47 project_q.bias               | UNEXPECTED |  | 
+18:28:47 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:28:47 quantizer.codevectors        | UNEXPECTED |  | 
+18:28:47 
+18:28:47 Notes:
+18:28:47 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:29:05 A0  15 s  peak 5.153 GiB  31.5 s  125.9 s per minute
+18:29:25 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 30351.81it/s]
+18:29:26 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:29:26 Key                          | Status     |  | 
+18:29:26 -----------------------------+------------+--+-
+18:29:26 project_q.weight             | UNEXPECTED |  | 
+18:29:26 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:29:26 project_hid.bias             | UNEXPECTED |  | 
+18:29:26 project_hid.weight           | UNEXPECTED |  | 
+18:29:26 project_q.bias               | UNEXPECTED |  | 
+18:29:26 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:29:26 quantizer.codevectors        | UNEXPECTED |  | 
+18:29:26 
+18:29:26 Notes:
+18:29:26 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:29:51 A0  30 s  peak 5.168 GiB  43.7 s  87.3 s per minute
+18:30:17 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24055.40it/s]
+18:30:17 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:30:17 Key                          | Status     |  | 
+18:30:17 -----------------------------+------------+--+-
+18:30:17 project_q.weight             | UNEXPECTED |  | 
+18:30:17 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:30:17 project_hid.bias             | UNEXPECTED |  | 
+18:30:17 project_hid.weight           | UNEXPECTED |  | 
+18:30:17 project_q.bias               | UNEXPECTED |  | 
+18:30:17 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:30:17 quantizer.codevectors        | UNEXPECTED |  | 
+18:30:17 
+18:30:17 Notes:
+18:30:17 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:30:50 A0  45 s  peak 5.228 GiB  57.6 s  76.8 s per minute
+18:31:22 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29677.51it/s]
+18:31:22 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:31:22 Key                          | Status     |  | 
+18:31:22 -----------------------------+------------+--+-
+18:31:22 project_q.weight             | UNEXPECTED |  | 
+18:31:22 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:31:22 project_hid.bias             | UNEXPECTED |  | 
+18:31:22 project_hid.weight           | UNEXPECTED |  | 
+18:31:22 project_q.bias               | UNEXPECTED |  | 
+18:31:22 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:31:22 quantizer.codevectors        | UNEXPECTED |  | 
+18:31:22 
+18:31:22 Notes:
+18:31:22 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:32:05 A0  60 s  peak 5.282 GiB  73.2 s  73.2 s per minute
+18:32:53 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27150.10it/s]
+18:32:53 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:32:53 Key                          | Status     |  | 
+18:32:53 -----------------------------+------------+--+-
+18:32:53 project_q.weight             | UNEXPECTED |  | 
+18:32:53 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:32:53 project_hid.bias             | UNEXPECTED |  | 
+18:32:53 project_hid.weight           | UNEXPECTED |  | 
+18:32:53 project_q.bias               | UNEXPECTED |  | 
+18:32:53 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:32:53 quantizer.codevectors        | UNEXPECTED |  | 
+18:32:53 
+18:32:53 Notes:
+18:32:53 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:33:59 A0  90 s  peak 6.075 GiB  111.8 s  74.5 s per minute
+18:35:15 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29316.71it/s]
+18:35:15 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:35:15 Key                          | Status     |  | 
+18:35:15 -----------------------------+------------+--+-
+18:35:15 project_q.weight             | UNEXPECTED |  | 
+18:35:15 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:35:15 project_hid.bias             | UNEXPECTED |  | 
+18:35:15 project_hid.weight           | UNEXPECTED |  | 
+18:35:15 project_q.bias               | UNEXPECTED |  | 
+18:35:15 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:35:15 quantizer.codevectors        | UNEXPECTED |  | 
+18:35:15 
+18:35:15 Notes:
+18:35:15 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:36:54 A0 120 s  peak 8.099 GiB  172.4 s  86.2 s per minute
+18:36:54 
+18:36:54 written: <repo>/work/x2-products/rung-spread-quiet-2026-12-05/cost-A0-q3.json
+18:37:04 A0/q3: exit 0 in 575 s, end 18:37:04, MemAvailable 12.04 GiB
+18:37:04 hour gate: 1376 s to the full hour, a ladder fits before it
+18:37:04 
+18:37:04 ######## A1/q3  start 18:37:04 ########
+18:37:04 MemAvailable 12.04 GiB   load 3.20   swap in use 3134848 kB
+18:37:07 6 recordings verified against the record
+18:37:19 scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161, in 4.626 s
+18:37:29 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:37:29   WeightNorm.apply(module, name, dim)
+18:37:58 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29571.90it/s]
+18:37:58 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:37:58 Key                          | Status     |  | 
+18:37:58 -----------------------------+------------+--+-
+18:37:58 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:37:58 project_hid.weight           | UNEXPECTED |  | 
+18:37:58 quantizer.codevectors        | UNEXPECTED |  | 
+18:37:58 project_q.bias               | UNEXPECTED |  | 
+18:37:58 project_q.weight             | UNEXPECTED |  | 
+18:37:58 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:37:58 project_hid.bias             | UNEXPECTED |  | 
+18:37:58 
+18:37:58 Notes:
+18:37:58 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:38:18 warmed up on the 15 s recording in 59.1 s, discarded
+18:38:25 <repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+18:38:25   WeightNorm.apply(module, name, dim)
+18:38:33 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24655.54it/s]
+18:38:33 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:38:33 Key                          | Status     |  | 
+18:38:33 -----------------------------+------------+--+-
+18:38:33 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:38:33 project_hid.weight           | UNEXPECTED |  | 
+18:38:33 quantizer.codevectors        | UNEXPECTED |  | 
+18:38:33 project_q.bias               | UNEXPECTED |  | 
+18:38:33 project_q.weight             | UNEXPECTED |  | 
+18:38:33 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:38:33 project_hid.bias             | UNEXPECTED |  | 
+18:38:33 
+18:38:33 Notes:
+18:38:33 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:38:51 A1  15 s  peak 5.156 GiB  30.8 s  123.4 s per minute
+18:39:10 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 25975.12it/s]
+18:39:10 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:39:10 Key                          | Status     |  | 
+18:39:10 -----------------------------+------------+--+-
+18:39:10 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:39:10 project_hid.weight           | UNEXPECTED |  | 
+18:39:10 quantizer.codevectors        | UNEXPECTED |  | 
+18:39:10 project_q.bias               | UNEXPECTED |  | 
+18:39:10 project_q.weight             | UNEXPECTED |  | 
+18:39:10 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:39:10 project_hid.bias             | UNEXPECTED |  | 
+18:39:10 
+18:39:10 Notes:
+18:39:10 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:39:35 A1  30 s  peak 5.194 GiB  41.9 s  83.9 s per minute
+18:39:59 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27015.01it/s]
+18:39:59 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:39:59 Key                          | Status     |  | 
+18:39:59 -----------------------------+------------+--+-
+18:39:59 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:39:59 project_hid.weight           | UNEXPECTED |  | 
+18:39:59 quantizer.codevectors        | UNEXPECTED |  | 
+18:39:59 project_q.bias               | UNEXPECTED |  | 
+18:39:59 project_q.weight             | UNEXPECTED |  | 
+18:39:59 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:39:59 project_hid.bias             | UNEXPECTED |  | 
+18:39:59 
+18:39:59 Notes:
+18:39:59 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:40:31 A1  45 s  peak 5.293 GiB  54.1 s  72.1 s per minute
+18:41:00 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24652.79it/s]
+18:41:00 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:41:00 Key                          | Status     |  | 
+18:41:00 -----------------------------+------------+--+-
+18:41:00 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:41:00 project_hid.weight           | UNEXPECTED |  | 
+18:41:00 quantizer.codevectors        | UNEXPECTED |  | 
+18:41:00 project_q.bias               | UNEXPECTED |  | 
+18:41:00 project_q.weight             | UNEXPECTED |  | 
+18:41:00 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:41:00 project_hid.bias             | UNEXPECTED |  | 
+18:41:00 
+18:41:00 Notes:
+18:41:00 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:41:40 A1  60 s  peak 5.282 GiB  67.2 s  67.2 s per minute
+18:42:20 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 26661.39it/s]
+18:42:20 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:42:20 Key                          | Status     |  | 
+18:42:20 -----------------------------+------------+--+-
+18:42:20 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:42:20 project_hid.weight           | UNEXPECTED |  | 
+18:42:20 quantizer.codevectors        | UNEXPECTED |  | 
+18:42:20 project_q.bias               | UNEXPECTED |  | 
+18:42:20 project_q.weight             | UNEXPECTED |  | 
+18:42:20 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:42:20 project_hid.bias             | UNEXPECTED |  | 
+18:42:20 
+18:42:20 Notes:
+18:42:20 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:43:20 A1  90 s  peak 5.322 GiB  98.4 s  65.6 s per minute
+18:44:11 Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 24245.20it/s]
+18:44:11 [transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+18:44:11 Key                          | Status     |  | 
+18:44:11 -----------------------------+------------+--+-
+18:44:11 quantizer.weight_proj.bias   | UNEXPECTED |  | 
+18:44:11 project_hid.weight           | UNEXPECTED |  | 
+18:44:11 quantizer.codevectors        | UNEXPECTED |  | 
+18:44:11 project_q.bias               | UNEXPECTED |  | 
+18:44:11 project_q.weight             | UNEXPECTED |  | 
+18:44:11 quantizer.weight_proj.weight | UNEXPECTED |  | 
+18:44:11 project_hid.bias             | UNEXPECTED |  | 
+18:44:11 
+18:44:11 Notes:
+18:44:11 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+18:45:32 A1 120 s  peak 5.880 GiB  129.3 s  64.6 s per minute
+18:45:32 
+18:45:32 written: <repo>/work/x2-products/rung-spread-quiet-2026-12-05/cost-A1-q3.json
+18:45:38 A1/q3: exit 0 in 514 s, end 18:45:38, MemAvailable 11.72 GiB
+18:45:38 
+18:45:38 ######## the window is done at 18:45:38 ########
+18:45:38 cost-A0-gate-not-a-measurement.json
+18:45:38 cost-A0-q1.json
+18:45:38 cost-A0-q2.json
+18:45:38 cost-A0-q3.json
+18:45:38 cost-A1-q1.json
+18:45:38 cost-A1-q2.json
+18:45:38 cost-A1-q3.json

@@ -1,0 +1,1009 @@
+{
+ "note": "every tenth development utterance of the X4 training store, in store order. The first fifty would have covered three speakers and been 31 per cent short on mean duration, so they are not the sample.",
+ "rule": "dev[::10]",
+ "utterances": 50,
+ "speakers": 25,
+ "audio_seconds": 233.24,
+ "rows": [
+  {
+   "recording_id": "000010011",
+   "speaker_id": "0001",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0001/000010011.WAV",
+   "audio_sha256": "b9486ce67a0310dd6677f6bce98b076b213e1cefdf00d5786827c1f8af141809",
+   "reference_text": "WE CALL IT BEAR",
+   "targets": [
+    8,
+    9,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 128,
+   "duration_s": 2.56
+  },
+  {
+   "recording_id": "000010115",
+   "speaker_id": "0001",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0001/000010115.WAV",
+   "audio_sha256": "7703a9d8510c8773061be4c4ac88937b6694b7a027d0f69134d79e4d3c22fe0c",
+   "reference_text": "LET'S GO TO THE RESTROOM",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 149,
+   "duration_s": 2.98
+  },
+  {
+   "recording_id": "000260001",
+   "speaker_id": "0026",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0026/000260001.WAV",
+   "audio_sha256": "879eada52b4dcdcfd5e2d0694947e266998fd34717be5e57073925a435a4a44b",
+   "reference_text": "LAYLA LOVE BROWN",
+   "targets": [
+    6,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 118,
+   "duration_s": 2.36
+  },
+  {
+   "recording_id": "000260075",
+   "speaker_id": "0026",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0026/000260075.WAV",
+   "audio_sha256": "c38dbb9c95fc17484870fb57f2d7c952b927b599a4fab14c5d280afd27ac3210",
+   "reference_text": "HE LIKES RACING",
+   "targets": [
+    9,
+    9,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 120,
+   "duration_s": 2.4
+  },
+  {
+   "recording_id": "009600062",
+   "speaker_id": "0960",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0960/009600062.WAV",
+   "audio_sha256": "c06f1b22b1d22a906f1b5cea3c37c0180b68e251b7e82117464a1a284890c0bf",
+   "reference_text": "THE GAME IS FILLED WITH THIS",
+   "targets": [
+    7,
+    8,
+    7
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 170,
+   "duration_s": 3.4
+  },
+  {
+   "recording_id": "009600205",
+   "speaker_id": "0960",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER0960/009600205.WAV",
+   "audio_sha256": "9fe7cff097ce66a14e26645860f7de00bf1cff22a77e862e5884465b35dfd5cf",
+   "reference_text": "IS LOOKING FORWARD TO THE TENNIS TOMORROW",
+   "targets": [
+    7,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 228,
+   "duration_s": 4.56
+  },
+  {
+   "recording_id": "010920012",
+   "speaker_id": "1092",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1092/010920012.WAV",
+   "audio_sha256": "8df9cd7747f0a8a51faf25d3bc0cf111cd5a5befcc8ddf7ea20e77297b280160",
+   "reference_text": "LILLY CAN SEE THE PANDA",
+   "targets": [
+    8,
+    6,
+    7
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 188,
+   "duration_s": 3.76
+  },
+  {
+   "recording_id": "010920075",
+   "speaker_id": "1092",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1092/010920075.WAV",
+   "audio_sha256": "e031a27f9fce62364390ab86a55694e711746bc79c7f257c91d0a4f6a1d3fdb6",
+   "reference_text": "TINA HAS A BIG TEA",
+   "targets": [
+    8,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 158,
+   "duration_s": 3.16
+  },
+  {
+   "recording_id": "012600017",
+   "speaker_id": "1260",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1260/012600017.WAV",
+   "audio_sha256": "bce743bd7330c5d587d4d687a91268284f0e759cdcd70c974b05cad6bbe26585",
+   "reference_text": "A NEW TRACK IS PLANNED FOR THE FUTURE",
+   "targets": [
+    7,
+    7,
+    7
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 302,
+   "duration_s": 6.04
+  },
+  {
+   "recording_id": "012600251",
+   "speaker_id": "1260",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1260/012600251.WAV",
+   "audio_sha256": "e161360dc64e9ce031976466f8ada4ec5d57d8998adbebd690a2c8fb9a6063e9",
+   "reference_text": "LESS THAN A WEEK AGO",
+   "targets": [
+    7,
+    8,
+    7
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 133,
+   "duration_s": 2.66
+  },
+  {
+   "recording_id": "013720023",
+   "speaker_id": "1372",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1372/013720023.WAV",
+   "audio_sha256": "8def93f5d92e77d27b9999e826d7e68a88cc34bc4f1bad337b032fec9a9f89b4",
+   "reference_text": "I HAD A GREAT TIME",
+   "targets": [
+    9,
+    10,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 138,
+   "duration_s": 2.76
+  },
+  {
+   "recording_id": "013720198",
+   "speaker_id": "1372",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1372/013720198.WAV",
+   "audio_sha256": "3b80aa6a56664d412f5e5f1e2403947c2b3d113317626ed8c57d856913615486",
+   "reference_text": "GREAT TO SEE YOU BANK ON ILL",
+   "targets": [
+    8,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 165,
+   "duration_s": 3.3
+  },
+  {
+   "recording_id": "014070040",
+   "speaker_id": "1407",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1407/014070040.WAV",
+   "audio_sha256": "2db9d88aaf7d6d0c02171fbfbc394627d523f6329b994bf7b48d5109fbf16c98",
+   "reference_text": "MY WORK IS GOING TO BE CUT OUT FOR ME",
+   "targets": [
+    8,
+    8,
+    7
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 209,
+   "duration_s": 4.18
+  },
+  {
+   "recording_id": "014070270",
+   "speaker_id": "1407",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER1407/014070270.WAV",
+   "audio_sha256": "8d445fb9aa05dec0afb3c951196a50195755fa3b5811d557e642456775912e5a",
+   "reference_text": "BATS NEED TO GET GOING",
+   "targets": [
+    8,
+    8,
+    7
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 132,
+   "duration_s": 2.64
+  },
+  {
+   "recording_id": "020340016",
+   "speaker_id": "2034",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2034/020340016.WAV",
+   "audio_sha256": "5e02cb13399d1dcda8239b1f427b1c5a7b18c60d9944cfde90f722ef1fd7dbfb",
+   "reference_text": "MINDER IS GOING TO SEE SPARE",
+   "targets": [
+    8,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 169,
+   "duration_s": 3.38
+  },
+  {
+   "recording_id": "020340098",
+   "speaker_id": "2034",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2034/020340098.WAV",
+   "audio_sha256": "7971c6a28e49b6246a68bbb283d174401a2b73c4469c3bc69e43887478166a52",
+   "reference_text": "SO JACK WIT INTO THE HOSPITAL",
+   "targets": [
+    8,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 187,
+   "duration_s": 3.74
+  },
+  {
+   "recording_id": "020590022",
+   "speaker_id": "2059",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2059/020590022.WAV",
+   "audio_sha256": "193a079b84286908da0800ab3a1a9d10e5429a7f6dd673db12a5b1b2cb16c975",
+   "reference_text": "THIS WAR IS OVER EXISTENCE",
+   "targets": [
+    9,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 205,
+   "duration_s": 4.1
+  },
+  {
+   "recording_id": "020590164",
+   "speaker_id": "2059",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2059/020590164.WAV",
+   "audio_sha256": "5093dc7946a31d2d388e318a6b3956b5ee97c91d757a6641e20fd8d5eed056d1",
+   "reference_text": "I KNOW HOW TO PROGRAM",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 157,
+   "duration_s": 3.14
+  },
+  {
+   "recording_id": "020610010",
+   "speaker_id": "2061",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2061/020610010.WAV",
+   "audio_sha256": "1e59b3dce01122376bd3cf04507aaa959197cad72d8e2b6130b166708d6aa4cc",
+   "reference_text": "I LOST BY ONE VOTE",
+   "targets": [
+    9,
+    9,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 163,
+   "duration_s": 3.26
+  },
+  {
+   "recording_id": "020610194",
+   "speaker_id": "2061",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2061/020610194.WAV",
+   "audio_sha256": "5a3305e861102288f2119d34608c44f18c8370aafc4408bbd35fedc1790a1cb3",
+   "reference_text": "YES IT WAS AN INTERESTING HOUSE",
+   "targets": [
+    8,
+    9,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 193,
+   "duration_s": 3.86
+  },
+  {
+   "recording_id": "021290009",
+   "speaker_id": "2129",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2129/021290009.WAV",
+   "audio_sha256": "8c6f018635da6f7f576a9a806628cf5b7db50e049a8e927c1168ad816eca9ce4",
+   "reference_text": "THE RACE IS TOO CLOSE TO CALL",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 181,
+   "duration_s": 3.62
+  },
+  {
+   "recording_id": "021290200",
+   "speaker_id": "2129",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2129/021290200.WAV",
+   "audio_sha256": "beb4d72ac54a4ead5ed627228c6398b44cd51033715bb141b447863a21eb2710",
+   "reference_text": "PLEASE GO BACK TO THE STARS SYSTEM",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 165,
+   "duration_s": 3.3
+  },
+  {
+   "recording_id": "022080028",
+   "speaker_id": "2208",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2208/022080028.WAV",
+   "audio_sha256": "d321bfe5fcc19b8dcc923be78a60a59866354e9f4ae0699c28a50a92bb307e4b",
+   "reference_text": "I THOUGHT IT WAS PRETTY SIMPLE",
+   "targets": [
+    8,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 186,
+   "duration_s": 3.72
+  },
+  {
+   "recording_id": "022080187",
+   "speaker_id": "2208",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2208/022080187.WAV",
+   "audio_sha256": "84f1aa6b9018207e8afaae3ef26e17324f3966e746e3c846c359d087c101e03e",
+   "reference_text": "SO AS SOON AS THAT HAPPENS",
+   "targets": [
+    9,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 144,
+   "duration_s": 2.88
+  },
+  {
+   "recording_id": "022510066",
+   "speaker_id": "2251",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2251/022510066.WAV",
+   "audio_sha256": "5d37c321ee1e2530aeee89e2ecb6539260a914c5bb0399c5abba0e368a9fd65d",
+   "reference_text": "BUT WE WOULD ASK MORE OF YOU",
+   "targets": [
+    8,
+    9,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 178,
+   "duration_s": 3.56
+  },
+  {
+   "recording_id": "022510230",
+   "speaker_id": "2251",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2251/022510230.WAV",
+   "audio_sha256": "326251590543e70c299cd8e4ed2dafeed4516450970f222162f45adce493ef43",
+   "reference_text": "THAT WAY PEOPLE WOULD LOVE TO SEE IT LIVE",
+   "targets": [
+    9,
+    9,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 217,
+   "duration_s": 4.34
+  },
+  {
+   "recording_id": "024270011",
+   "speaker_id": "2427",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2427/024270011.WAV",
+   "audio_sha256": "14a05b83edf4f755553cd14625ce790ddb28207683ec02d038d9fd014b526204",
+   "reference_text": "MORE SNOW WAS IN THE FORECAST FOR MONDAY NIGHT",
+   "targets": [
+    9,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 232,
+   "duration_s": 4.64
+  },
+  {
+   "recording_id": "024270176",
+   "speaker_id": "2427",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2427/024270176.WAV",
+   "audio_sha256": "756ff31bbceda1383f3baf9099df89e3c87f89933c62b97d0023ba71aa7bcd8e",
+   "reference_text": "STILL WAITING FOR IT TO HAPPEN",
+   "targets": [
+    8,
+    9,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 141,
+   "duration_s": 2.82
+  },
+  {
+   "recording_id": "027990028",
+   "speaker_id": "2799",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2799/027990028.WAV",
+   "audio_sha256": "8a718bcb7951ba8179ef3acaa75356c6f157234c353caf3a85d4ac1b088cba7d",
+   "reference_text": "HE RUNS HE BLOCKS HE CATCHES THE BALL",
+   "targets": [
+    8,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 209,
+   "duration_s": 4.18
+  },
+  {
+   "recording_id": "027990201",
+   "speaker_id": "2799",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER2799/027990201.WAV",
+   "audio_sha256": "df10e467e6b0f6948f1f5047bbb3fd70b5b94b58c39462163f49dedb87ec76e4",
+   "reference_text": "WHAT TO EAT IF YOU HAVE NO MONEY",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 171,
+   "duration_s": 3.42
+  },
+  {
+   "recording_id": "054080004",
+   "speaker_id": "5408",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER5408/054080004.WAV",
+   "audio_sha256": "05f7052e1d9a255b0d56208901f441d203797168d54a5be60dab8624b712feb5",
+   "reference_text": "THEN EACH LOOKED OUT OF THE WINDOW",
+   "targets": [
+    9,
+    9,
+    9
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 187,
+   "duration_s": 3.74
+  },
+  {
+   "recording_id": "054080109",
+   "speaker_id": "5408",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER5408/054080109.WAV",
+   "audio_sha256": "b81cf60baa3d54398f6f89a0b4219a8a003311cbc4d1d539c5d51ea68dd27e89",
+   "reference_text": "THE LITTLE MAN WAS DOING THE SAME FOR ME",
+   "targets": [
+    8,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 197,
+   "duration_s": 3.94
+  },
+  {
+   "recording_id": "060100004",
+   "speaker_id": "6010",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER6010/060100004.WAV",
+   "audio_sha256": "e8f04b92cf493dd191b495347bce8281e5fbaae0b69c8af9d0e568476d8f143e",
+   "reference_text": "SHE TURNED ROUND AS THEY ENTERED",
+   "targets": [
+    8,
+    7,
+    7
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 215,
+   "duration_s": 4.3
+  },
+  {
+   "recording_id": "060100100",
+   "speaker_id": "6010",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER6010/060100100.WAV",
+   "audio_sha256": "21b8f5b24a6553dd0c1df2f8697f1d781727c07943dccf5379123613eea85952",
+   "reference_text": "WOMEN SAY THOSE THINGS BUT NEVER DO THEM",
+   "targets": [
+    7,
+    6,
+    6
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 265,
+   "duration_s": 5.3
+  },
+  {
+   "recording_id": "075510004",
+   "speaker_id": "7551",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER7551/075510004.WAV",
+   "audio_sha256": "5b73372fd836ad7f347ea708f01cb75ce53daef41e778f4105eeccf35b2179f5",
+   "reference_text": "I SHALL END BY FALLING IN LOVE WITH HER",
+   "targets": [
+    9,
+    8,
+    8
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 197,
+   "duration_s": 3.94
+  },
+  {
+   "recording_id": "075510091",
+   "speaker_id": "7551",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER7551/075510091.WAV",
+   "audio_sha256": "cdfcce560706de20c142e6736e84f8cfa795b47c49d7ce27205697289db221da",
+   "reference_text": "TO BEEN THING I HAVE MADE UP MY MIND",
+   "targets": [
+    8,
+    8,
+    7
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 201,
+   "duration_s": 4.02
+  },
+  {
+   "recording_id": "096060001",
+   "speaker_id": "9606",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9606/096060001.WAV",
+   "audio_sha256": "1f51ba98dc2eecb45dcf387ede5da5a8014edd286fa4e161a0f2e89a8a908b93",
+   "reference_text": "HE HAD COME OUT ON JOBS WITH ME BEFORE.",
+   "targets": [
+    3,
+    5,
+    5
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 280,
+   "duration_s": 5.6
+  },
+  {
+   "recording_id": "096060011",
+   "speaker_id": "9606",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9606/096060011.WAV",
+   "audio_sha256": "85ae154c006534cd82232f4d4543d4bb9ef14de212ddcf456f0f0f8754ceb06c",
+   "reference_text": "I LET THE TIME GET AWAY FROM ME.",
+   "targets": [
+    6,
+    6,
+    5
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 290,
+   "duration_s": 5.8
+  },
+  {
+   "recording_id": "096090001",
+   "speaker_id": "9609",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9609/096090001.WAV",
+   "audio_sha256": "991b1c7d895ab494b5b0f626726a0e047d2e21454d467098fcf70862070ba9e1",
+   "reference_text": "IF HE WAS CALLED UP AGAIN, HE WOULD GO AGAIN.",
+   "targets": [
+    3,
+    5,
+    5
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 597,
+   "duration_s": 11.94
+  },
+  {
+   "recording_id": "096090017",
+   "speaker_id": "9609",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9609/096090017.WAV",
+   "audio_sha256": "2d09229db0a746231c6908d4689ad24abd08dbebfb47cfbefcf15ac87dde458d",
+   "reference_text": "I WAS COMPLETELY IN MY OWN WORLD RIGHT NOW.",
+   "targets": [
+    4,
+    4,
+    3
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 719,
+   "duration_s": 14.38
+  },
+  {
+   "recording_id": "096110001",
+   "speaker_id": "9611",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9611/096110001.WAV",
+   "audio_sha256": "238c7b61b0b74731c2a46605e042f994cfce00a5bedbdb38b55e7150b840e29f",
+   "reference_text": "THEY JUST WANTED TO MAKE SURE I WAS ALL RIGHT.",
+   "targets": [
+    4,
+    6,
+    6
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 258,
+   "duration_s": 5.16
+  },
+  {
+   "recording_id": "096110013",
+   "speaker_id": "9611",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9611/096110013.WAV",
+   "audio_sha256": "e82f0d5905d0f39d6b67e1993f68cec06c23d0ebd3844b6586d272d7123ae9ad",
+   "reference_text": "I THOUGHT ABOUT IT MORE.",
+   "targets": [
+    5,
+    6,
+    6
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 145,
+   "duration_s": 2.9
+  },
+  {
+   "recording_id": "096150003",
+   "speaker_id": "9615",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9615/096150003.WAV",
+   "audio_sha256": "8f15f34bec3c2f31d81f95d529dccace87f08a605b6a0f7da80d5d6d55e68fe7",
+   "reference_text": "I ASKED WITH A SMILE ON MY FACE.",
+   "targets": [
+    6,
+    5,
+    5
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 395,
+   "duration_s": 7.9
+  },
+  {
+   "recording_id": "096150017",
+   "speaker_id": "9615",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9615/096150017.WAV",
+   "audio_sha256": "750f7c1919cdff0dd02a721e359dbe3b0cbbe5f9f3ac4298f4b67651fc105d5c",
+   "reference_text": "I HAD VERY LITTLE OF MY OWN.",
+   "targets": [
+    6,
+    4,
+    4
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 463,
+   "duration_s": 9.26
+  },
+  {
+   "recording_id": "096280011",
+   "speaker_id": "9628",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9628/096280011.WAV",
+   "audio_sha256": "0cd8d7e53ffd41f734641eaf220e8549a6898da2b466e6d7c07f1ba73aa5af95",
+   "reference_text": "YOU WILL HAND HIM OVER TO ME.",
+   "targets": [
+    5,
+    5,
+    4
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 353,
+   "duration_s": 7.06
+  },
+  {
+   "recording_id": "096280021",
+   "speaker_id": "9628",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9628/096280021.WAV",
+   "audio_sha256": "fea8392fde60a4db715c4b6549e0398ea7d6b30ceb48711d00085d620f4c5bd8",
+   "reference_text": "I SAW AT ONCE HOW IT WAS.",
+   "targets": [
+    3,
+    5,
+    5
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 289,
+   "duration_s": 5.78
+  },
+  {
+   "recording_id": "096430002",
+   "speaker_id": "9643",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9643/096430002.WAV",
+   "audio_sha256": "5911d6148f400e6ee0005d609f75a1ad9ce8ecafd4573d2be44acbe3c9d56cc1",
+   "reference_text": "SHE PRESENTED HIM WITH A ROSE.",
+   "targets": [
+    4,
+    5,
+    5
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 284,
+   "duration_s": 5.68
+  },
+  {
+   "recording_id": "096430012",
+   "speaker_id": "9643",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9643/096430012.WAV",
+   "audio_sha256": "a8680830779ba84dc19bd3dc6409e2a105074d28982d66cd7ddda259e9bb02b7",
+   "reference_text": "IT HAD VERY NEARLY COME.",
+   "targets": [
+    3,
+    1,
+    2
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 381,
+   "duration_s": 7.62
+  },
+  {
+   "recording_id": "096490001",
+   "speaker_id": "9649",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9649/096490001.WAV",
+   "audio_sha256": "c16f122d7d557e29ee47d9a9ecc572b02ba73aee2057ccd02675d9dae7bbb8ae",
+   "reference_text": "WAS I IN A HOSPITAL OR SOMETHING?",
+   "targets": [
+    6,
+    6,
+    6
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 319,
+   "duration_s": 6.38
+  },
+  {
+   "recording_id": "096490011",
+   "speaker_id": "9649",
+   "split": "validation",
+   "audio_path": "<repo>/work/corpus/extracted/speechocean762/WAVE/SPEAKER9649/096490011.WAV",
+   "audio_sha256": "06d0b0deee9bb55d6b2b45abf2cadef9b1d51c67f121fa1da1540cfb86de317f",
+   "reference_text": "HER THIN WHITE FINGERS WERE GRIPPING ITS SIDES.",
+   "targets": [
+    3,
+    1,
+    1
+   ],
+   "reference_complete": true,
+   "text_complete": true,
+   "ctc_alignable": true,
+   "unknown_words": [],
+   "unknown_phones": [],
+   "frames": 391,
+   "duration_s": 7.82
+  }
+ ]
+}

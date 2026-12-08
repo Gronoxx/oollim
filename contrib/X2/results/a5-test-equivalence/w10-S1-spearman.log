@@ -1,0 +1,5 @@
+=== w10 S1 spearman start 2026-11-18T21:00:07-03:00 ===
+S1 spearman: 2500 rows per side, written under <repo>/work/x2-products/a5-test-equivalence/w10-S1-spearman/stores
+A5 window 10 s, S1, spearman: equivalent, 0 cell(s) not equivalent
+written: <repo>/work/x2-products/a5-test-equivalence/w10-S1-spearman/equivalence.json
+=== w10 S1 spearman exit 0 at 2026-11-18T21:01:10-03:00 ===

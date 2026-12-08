@@ -1,0 +1,30 @@
+######## X2: refit and equivalence of A0, A2 and A4 on the training partition ########
+start 2026-12-04T05:29:41-03:00
+these are the three that need no new pass over the corpus
+no time figure here is a cost measurement: another module runs in parallel and the machine is shared
+MemAvailable 18.33 GiB
+load: 1.68 2.23 3.87
+
+A4 layer chosen on development, xeus: accuracy 16, fluency 15, prosody 15
+A4 layer chosen on development, xlsr: accuracy 16, fluency 11, prosody 18
+A4 layer chosen on development, phoneticxeus: accuracy 15, fluency 13, prosody 13
+A0 accuracy  rho 0.6821  blocks xeus+phoneticxeus+ipa
+A0 fluency   rho 0.7728  blocks xeus+xlsr
+A0 prosody   rho 0.7658  blocks xeus+xlsr
+A2 accuracy  rho 0.6845  blocks xeus+ipa
+A2 fluency   rho 0.7809  blocks xeus
+A2 prosody   rho 0.7735  blocks xeus
+A4 accuracy  rho 0.6748  blocks xeus@layer16+phoneticxeus@layer15+ipa
+A4 fluency   rho 0.7752  blocks xeus@layer15+xlsr@layer11
+A4 prosody   rho 0.7732  blocks xeus@layer15+xlsr@layer18
+
+written: <repo>/work/x2-products/refit-a0a2a4-2026-12-04/refit.json and <repo>/work/x2-products/refit-a0a2a4-2026-12-04/refit_predictions.npz
+
+end 2026-12-04T05:36:08-03:00, python exited with 0
+
+######## Corrected at 22:02 on 6 December 2026 ########
+
+The wrapper lines of this log, the ones a person typed around what the
+programs printed, were in Portuguese. A published branch is read by people who
+do not read it, so they are now in English. Nothing any program printed has
+been altered, and no figure, status or timestamp has changed.

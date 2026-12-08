@@ -1,0 +1,16 @@
+=== refit A0,A2,A4 start 2026-12-01T13:46:33-03:00, MemAvailable 17.87 GiB ===
+A4 layer chosen on development, xeus: accuracy 16, fluency 15, prosody 15
+A4 layer chosen on development, xlsr: accuracy 16, fluency 11, prosody 18
+A4 layer chosen on development, phoneticxeus: accuracy 15, fluency 13, prosody 13
+A0 accuracy  rho 0.6821  blocks xeus+phoneticxeus+ipa
+A0 fluency   rho 0.7728  blocks xeus+xlsr
+A0 prosody   rho 0.7658  blocks xeus+xlsr
+A2 accuracy  rho 0.6845  blocks xeus+ipa
+A2 fluency   rho 0.7809  blocks xeus
+A2 prosody   rho 0.7735  blocks xeus
+A4 accuracy  rho 0.6748  blocks xeus@layer16+phoneticxeus@layer15+ipa
+A4 fluency   rho 0.7752  blocks xeus@layer15+xlsr@layer11
+A4 prosody   rho 0.7732  blocks xeus@layer15+xlsr@layer18
+
+written: <repo>/work/x2-products/refit-a0-a2-a4/refit/refit.json and <repo>/work/x2-products/refit-a0-a2-a4/refit/refit_predictions.npz
+=== refit exit 0 at 2026-12-01T13:52:16-03:00, MemAvailable 17.88 GiB ===

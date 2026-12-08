@@ -1,0 +1,17 @@
+=== w5 S1 historical_grid_damae start 2026-11-18T21:12:46-03:00 ===
+S1 historical_grid_damae: 2500 rows per side, written under <repo>/work/x2-products/a5-test-equivalence/w5-S1-historical_grid_damae/stores
+A5 window 5 s, S1, historical_grid_damae: not shown to be equivalent, 42 cell(s) not equivalent
+    accuracy/age/under 18/pearson: not shown
+    accuracy/age/18 and over/pearson: not shown
+    accuracy/age/18 and over/signed_error: not shown, and excludes zero
+    accuracy/age/18 and over/smd: not shown, and excludes zero
+    accuracy/age/csd: not shown
+    accuracy/gender/f/pearson: not shown
+    accuracy/gender/f/signed_error: not shown, and excludes zero
+    accuracy/gender/f/smd: not shown, and excludes zero
+    accuracy/gender/m/pearson: not shown
+    accuracy/gender/m/signed_error: not shown, and excludes zero
+    fluency/age/under 18/spearman: not shown, and excludes zero
+    fluency/age/under 18/pearson: not shown, and excludes zero
+written: <repo>/work/x2-products/a5-test-equivalence/w5-S1-historical_grid_damae/equivalence.json
+=== w5 S1 historical_grid_damae exit 0 at 2026-11-18T21:13:49-03:00 ===

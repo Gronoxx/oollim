@@ -1,0 +1,38 @@
+=== window 5 start 2026-11-18T19:07:48-03:00, MemAvailable 11.96 GiB ===
+2500 rows, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], reordered by identifier: False
+written: <repo>/work/x2-products/a5-test-reading/cache-train-5/manifest.json
+2500 rows, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], reordered by identifier: False
+written: <repo>/work/x2-products/a5-test-reading/cache-test-5/manifest.json
+--- the two caches are adapted, reading the partition once ---
+S1|spearman|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7089  mae 0.792
+S1|spearman|xeus+xlsr|fluency  T-all pearson 0.7640  mae 0.660
+S1|spearman|xeus+xlsr|prosody  T-all pearson 0.7662  mae 0.674
+S1|damae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7089  mae 0.792
+S1|damae|xeus+xlsr|fluency  T-all pearson 0.7595  mae 0.670
+S1|damae|xeus+xlsr|prosody  T-all pearson 0.7635  mae 0.682
+S1|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7150  mae 0.789
+S1|historical_grid_damae|xeus+xlsr|fluency  T-all pearson 0.7682  mae 0.656
+S1|historical_grid_damae|xeus+xlsr|prosody  T-all pearson 0.7704  mae 0.670
+S1|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7150  mae 0.789
+S1|banded_3ratio_spearman|xeus+xlsr|fluency  T-all pearson 0.7706  mae 0.652
+S1|banded_3ratio_spearman|xeus+xlsr|prosody  T-all pearson 0.7724  mae 0.666
+S1|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7150  mae 0.789
+S1|banded_3ratio_accuracy_mae|xeus+xlsr|fluency  T-all pearson 0.7706  mae 0.652
+S1|banded_3ratio_accuracy_mae|xeus+xlsr|prosody  T-all pearson 0.7724  mae 0.667
+S2|spearman|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7057  mae 0.795
+S2|spearman|xeus+xlsr|fluency  T-all pearson 0.7831  mae 0.626
+S2|spearman|xeus+xlsr|prosody  T-all pearson 0.7785  mae 0.643
+S2|damae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7057  mae 0.795
+S2|damae|xeus+xlsr|fluency  T-all pearson 0.7797  mae 0.632
+S2|damae|xeus+xlsr|prosody  T-all pearson 0.7772  mae 0.644
+S2|historical_grid_damae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7124  mae 0.788
+S2|historical_grid_damae|xeus+xlsr|fluency  T-all pearson 0.7847  mae 0.623
+S2|historical_grid_damae|xeus+xlsr|prosody  T-all pearson 0.7813  mae 0.637
+S2|banded_3ratio_spearman|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7124  mae 0.788
+S2|banded_3ratio_spearman|xeus+xlsr|fluency  T-all pearson 0.7866  mae 0.620
+S2|banded_3ratio_spearman|xeus+xlsr|prosody  T-all pearson 0.7826  mae 0.636
+S2|banded_3ratio_accuracy_mae|xeus+phoneticxeus+ipa|accuracy  T-all pearson 0.7124  mae 0.788
+S2|banded_3ratio_accuracy_mae|xeus+xlsr|fluency  T-all pearson 0.7863  mae 0.620
+S2|banded_3ratio_accuracy_mae|xeus+xlsr|prosody  T-all pearson 0.7825  mae 0.635
+{"systems": ["S1", "S2"], "coverage": {"T-all": 2500, "T-cov": 2483}, "seconds": 71.3, "records": 30, "table_lines": 166}
+=== window 5 exit 0 at 2026-11-18T19:09:03-03:00 ===

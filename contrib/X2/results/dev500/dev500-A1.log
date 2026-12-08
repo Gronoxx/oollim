@@ -1,0 +1,43 @@
+=== dev500-A1 start 2026-11-19T18:38:32-03:00, MemAvailable 13.23 GiB, ceiling 11 GiB with no swap ===
+the three encoders are held across calls, re-checked against train-features as the pass runs
+scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161
+checking xlsr against train-features every 50 recordings
+<repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 29219.43it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+25/500  3.22 s per utterance  instances touched 38
+50/500  3.03 s per utterance  instances touched 38
+75/500  3.00 s per utterance  instances touched 38
+100/500  3.05 s per utterance  instances touched 38
+125/500  3.00 s per utterance  instances touched 38
+150/500  2.98 s per utterance  instances touched 38
+175/500  2.96 s per utterance  instances touched 38
+200/500  2.95 s per utterance  instances touched 38
+225/500  2.92 s per utterance  instances touched 38
+250/500  2.90 s per utterance  instances touched 38
+275/500  2.89 s per utterance  instances touched 38
+300/500  2.86 s per utterance  instances touched 38
+325/500  2.85 s per utterance  instances touched 38
+350/500  2.86 s per utterance  instances touched 38
+375/500  2.93 s per utterance  instances touched 38
+400/500  3.14 s per utterance  instances touched 38
+425/500  3.21 s per utterance  instances touched 38
+450/500  3.38 s per utterance  instances touched 38
+475/500  3.50 s per utterance  instances touched 38
+500/500  3.55 s per utterance  instances touched 38
+
+written: <repo>/work/x2-products/dev500/per-utterance-A1/features-A1.npz
+=== dev500-A1 exit 0 at 2026-11-19T19:08:16-03:00 ===

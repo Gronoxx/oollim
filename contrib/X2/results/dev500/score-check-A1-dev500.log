@@ -1,0 +1,13 @@
+=== score-check-A1-dev500 start 2026-11-19T19:08:16-03:00, MemAvailable 13.25 GiB, ceiling 11 GiB with no swap ===
+block xeus           width  2048  max abs difference 7.629e-06  range    51.093  ratio 1.49e-07
+block xlsr           width  2048  max abs difference 0.000e+00  range   330.855  ratio 0.00e+00
+block phoneticxeus   width  2048  max abs difference 2.816e-06  range     5.765  ratio 4.89e-07
+block ipa            width    17  max abs difference 7.629e-06  range     9.532  ratio 8.00e-07
+accuracy  spearman  max 1.512e-06  mean 1.538e-07  spread 6.215  ratio 2.43e-07  rho 0.816346 to 0.816346, change +0.00e+00
+fluency   spearman  max 4.418e-07  mean 1.014e-07  spread 6.084  ratio 7.26e-08  rho 0.886477 to 0.886477, change +0.00e+00
+prosody   spearman  max 5.380e-07  mean 1.076e-07  spread 5.791  ratio 9.29e-08  rho 0.890134 to 0.890134, change +0.00e+00
+
+heads compared 3  utterances 500  inside the 0.01 score margin 3 of 3  baseline A0 through this runner, protocol grade True
+inside the 0.001 Spearman margin 3 of 3  both halves on these rows: yes
+written: <repo>/work/x2-products/dev500/score-check-A1-dev500.json/score-check-A1.json
+=== score-check-A1-dev500 exit 0 at 2026-11-19T19:08:19-03:00 ===

@@ -1,0 +1,669 @@
+{
+ "all_readings_use_the_same_recording": true,
+ "by_option": {
+  "A0": {
+   "highest": 8.279438018798828,
+   "lowest": 8.098987579345703,
+   "readings": 6,
+   "spread": 0.180450439453125
+  },
+  "A1": {
+   "highest": 6.001190185546875,
+   "lowest": 5.759284973144531,
+   "readings": 6,
+   "spread": 0.24190521240234375
+  },
+  "A3": {
+   "highest": 9.160118103027344,
+   "lowest": 8.996253967285156,
+   "readings": 2,
+   "spread": 0.1638641357421875
+  }
+ },
+ "by_option_including_unrecorded_swap": {
+  "A0": {
+   "highest": 8.279438018798828,
+   "lowest": 8.098987579345703,
+   "readings": 9,
+   "spread": 0.180450439453125
+  },
+  "A1": {
+   "highest": 6.042388916015625,
+   "lowest": 5.759284973144531,
+   "readings": 8,
+   "spread": 0.28310394287109375
+  },
+  "A3": {
+   "highest": 9.160118103027344,
+   "lowest": 8.996253967285156,
+   "readings": 4,
+   "spread": 0.1638641357421875
+  }
+ },
+ "comparable_means": "schema x2-cost-v1, E1 installed, four threads, a completed 120 s rung, and a ceiling with swap denied read from the record or from the log beside it and never from the file name",
+ "excluded": [
+  {
+   "host_digest": "82f98147e720227cdfced73c70b68421c6ac085701dc2b604a3c3ee6ed4e2ea6",
+   "memory_available_without_us_gib_before": 19.825458526611328,
+   "option": "A0",
+   "peak_resident_gib": 8.224563598632812,
+   "record": "a0-baseline-2026-12-02/cost-A0-b.json",
+   "swap_state": "unrecorded",
+   "why": "the swap state is not recorded, so this peak is not known to be a peak (the record carries no cgroup memory.swap.max and there is no log beside it)"
+  },
+  {
+   "host_digest": "82f98147e720227cdfced73c70b68421c6ac085701dc2b604a3c3ee6ed4e2ea6",
+   "memory_available_without_us_gib_before": 19.919933319091797,
+   "option": "A0",
+   "peak_resident_gib": 8.241012573242188,
+   "record": "a0-baseline-2026-12-02/cost-A0-no-ceiling.json",
+   "swap_state": "unrecorded",
+   "why": "the swap state is not recorded, so this peak is not known to be a peak (the record carries no cgroup memory.swap.max and there is no log beside it)"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 19.934444427490234,
+   "option": "A0",
+   "peak_resident_gib": 8.257179260253906,
+   "record": "a0-baseline-2026-12-02/cost-A0.json",
+   "swap_state": "unrecorded",
+   "why": "the swap state is not recorded, so this peak is not known to be a peak (the record carries no cgroup memory.swap.max and there is no log beside it)"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 12.530197143554688,
+   "option": "A1",
+   "peak_resident_gib": 5.8238983154296875,
+   "record": "a1-fixed/cost-120s-A1-2.json",
+   "swap_state": "permitted",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 12.501384735107422,
+   "option": "A1",
+   "peak_resident_gib": 5.849689483642578,
+   "record": "a1-fixed/cost-120s-A1-3.json",
+   "swap_state": "permitted",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 12.494823455810547,
+   "option": "A1",
+   "peak_resident_gib": 5.819141387939453,
+   "record": "a1-fixed/cost-120s-A1-4.json",
+   "swap_state": "permitted",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.559341430664062,
+   "option": "A0",
+   "peak_resident_gib": 8.204715728759766,
+   "record": "a1a3-redo/cost-120s-A0-2.json",
+   "swap_state": "permitted",
+   "why": "measured at 2 threads"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.367401123046875,
+   "option": "A0",
+   "peak_resident_gib": 7.659538269042969,
+   "record": "a1a3-redo/cost-120s-A0-3.json",
+   "swap_state": "permitted",
+   "why": "measured at 3 threads"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.23580551147461,
+   "option": "A0",
+   "peak_resident_gib": 7.781116485595703,
+   "record": "a1a3-redo/cost-120s-A0-4.json",
+   "swap_state": "permitted",
+   "why": "swap was permitted, so the peak is a lower bound and not a peak (its log header names no ceiling and no swap clause)"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.605594635009766,
+   "option": "A3",
+   "peak_resident_gib": 7.928134918212891,
+   "record": "a1a3-redo/cost-120s-A3-2.json",
+   "swap_state": "permitted",
+   "why": "measured at 2 threads"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.61709213256836,
+   "option": "A3",
+   "peak_resident_gib": 7.703895568847656,
+   "record": "a1a3-redo/cost-120s-A3-3.json",
+   "swap_state": "permitted",
+   "why": "measured at 3 threads"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.576168060302734,
+   "option": "A3",
+   "peak_resident_gib": 8.398845672607422,
+   "record": "a1a3-redo/cost-120s-A3-4.json",
+   "swap_state": "permitted",
+   "why": "swap was permitted, so the peak is a lower bound and not a peak (its log header names no ceiling and no swap clause)"
+  },
+  {
+   "host_digest": "82f98147e720227cdfced73c70b68421c6ac085701dc2b604a3c3ee6ed4e2ea6",
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": null,
+   "record": "ladders-2026-12-02/cost-A0-no-e1.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": "82f98147e720227cdfced73c70b68421c6ac085701dc2b604a3c3ee6ed4e2ea6",
+   "memory_available_without_us_gib_before": 19.838973999023438,
+   "option": "A1",
+   "peak_resident_gib": 6.042388916015625,
+   "record": "ladders-2026-12-02/cost-A1-b.json",
+   "swap_state": "unrecorded",
+   "why": "the swap state is not recorded, so this peak is not known to be a peak (the record carries no cgroup memory.swap.max and there is no log beside it)"
+  },
+  {
+   "host_digest": "82f98147e720227cdfced73c70b68421c6ac085701dc2b604a3c3ee6ed4e2ea6",
+   "memory_available_without_us_gib_before": 19.93169403076172,
+   "option": "A1",
+   "peak_resident_gib": 5.850040435791016,
+   "record": "ladders-2026-12-02/cost-A1.json",
+   "swap_state": "unrecorded",
+   "why": "the swap state is not recorded, so this peak is not known to be a peak (the record carries no cgroup memory.swap.max and there is no log beside it)"
+  },
+  {
+   "host_digest": "82f98147e720227cdfced73c70b68421c6ac085701dc2b604a3c3ee6ed4e2ea6",
+   "memory_available_without_us_gib_before": 19.664165496826172,
+   "option": "A3",
+   "peak_resident_gib": 9.014156341552734,
+   "record": "ladders-2026-12-02/cost-A3-b.json",
+   "swap_state": "unrecorded",
+   "why": "the swap state is not recorded, so this peak is not known to be a peak (the record carries no cgroup memory.swap.max and there is no log beside it)"
+  },
+  {
+   "host_digest": "82f98147e720227cdfced73c70b68421c6ac085701dc2b604a3c3ee6ed4e2ea6",
+   "memory_available_without_us_gib_before": 19.73208236694336,
+   "option": "A3",
+   "peak_resident_gib": 9.009586334228516,
+   "record": "ladders-2026-12-02/cost-A3.json",
+   "swap_state": "unrecorded",
+   "why": "the swap state is not recorded, so this peak is not known to be a peak (the record carries no cgroup memory.swap.max and there is no log beside it)"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": null,
+   "record": "no-hook-arm/no-e1-A0-60.json",
+   "swap_state": "denied",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.676025390625,
+   "option": "A1",
+   "peak_resident_gib": 5.631324768066406,
+   "record": "no-hook-arm/no-e1-A1-120.json",
+   "swap_state": "denied",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": null,
+   "option": "A1",
+   "peak_resident_gib": null,
+   "record": "no-hook-arm/no-e1-A1-60.json",
+   "swap_state": "denied",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": null,
+   "record": "retake-2026-12-05/cost-A0-no-ceiling-swap-denied-30s-redo.json",
+   "swap_state": "denied",
+   "why": "no completed 120 s rung"
+  },
+  {
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_without_us_gib_before": 12.162330627441406,
+   "option": "A0",
+   "peak_resident_gib": 7.708049774169922,
+   "record": "retake-2026-12-05/cost-A0-no-ceiling.json",
+   "swap_state": "permitted",
+   "why": "swap was permitted, so the peak is a lower bound and not a peak (the record reports cgroup memory.swap.max of 'max')"
+  },
+  {
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": null,
+   "record": "retake-2026-12-05/cost-A0-no-e1.json",
+   "swap_state": "denied",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": null,
+   "record": "retake-2026-12-05/cost-A0-not-a-measurement.json",
+   "swap_state": "denied",
+   "why": "no completed 120 s rung"
+  },
+  {
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": null,
+   "record": "retake-2026-12-05/first-attempt-wrong-output-path/cost-A0-not-a-measurement.json",
+   "swap_state": "denied",
+   "why": "no completed 120 s rung"
+  },
+  {
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": null,
+   "record": "rung-spread-quiet-2026-12-05/cost-A0-gate-not-a-measurement.json",
+   "swap_state": "denied",
+   "why": "no completed 120 s rung"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": 7.401237487792969,
+   "record": "trim-cell/cost-A0-1.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": 8.008304595947266,
+   "record": "trim-cell/cost-A0-2.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.109748840332031,
+   "option": "A0",
+   "peak_resident_gib": 7.771259307861328,
+   "record": "trim-cell/cost-A0-3.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.368816375732422,
+   "option": "A0",
+   "peak_resident_gib": 7.771507263183594,
+   "record": "trim-cell/cost-A0-4.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.367271423339844,
+   "option": "A0",
+   "peak_resident_gib": 7.463966369628906,
+   "record": "trim-cell/cost-A0-5.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.523963928222656,
+   "option": "A0",
+   "peak_resident_gib": 7.615898132324219,
+   "record": "trim-cell/cost-A0-6.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.482585906982422,
+   "option": "A0",
+   "peak_resident_gib": 7.807468414306641,
+   "record": "trim-cell/cost-A0-7.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.596485137939453,
+   "option": "A0",
+   "peak_resident_gib": 7.800899505615234,
+   "record": "trim-cell/cost-A0-8.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": 8.298431396484375,
+   "record": "trim-cell/cost-A0-trim-1.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": null,
+   "option": "A0",
+   "peak_resident_gib": 7.496131896972656,
+   "record": "trim-cell/cost-A0-trim-2.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.25229263305664,
+   "option": "A0",
+   "peak_resident_gib": 7.498271942138672,
+   "record": "trim-cell/cost-A0-trim-3.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.394367218017578,
+   "option": "A0",
+   "peak_resident_gib": 7.974163055419922,
+   "record": "trim-cell/cost-A0-trim-4.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.546607971191406,
+   "option": "A0",
+   "peak_resident_gib": 7.570606231689453,
+   "record": "trim-cell/cost-A0-trim-5.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.47412109375,
+   "option": "A0",
+   "peak_resident_gib": 7.561683654785156,
+   "record": "trim-cell/cost-A0-trim-6.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.524436950683594,
+   "option": "A0",
+   "peak_resident_gib": 7.932270050048828,
+   "record": "trim-cell/cost-A0-trim-7.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  },
+  {
+   "host_digest": null,
+   "memory_available_without_us_gib_before": 13.509231567382812,
+   "option": "A0",
+   "peak_resident_gib": 7.772541046142578,
+   "record": "trim-cell/cost-A0-trim-8.json",
+   "swap_state": "unrecorded",
+   "why": "the release memory hook is not installed, which is a different arm"
+  }
+ ],
+ "frames_at_120s": [
+  5999
+ ],
+ "hosts_in_that_wider_tier": {
+  "A0": {
+   "no host block, and above this host": 1,
+   "no host block, and within it": 0,
+   "with another": 2,
+   "with this digest": 6
+  },
+  "A1": {
+   "no host block, and above this host": 0,
+   "no host block, and within it": 1,
+   "with another": 2,
+   "with this digest": 5
+  },
+  "A3": {
+   "no host block, and above this host": 0,
+   "no host block, and within it": 0,
+   "with another": 2,
+   "with this digest": 2
+  }
+ },
+ "hosts_in_the_headline_tier": {
+  "A0": {
+   "no host block, and above this host": 0,
+   "no host block, and within it": 0,
+   "with another": 0,
+   "with this digest": 6
+  },
+  "A1": {
+   "no host block, and above this host": 0,
+   "no host block, and within it": 1,
+   "with another": 0,
+   "with this digest": 5
+  },
+  "A3": {
+   "no host block, and above this host": 0,
+   "no host block, and within it": 0,
+   "with another": 0,
+   "with this digest": 2
+  }
+ },
+ "readings": [
+  {
+   "frames_at_120s": 5999,
+   "host_digest": null,
+   "memory_available_gib_before": 10.35629653930664,
+   "memory_available_without_us_gib_before": 13.50686264038086,
+   "option": "A1",
+   "peak_before_work_gib": 3.1505661010742188,
+   "peak_resident_gib": 5.823192596435547,
+   "record": "a1a3-redo/cost-120s-A1-4-quiet.json",
+   "swap_in_use_mib_before": 927.84375,
+   "swap_state": "denied",
+   "swap_state_read_from": "its log header names a ceiling with no swap",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 9.067874908447266,
+   "memory_available_without_us_gib_before": 12.19314956665039,
+   "option": "A0",
+   "peak_before_work_gib": 3.125274658203125,
+   "peak_resident_gib": 8.240020751953125,
+   "record": "retake-2026-12-05/cost-A0-b.json",
+   "swap_in_use_mib_before": 2025.55859375,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 9.118057250976562,
+   "memory_available_without_us_gib_before": 12.274452209472656,
+   "option": "A0",
+   "peak_before_work_gib": 3.1563949584960938,
+   "peak_resident_gib": 8.20859146118164,
+   "record": "retake-2026-12-05/cost-A0-no-ceiling-swap-denied.json",
+   "swap_in_use_mib_before": 2524.5625,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 9.316829681396484,
+   "memory_available_without_us_gib_before": 12.42447280883789,
+   "option": "A0",
+   "peak_before_work_gib": 3.1076431274414062,
+   "peak_resident_gib": 8.227828979492188,
+   "record": "retake-2026-12-05/cost-A0.json",
+   "swap_in_use_mib_before": 2298.859375,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 9.115779876708984,
+   "memory_available_without_us_gib_before": 12.19814682006836,
+   "option": "A1",
+   "peak_before_work_gib": 3.082366943359375,
+   "peak_resident_gib": 6.001190185546875,
+   "record": "retake-2026-12-05/cost-A1-b.json",
+   "swap_in_use_mib_before": 2023.96484375,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 9.034717559814453,
+   "memory_available_without_us_gib_before": 12.15765380859375,
+   "option": "A1",
+   "peak_before_work_gib": 3.122936248779297,
+   "peak_resident_gib": 5.805469512939453,
+   "record": "retake-2026-12-05/cost-A1.json",
+   "swap_in_use_mib_before": 2052.27734375,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 8.481006622314453,
+   "memory_available_without_us_gib_before": 12.492767333984375,
+   "option": "A3",
+   "peak_before_work_gib": 4.011760711669922,
+   "peak_resident_gib": 9.160118103027344,
+   "record": "retake-2026-12-05/cost-A3-b.json",
+   "swap_in_use_mib_before": 2580.19140625,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 7.989948272705078,
+   "memory_available_without_us_gib_before": 12.163333892822266,
+   "option": "A3",
+   "peak_before_work_gib": 4.1733856201171875,
+   "peak_resident_gib": 8.996253967285156,
+   "record": "retake-2026-12-05/cost-A3.json",
+   "swap_in_use_mib_before": 2050.7734375,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 8.959712982177734,
+   "memory_available_without_us_gib_before": 11.884227752685547,
+   "option": "A0",
+   "peak_before_work_gib": 2.9245147705078125,
+   "peak_resident_gib": 8.126060485839844,
+   "record": "rung-spread-quiet-2026-12-05/cost-A0-q1.json",
+   "swap_in_use_mib_before": 2762.34765625,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 8.54989242553711,
+   "memory_available_without_us_gib_before": 11.83102035522461,
+   "option": "A0",
+   "peak_before_work_gib": 3.2811279296875,
+   "peak_resident_gib": 8.279438018798828,
+   "record": "rung-spread-quiet-2026-12-05/cost-A0-q2.json",
+   "swap_in_use_mib_before": 2574.984375,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 8.98641586303711,
+   "memory_available_without_us_gib_before": 12.03033447265625,
+   "option": "A0",
+   "peak_before_work_gib": 3.0439186096191406,
+   "peak_resident_gib": 8.098987579345703,
+   "record": "rung-spread-quiet-2026-12-05/cost-A0-q3.json",
+   "swap_in_use_mib_before": 2725.296875,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 8.643043518066406,
+   "memory_available_without_us_gib_before": 11.811149597167969,
+   "option": "A1",
+   "peak_before_work_gib": 3.1681060791015625,
+   "peak_resident_gib": 5.759284973144531,
+   "record": "rung-spread-quiet-2026-12-05/cost-A1-q1.json",
+   "swap_in_use_mib_before": 2579.765625,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 8.711067199707031,
+   "memory_available_without_us_gib_before": 11.856761932373047,
+   "option": "A1",
+   "peak_before_work_gib": 3.144733428955078,
+   "peak_resident_gib": 5.8708038330078125,
+   "record": "rung-spread-quiet-2026-12-05/cost-A1-q2.json",
+   "swap_in_use_mib_before": 2571.73828125,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  },
+  {
+   "frames_at_120s": 5999,
+   "host_digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6",
+   "memory_available_gib_before": 8.685802459716797,
+   "memory_available_without_us_gib_before": 12.050338745117188,
+   "option": "A1",
+   "peak_before_work_gib": 3.3645362854003906,
+   "peak_resident_gib": 5.880191802978516,
+   "record": "rung-spread-quiet-2026-12-05/cost-A1-q3.json",
+   "swap_in_use_mib_before": 2690.46484375,
+   "swap_state": "denied",
+   "swap_state_read_from": "the record reports cgroup memory.swap.max of 0",
+   "threads": 4
+  }
+ ],
+ "records_read": 304,
+ "schema_version": "x2-rung-census-v1",
+ "what": "every comparable 120 s reading held by this module on 5 December 2026",
+ "what_the_host_counts_mean": "A reading with no host block whose machine_before reports more memory available without us than this host has in total, 15.52 GiB from the committed block, is a reading of the other configuration of this machine. The wider tier therefore pools two configurations, which contrib/X2/AMENDMENT-14.md allows for a memory figure and only with the retake that measured it: 46 of 46 feature digests identical and the arm nearest the ceiling 9.351 against 9.354 GiB. It does not allow it for a time figure."
+}

@@ -1,0 +1,217 @@
+{
+ "against_the_spread": "not decidable, the difference is 0.07 times the spread",
+ "amendment": "AMENDMENT-6.md, size fixed before the runs",
+ "by_arm": {
+  "plain": {
+   "mean_gib": 7.7050676345825195,
+   "n": 8,
+   "replicates": [
+    {
+     "file": "cost-A0-1.json",
+     "foreign_above_1_gib": null,
+     "memory_available_without_us_gib": null,
+     "peak_gib": 7.401237487792969,
+     "replicate": "1",
+     "seconds": 173.00989369300004,
+     "swap_out_pages_per_second": null
+    },
+    {
+     "file": "cost-A0-2.json",
+     "foreign_above_1_gib": null,
+     "memory_available_without_us_gib": null,
+     "peak_gib": 8.008304595947266,
+     "replicate": "2",
+     "seconds": 186.26981608899996,
+     "swap_out_pages_per_second": null
+    },
+    {
+     "file": "cost-A0-3.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.109748840332031,
+     "peak_gib": 7.771259307861328,
+     "replicate": "3",
+     "seconds": 163.71727482400092,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-4.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.368816375732422,
+     "peak_gib": 7.771507263183594,
+     "replicate": "4",
+     "seconds": 155.05790685000102,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-5.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.367271423339844,
+     "peak_gib": 7.463966369628906,
+     "replicate": "5",
+     "seconds": 160.45757946899903,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-6.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.523963928222656,
+     "peak_gib": 7.615898132324219,
+     "replicate": "6",
+     "seconds": 157.25894635199802,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-7.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.482585906982422,
+     "peak_gib": 7.807468414306641,
+     "replicate": "7",
+     "seconds": 155.01528961800068,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-8.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.596485137939453,
+     "peak_gib": 7.800899505615234,
+     "replicate": "8",
+     "seconds": 154.5447810959995,
+     "swap_out_pages_per_second": 0.0
+    }
+   ],
+   "spread_gib": 0.6070671081542969
+  },
+  "trim": {
+   "mean_gib": 7.763012409210205,
+   "n": 8,
+   "replicates": [
+    {
+     "file": "cost-A0-trim-1.json",
+     "foreign_above_1_gib": null,
+     "memory_available_without_us_gib": null,
+     "peak_gib": 8.298431396484375,
+     "replicate": "1",
+     "seconds": 176.53623109199998,
+     "swap_out_pages_per_second": null
+    },
+    {
+     "file": "cost-A0-trim-2.json",
+     "foreign_above_1_gib": null,
+     "memory_available_without_us_gib": null,
+     "peak_gib": 7.496131896972656,
+     "replicate": "2",
+     "seconds": 191.33532313399996,
+     "swap_out_pages_per_second": null
+    },
+    {
+     "file": "cost-A0-trim-3.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.25229263305664,
+     "peak_gib": 7.498271942138672,
+     "replicate": "3",
+     "seconds": 158.18982821600002,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-trim-4.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.394367218017578,
+     "peak_gib": 7.974163055419922,
+     "replicate": "4",
+     "seconds": 157.5405616450007,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-trim-5.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.546607971191406,
+     "peak_gib": 7.570606231689453,
+     "replicate": "5",
+     "seconds": 163.9095343400004,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-trim-6.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.47412109375,
+     "peak_gib": 7.561683654785156,
+     "replicate": "6",
+     "seconds": 156.52620828699946,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-trim-7.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.524436950683594,
+     "peak_gib": 7.932270050048828,
+     "replicate": "7",
+     "seconds": 156.167346481001,
+     "swap_out_pages_per_second": 0.0
+    },
+    {
+     "file": "cost-A0-trim-8.json",
+     "foreign_above_1_gib": 0,
+     "memory_available_without_us_gib": 13.509231567382812,
+     "peak_gib": 7.772541046142578,
+     "replicate": "8",
+     "seconds": 155.25543473300058,
+     "swap_out_pages_per_second": 0.0
+    }
+   ],
+   "spread_gib": 0.8022994995117188
+  }
+ },
+ "by_order": {
+  "disjoint": false,
+  "pairs": 64,
+  "pairs_where_the_trim_is_lower": 29,
+  "share": 0.453125
+ },
+ "difference_gib": 0.05794477462768555,
+ "exploratory": true,
+ "outside_the_default_profile_rule": true,
+ "quantity": "the peak of the whole call at 120 s, measured without probes",
+ "schema_version": "x2-trim-cell-v1",
+ "with_recorded_conditions_only": {
+  "difference_gib": 0.013089497884114287,
+  "plain": {
+   "foreign_above_1_gib": [
+    0
+   ],
+   "mean_gib": 7.705166498819987,
+   "memory_available_without_us_gib": [
+    13.11,
+    13.37,
+    13.37,
+    13.52,
+    13.48,
+    13.6
+   ],
+   "n": 6,
+   "spread_gib": 0.3435020446777344,
+   "swap_out_pages_per_second": [
+    0.0
+   ]
+  },
+  "ratio_to_the_spread": 0.027505237056987108,
+  "trim": {
+   "foreign_above_1_gib": [
+    0
+   ],
+   "mean_gib": 7.718255996704102,
+   "memory_available_without_us_gib": [
+    13.25,
+    13.39,
+    13.55,
+    13.47,
+    13.52,
+    13.51
+   ],
+   "n": 6,
+   "spread_gib": 0.47589111328125,
+   "swap_out_pages_per_second": [
+    0.0
+   ]
+  }
+ }
+}

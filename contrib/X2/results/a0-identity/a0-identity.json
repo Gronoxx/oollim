@@ -1,0 +1,108 @@
+{
+ "answer": "yes, to the bit, in all four blocks of all twenty recordings",
+ "first_reading_before_the_cast_was_fixed": {
+  "cause": "this runner cast the release vector to float32. The release emits float64, because it concatenates three float32 pooled blocks with the float64 phone diagnostics. The three encoder blocks agreed to the bit either way, since their float64 values in the store carry nothing beyond the float32 the pooling produced.",
+  "refuted_hypothesis": "reduction order under a different thread count. The scalar reductions over the whole time axis, columns 0 to 4, agreed exactly, and the columns that differed were those dividing an integer by the duration or by the token count.",
+  "test": {
+   "ipa_columns_differing": 9,
+   "ipa_max_abs_difference": 2.106e-07
+  },
+  "train": {
+   "ipa_columns_differing": 9,
+   "ipa_max_abs_difference": 2.369e-07
+  }
+ },
+ "question": "is the X4 store the A0 of X2?",
+ "readings": {
+  "test": {
+   "bitwise_identical": true,
+   "by_block": {
+    "ipa": {
+     "max_abs_difference": 0.0,
+     "recordings_identical": 10,
+     "width": 17
+    },
+    "phoneticxeus": {
+     "max_abs_difference": 0.0,
+     "recordings_identical": 10,
+     "width": 2048
+    },
+    "xeus": {
+     "max_abs_difference": 0.0,
+     "recordings_identical": 10,
+     "width": 2048
+    },
+    "xlsr": {
+     "max_abs_difference": 0.0,
+     "recordings_identical": 10,
+     "width": 2048
+    }
+   },
+   "max_abs_difference": 0.0,
+   "recording_ids": [
+    "000030012",
+    "001200146",
+    "009810029",
+    "011560192",
+    "015010004",
+    "022520226",
+    "029370015",
+    "050290126",
+    "081530002",
+    "096100011"
+   ],
+   "recordings": 10,
+   "recordings_identical": 10,
+   "store": "test-features"
+  },
+  "train": {
+   "bitwise_identical": true,
+   "by_block": {
+    "ipa": {
+     "max_abs_difference": 0.0,
+     "recordings_identical": 10,
+     "width": 17
+    },
+    "phoneticxeus": {
+     "max_abs_difference": 0.0,
+     "recordings_identical": 10,
+     "width": 2048
+    },
+    "xeus": {
+     "max_abs_difference": 0.0,
+     "recordings_identical": 10,
+     "width": 2048
+    },
+    "xlsr": {
+     "max_abs_difference": 0.0,
+     "recordings_identical": 10,
+     "width": 2048
+    }
+   },
+   "max_abs_difference": 0.0,
+   "recording_ids": [
+    "000050003",
+    "001040022",
+    "010120008",
+    "013360001",
+    "021680007",
+    "024500006",
+    "030830001",
+    "054140003",
+    "080020001",
+    "096140002"
+   ],
+   "recordings": 10,
+   "recordings_identical": 10,
+   "store": "train-features"
+  }
+ },
+ "rule_for_the_sample": {
+  "fixed": "before any figure was read",
+  "test": "test[::250][:10]",
+  "train": "train[::200][:10]"
+ },
+ "schema_version": "x2-a0-identity-v1",
+ "threads": 4,
+ "threads_source": "notes C9 and C10 of the extraction protocol record four for the store"
+}

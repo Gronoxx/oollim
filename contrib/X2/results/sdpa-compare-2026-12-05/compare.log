@@ -1,0 +1,9 @@
+self-check ok: 7 cases, a planted feature difference moves a prediction by 4.282e-08
+  xeus           largest 0.000000e+00  median 0.000000e+00  rows at exactly zero 2500 of 2500
+  xlsr           largest 0.000000e+00  median 0.000000e+00  rows at exactly zero 2500 of 2500
+  phoneticxeus   largest 0.000000e+00  median 0.000000e+00  rows at exactly zero 2500 of 2500
+  ipa            largest 0.000000e+00  median 0.000000e+00  rows at exactly zero 2500 of 2500
+  accuracy       largest 0.000000e+00  0.000 per cent of the release threshold  over it 0 of 2500
+  fluency        largest 0.000000e+00  0.000 per cent of the release threshold  over it 0 of 2500
+  prosody        largest 0.000000e+00  0.000 per cent of the release threshold  over it 0 of 2500
+written: <repo>/work/x2-products/sdpa-compare-2026-12-05/comparison.json  recordings 2500

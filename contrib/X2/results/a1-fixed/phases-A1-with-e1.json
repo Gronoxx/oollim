@@ -1,0 +1,200 @@
+{
+ "by_duration": {
+  "120": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.651683807373047,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "attention_forwards_at_start": 133,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.629432678222656,
+     "hwm_kb": 5902888,
+     "instances_patched_by_the_option_at_start": 133,
+     "instances_patched_by_the_option_in_this_phase": 19,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 2.3331260681152344,
+     "rss_after_trim_kb": 928264,
+     "rss_before_gib": 0.9082374572753906,
+     "rss_before_kb": 952356,
+     "rss_before_trim_kb": 3374724
+    },
+    "xeus": {
+     "attention_forwards_at_start": 114,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.651683807373047,
+     "hwm_kb": 5926220,
+     "instances_patched_by_the_option_at_start": 114,
+     "instances_patched_by_the_option_in_this_phase": 19,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 2.4308395385742188,
+     "rss_after_trim_kb": 955280,
+     "rss_before_gib": 0.9046058654785156,
+     "rss_before_kb": 948548,
+     "rss_before_trim_kb": 3504200
+    },
+    "xlsr": {
+     "attention_forwards_at_start": 133,
+     "attention_forwards_in_this_phase": 0,
+     "hwm_gib": 3.6978912353515625,
+     "hwm_kb": 3877520,
+     "instances_patched_by_the_option_at_start": 133,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 1.6149024963378906,
+     "rss_after_trim_kb": 952356,
+     "rss_before_gib": 0.9110260009765625,
+     "rss_before_kb": 955280,
+     "rss_before_trim_kb": 2645704
+    }
+   },
+   "trim": {
+    "boundaries_where_glibc_said_it_released": 4,
+    "calls": 4,
+    "returned_in_total_gib": 6.378868103027344
+   }
+  },
+  "15": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.167720794677734,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "attention_forwards_at_start": 57,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.140411376953125,
+     "hwm_kb": 5390112,
+     "instances_patched_by_the_option_at_start": 57,
+     "instances_patched_by_the_option_in_this_phase": 19,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 2.1869583129882812,
+     "rss_after_trim_kb": 896400,
+     "rss_before_gib": 0.8566169738769531,
+     "rss_before_kb": 898228,
+     "rss_before_trim_kb": 3189592
+    },
+    "xeus": {
+     "attention_forwards_at_start": 38,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.167720794677734,
+     "hwm_kb": 5418748,
+     "instances_patched_by_the_option_at_start": 38,
+     "instances_patched_by_the_option_in_this_phase": 19,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 2.1826400756835938,
+     "rss_after_trim_kb": 898136,
+     "rss_before_gib": 0.8574409484863281,
+     "rss_before_kb": 899092,
+     "rss_before_trim_kb": 3186800
+    },
+    "xlsr": {
+     "attention_forwards_at_start": 57,
+     "attention_forwards_in_this_phase": 0,
+     "hwm_gib": 3.0384140014648438,
+     "hwm_kb": 3186008,
+     "instances_patched_by_the_option_at_start": 57,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 0.5223464965820312,
+     "rss_after_trim_kb": 898228,
+     "rss_before_gib": 0.8565292358398438,
+     "rss_before_kb": 898136,
+     "rss_before_trim_kb": 1445948
+    }
+   },
+   "trim": {
+    "boundaries_where_glibc_said_it_released": 4,
+    "calls": 4,
+    "returned_in_total_gib": 4.891944885253906
+   }
+  },
+  "60": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.200927734375,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "attention_forwards_at_start": 95,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.174934387207031,
+     "hwm_kb": 5426312,
+     "instances_patched_by_the_option_at_start": 95,
+     "instances_patched_by_the_option_in_this_phase": 19,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 2.1396751403808594,
+     "rss_after_trim_kb": 915084,
+     "rss_before_gib": 0.8876113891601562,
+     "rss_before_kb": 930728,
+     "rss_before_trim_kb": 3158696
+    },
+    "xeus": {
+     "attention_forwards_at_start": 76,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.200927734375,
+     "hwm_kb": 5453568,
+     "instances_patched_by_the_option_at_start": 76,
+     "instances_patched_by_the_option_in_this_phase": 19,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 2.3002891540527344,
+     "rss_after_trim_kb": 932792,
+     "rss_before_gib": 0.8888359069824219,
+     "rss_before_kb": 932012,
+     "rss_before_trim_kb": 3344820
+    },
+    "xlsr": {
+     "attention_forwards_at_start": 95,
+     "attention_forwards_in_this_phase": 0,
+     "hwm_gib": 3.7803268432617188,
+     "hwm_kb": 3963960,
+     "instances_patched_by_the_option_at_start": 95,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "malloc_trim_said_released": 1,
+     "returned_by_trim_gib": 1.7179450988769531,
+     "rss_after_trim_kb": 930728,
+     "rss_before_gib": 0.8895797729492188,
+     "rss_before_kb": 932792,
+     "rss_before_trim_kb": 2732124
+    }
+   },
+   "trim": {
+    "boundaries_where_glibc_said_it_released": 4,
+    "calls": 4,
+    "returned_in_total_gib": 6.157909393310547
+   }
+  }
+ },
+ "e1": {
+  "attention_forwards": 152,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_installed": true,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "instances_patched_by_the_end": 152,
+ "instances_patched_in_total": 114,
+ "option": "A1",
+ "option_record": {
+  "already_patched": 152,
+  "models_walked": 16,
+  "patched": 152,
+  "refused": 0
+ },
+ "phase_order": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus"
+ ],
+ "replicates_per_duration": 1,
+ "schema_version": "x2-phase-peaks-v1",
+ "threads": 4,
+ "trim_at_every_boundary": true,
+ "warmup_seconds_discarded": 33.23202059100004
+}

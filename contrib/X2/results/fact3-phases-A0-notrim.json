@@ -1,0 +1,505 @@
+{
+ "by_duration": {
+  "120": {
+   "boundaries_crossed": 4,
+   "peak_gib": 7.716739654541016,
+   "peak_mean_gib": 7.540008544921875,
+   "peak_spread_gib": 0.34490966796875,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "attention_forwards_at_start": 285,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 7.3350067138671875,
+     "hwm_kb": 7691312,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 2.899810791015625,
+     "rss_before_kb": 3040672
+    },
+    "xeus": {
+     "attention_forwards_at_start": 266,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 7.716739654541016,
+     "hwm_kb": 8091588,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 2.640380859375,
+     "rss_before_kb": 2768640
+    },
+    "xlsr": {
+     "attention_forwards_at_start": 285,
+     "attention_forwards_in_this_phase": 0,
+     "hwm_gib": 5.497394561767578,
+     "hwm_kb": 5764436,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 2.8923683166503906,
+     "rss_before_kb": 3032868
+    }
+   },
+   "phases_that_set_the_peak": [
+    "xeus",
+    "xeus",
+    "xeus"
+   ],
+   "replicates": [
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 7.716739654541016,
+     "phase_that_sets_the_peak": "xeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 285,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 7.3350067138671875,
+       "hwm_kb": 7691312,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.899810791015625,
+       "rss_before_kb": 3040672
+      },
+      "xeus": {
+       "attention_forwards_at_start": 266,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 7.716739654541016,
+       "hwm_kb": 8091588,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.640380859375,
+       "rss_before_kb": 2768640
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 285,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 5.497394561767578,
+       "hwm_kb": 5764436,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.8923683166503906,
+       "rss_before_kb": 3032868
+      }
+     }
+    },
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 7.371829986572266,
+     "phase_that_sets_the_peak": "xeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 323,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 7.298561096191406,
+       "hwm_kb": 7653096,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.6487197875976562,
+       "rss_before_kb": 2777384
+      },
+      "xeus": {
+       "attention_forwards_at_start": 304,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 7.371829986572266,
+       "hwm_kb": 7729924,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.1438446044921875,
+       "rss_before_kb": 3296560
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 323,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 5.209400177001953,
+       "hwm_kb": 5462452,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.756145477294922,
+       "rss_before_kb": 2890028
+      }
+     }
+    },
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 7.531455993652344,
+     "phase_that_sets_the_peak": "xeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 361,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 7.210788726806641,
+       "hwm_kb": 7561060,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.6691055297851562,
+       "rss_before_kb": 2798760
+      },
+      "xeus": {
+       "attention_forwards_at_start": 342,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 7.531455993652344,
+       "hwm_kb": 7897304,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.807056427001953,
+       "rss_before_kb": 2943412
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 361,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 5.340373992919922,
+       "hwm_kb": 5599788,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.1046981811523438,
+       "rss_before_kb": 3255512
+      }
+     }
+    }
+   ]
+  },
+  "60": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.181789398193359,
+   "peak_mean_gib": 5.2098846435546875,
+   "peak_spread_gib": 0.04459381103515625,
+   "phase_that_sets_the_peak": "phoneticxeus",
+   "phases": {
+    "phoneticxeus": {
+     "attention_forwards_at_start": 57,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.181789398193359,
+     "hwm_kb": 5433500,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 3.0009765625,
+     "rss_before_kb": 3146752
+    },
+    "xeus": {
+     "attention_forwards_at_start": 38,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.162425994873047,
+     "hwm_kb": 5413196,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 2.9709091186523438,
+     "rss_before_kb": 3115224
+    },
+    "xlsr": {
+     "attention_forwards_at_start": 57,
+     "attention_forwards_in_this_phase": 0,
+     "hwm_gib": 4.176017761230469,
+     "hwm_kb": 4378872,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 3.0008392333984375,
+     "rss_before_kb": 3146608
+    }
+   },
+   "phases_that_set_the_peak": [
+    "phoneticxeus",
+    "xeus",
+    "xeus"
+   ],
+   "replicates": [
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 5.181789398193359,
+     "phase_that_sets_the_peak": "phoneticxeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 57,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.181789398193359,
+       "hwm_kb": 5433500,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.0009765625,
+       "rss_before_kb": 3146752
+      },
+      "xeus": {
+       "attention_forwards_at_start": 38,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.162425994873047,
+       "hwm_kb": 5413196,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.9709091186523438,
+       "rss_before_kb": 3115224
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 57,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 4.176017761230469,
+       "hwm_kb": 4378872,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.0008392333984375,
+       "rss_before_kb": 3146608
+      }
+     }
+    },
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 5.2214813232421875,
+     "phase_that_sets_the_peak": "xeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 95,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.192302703857422,
+       "hwm_kb": 5444524,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.0117568969726562,
+       "rss_before_kb": 3158056
+      },
+      "xeus": {
+       "attention_forwards_at_start": 76,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.2214813232421875,
+       "hwm_kb": 5475120,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.0136375427246094,
+       "rss_before_kb": 3160028
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 95,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 4.186603546142578,
+       "hwm_kb": 4389972,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.0126609802246094,
+       "rss_before_kb": 3159004
+      }
+     }
+    },
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 5.226383209228516,
+     "phase_that_sets_the_peak": "xeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 133,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.095039367675781,
+       "hwm_kb": 5342536,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.9181060791015625,
+       "rss_before_kb": 3059856
+      },
+      "xeus": {
+       "attention_forwards_at_start": 114,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.226383209228516,
+       "hwm_kb": 5480260,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.1138572692871094,
+       "rss_before_kb": 3265116
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 133,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 4.092617034912109,
+       "hwm_kb": 4291420,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 3.0576133728027344,
+       "rss_before_kb": 3206140
+      }
+     }
+    }
+   ]
+  },
+  "90": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.410087585449219,
+   "peak_mean_gib": 5.54598871866862,
+   "peak_spread_gib": 0.2581329345703125,
+   "phase_that_sets_the_peak": "phoneticxeus",
+   "phases": {
+    "phoneticxeus": {
+     "attention_forwards_at_start": 171,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.410087585449219,
+     "hwm_kb": 5672888,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 2.63555908203125,
+     "rss_before_kb": 2763584
+    },
+    "xeus": {
+     "attention_forwards_at_start": 152,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.3976593017578125,
+     "hwm_kb": 5659856,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 1.7588577270507812,
+     "rss_before_kb": 1844296
+    },
+    "xlsr": {
+     "attention_forwards_at_start": 171,
+     "attention_forwards_in_this_phase": 0,
+     "hwm_gib": 4.288913726806641,
+     "hwm_kb": 4497252,
+     "instances_patched_by_the_option_at_start": 0,
+     "instances_patched_by_the_option_in_this_phase": 0,
+     "rss_before_gib": 2.7166595458984375,
+     "rss_before_kb": 2848624
+    }
+   },
+   "phases_that_set_the_peak": [
+    "phoneticxeus",
+    "xeus",
+    "xeus"
+   ],
+   "replicates": [
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 5.410087585449219,
+     "phase_that_sets_the_peak": "phoneticxeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 171,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.410087585449219,
+       "hwm_kb": 5672888,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.63555908203125,
+       "rss_before_kb": 2763584
+      },
+      "xeus": {
+       "attention_forwards_at_start": 152,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.3976593017578125,
+       "hwm_kb": 5659856,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 1.7588577270507812,
+       "rss_before_kb": 1844296
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 171,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 4.288913726806641,
+       "hwm_kb": 4497252,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.7166595458984375,
+       "rss_before_kb": 2848624
+      }
+     }
+    },
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 5.668220520019531,
+     "phase_that_sets_the_peak": "xeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 209,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.465923309326172,
+       "hwm_kb": 5731436,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.6928634643554688,
+       "rss_before_kb": 2823672
+      },
+      "xeus": {
+       "attention_forwards_at_start": 190,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.668220520019531,
+       "hwm_kb": 5943560,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.668537139892578,
+       "rss_before_kb": 2798164
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 209,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 4.377140045166016,
+       "hwm_kb": 4589764,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.6904335021972656,
+       "rss_before_kb": 2821124
+      }
+     }
+    },
+    {
+     "boundaries_crossed": 4,
+     "peak_gib": 5.559658050537109,
+     "phase_that_sets_the_peak": "xeus",
+     "phases": {
+      "phoneticxeus": {
+       "attention_forwards_at_start": 247,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.3739166259765625,
+       "hwm_kb": 5634960,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.616596221923828,
+       "rss_before_kb": 2743700
+      },
+      "xeus": {
+       "attention_forwards_at_start": 228,
+       "attention_forwards_in_this_phase": 19,
+       "hwm_gib": 5.559658050537109,
+       "hwm_kb": 5829724,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.6842308044433594,
+       "rss_before_kb": 2814620
+      },
+      "xlsr": {
+       "attention_forwards_at_start": 247,
+       "attention_forwards_in_this_phase": 0,
+       "hwm_gib": 4.126060485839844,
+       "hwm_kb": 4326488,
+       "instances_patched_by_the_option_at_start": 0,
+       "instances_patched_by_the_option_in_this_phase": 0,
+       "rss_before_gib": 2.4287376403808594,
+       "rss_before_kb": 2546716
+      }
+     }
+    }
+   ]
+  }
+ },
+ "e1": {
+  "attention_forwards": 380,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_installed": true,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "option": "A0",
+ "option_record": {
+  "changed": "nothing",
+  "option": "A0"
+ },
+ "phase_order": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus"
+ ],
+ "replicates_per_duration": 3,
+ "schema_version": "x2-phase-peaks-v1",
+ "threads": 4,
+ "trim_at_every_boundary": false,
+ "warmup_seconds_discarded": 40.657275264995405
+}

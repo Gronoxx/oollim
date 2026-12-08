@@ -1,0 +1,28 @@
+=== equivalence start 2026-11-13T18:09:38-03:00, MemAvailable 10.55 GiB ===
+--- window 20 s ---
+A5 window 20 s: equivalent, 0 cell(s) not equivalent
+written: <scratch>/x2cost/equivalence-a5-20/equivalence.json
+--- window 20 exit 0 at 2026-11-13T18:10:32-03:00 ---
+--- window 10 s ---
+A5 window 10 s: not shown to be equivalent, 2 cell(s) not equivalent
+    accuracy/gender/m/pearson: not shown
+    prosody/gender/m/pearson: not shown
+written: <scratch>/x2cost/equivalence-a5-10/equivalence.json
+--- window 10 exit 0 at 2026-11-13T18:11:26-03:00 ---
+--- window 5 s ---
+A5 window 5 s: not shown to be equivalent, 42 cell(s) not equivalent
+    accuracy/age/under 18/spearman: not shown
+    accuracy/age/under 18/pearson: not shown
+    accuracy/age/under 18/signed_error: not shown, and excludes zero
+    accuracy/age/under 18/smd: not shown, and excludes zero
+    accuracy/age/18 and over/spearman: not shown
+    accuracy/age/18 and over/pearson: not shown
+    accuracy/age/18 and over/signed_error: not shown, and excludes zero
+    accuracy/age/18 and over/smd: not shown, and excludes zero
+    accuracy/age/csd: not shown
+    accuracy/gender/f/spearman: not shown
+    accuracy/gender/f/pearson: not shown, and excludes zero
+    accuracy/gender/f/signed_error: not shown
+written: <scratch>/x2cost/equivalence-a5-5/equivalence.json
+--- window 5 exit 0 at 2026-11-13T18:12:20-03:00 ---
+EQUIVALENCIA_TERMINOU 2026-11-13T18:12:20-03:00

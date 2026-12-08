@@ -1,0 +1,145 @@
+{
+ "schema_version": "x2-persistent-timing-v1",
+ "option": "A0",
+ "window_seconds": null,
+ "option_state": {
+  "option": "A0",
+  "changed": "nothing",
+  "baseline": true
+ },
+ "option_instances_touched": 0,
+ "utterances": 20,
+ "recording_ids": [
+  "000010011",
+  "000010035",
+  "000010053",
+  "000010063",
+  "000010069",
+  "000010075",
+  "000010089",
+  "000010095",
+  "000010106",
+  "000010113",
+  "000010115",
+  "000010121",
+  "000010122",
+  "000010133",
+  "000010135",
+  "000010140",
+  "000010145",
+  "000010149",
+  "000010168",
+  "000010173"
+ ],
+ "manifest": "train-features/manifest.json",
+ "first_utterance_seconds": 46.64917757300282,
+ "seconds_per_utterance_after_the_first": 7.336780328262983,
+ "seconds_per_utterance_including_the_first": 9.302400190499975,
+ "all_seconds": [
+  46.64917757300282,
+  7.913259339002252,
+  7.531692980999651,
+  7.521115862997249,
+  7.264345248993777,
+  7.138508158997865,
+  7.33391318100621,
+  7.232207305001793,
+  6.871666450999328,
+  7.275062139000511,
+  7.316943908001122,
+  7.4794699999984005,
+  7.539710344004561,
+  7.268194683005277,
+  7.447675406998314,
+  7.530588283996622,
+  7.6217185060013435,
+  7.43933133000246,
+  6.773011551995296,
+  6.900411555994651
+ ],
+ "persistent_record": {
+  "builds_avoided": 38,
+  "builds_done": 2,
+  "encoders_held": {},
+  "phonetic_builds_avoided": 19,
+  "phonetic_builds_done": 1
+ },
+ "threads": 4,
+ "scorer_blocks": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus",
+  "ipa"
+ ],
+ "scorer_width": 6161,
+ "extractor_sha256": "c819c6af0cbff5ef591168580e2cdec02345d596cfd43f65c99c3f72cbfa71ee",
+ "machine_before": {
+  "swap_in_use_kb": 2525136,
+  "swap_in_use_mib": 2465.953125,
+  "memory_available_kb": 12235168,
+  "memory_available_gib": 11.668365478515625,
+  "own_rss_kb": 21932,
+  "own_rss_gib": 0.020915985107421875,
+  "memory_available_without_us_kb": 12257100,
+  "memory_available_without_us_gib": 11.689281463623047,
+  "foreign_processes_above_1_gib": []
+ },
+ "machine_after": {
+  "swap_in_use_kb": 2556900,
+  "swap_in_use_mib": 2496.97265625,
+  "memory_available_kb": 9398248,
+  "memory_available_gib": 8.962867736816406,
+  "own_rss_kb": 3300864,
+  "own_rss_gib": 3.14794921875,
+  "memory_available_without_us_kb": 12699112,
+  "memory_available_without_us_gib": 12.110816955566406,
+  "foreign_processes_above_1_gib": []
+ },
+ "is_measurement": true,
+ "times_are_for_this_host": true,
+ "host": {
+  "schema_version": "host-facts-v1",
+  "kernel": "Linux 6.18.44-1-lts",
+  "cpu": {
+   "model": "Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz",
+   "sockets": 1,
+   "cores": 6,
+   "threads": 12,
+   "instruction_sets": {
+    "avx": true,
+    "avx2": true,
+    "avx512f": false,
+    "avx512_vnni": false,
+    "avx_vnni": false,
+    "f16c": true,
+    "fma": true
+   }
+  },
+  "memory": {
+   "total_gib": 15.52,
+   "swap_total_gib": 11.88
+  },
+  "gpu": {
+   "read": true,
+   "cards": [
+    {
+     "name": "NVIDIA GeForce GTX 1660 SUPER",
+     "memory_total_mib": 6144,
+     "driver": "610.57.04",
+     "compute_capability": "7.5"
+    }
+   ]
+  },
+  "digest": "6f52df7545d5ad6653d2b023c36240ab4293767b214580292e283534a9e0afd6"
+ },
+ "host_block": "HOST.json",
+ "verify_once": {
+  "enabled": false,
+  "calls": 0,
+  "misses": 0,
+  "bytes": 0
+ },
+ "card_was_idle_before_and_after": true,
+ "note": "the first utterance carries the cold page cache and the two encoder builds this path does once, so it is reported separately rather than dropped, since dropping it would be a choice made inside the data",
+ "what_the_control_is": "the block comparison against the release store is the control for a pass of an option that leaves some block untouched. It cannot be the control for one that leaves none, and UNTOUCHED_BY gives () for A3 and A5 for that reason. So the control here is the installer receipt, option_instances_touched, which is refused when it is zero for any option other than A0."
+}

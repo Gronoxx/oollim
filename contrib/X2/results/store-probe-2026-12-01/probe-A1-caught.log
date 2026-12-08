@@ -1,0 +1,27 @@
+=== probe-A1-caught start 2026-12-01T13:27:33-03:00, MemAvailable 18.88 GiB ===
+the three encoders are held across calls, re-checked against train-features as the pass runs
+scorer built from extractor.json, blocks ['xeus', 'xlsr', 'phoneticxeus', 'ipa'], width 6161
+checking xeus, xlsr, phoneticxeus, ipa against train-features every 1 recordings
+<repo>/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Loading weights:   0%|          | 0/422 [00:00<?, ?it/s]Loading weights: 100%|██████████| 422/422 [00:00<00:00, 27617.79it/s]
+[transformers] [1mWav2Vec2Model LOAD REPORT[0m from: <repo>/speech/resources/xlsr-300m
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+project_hid.weight           | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+project_hid.bias             | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Traceback (most recent call last):
+  File "<repo>/contrib/X2/extract_option.py", line 1043, in <module>
+    main()
+  File "<repo>/contrib/X2/extract_option.py", line 856, in main
+    raise ValueError(
+ValueError: the xeus block of 000010011 differs from the reference store by 1.907e-06, and A1 does not touch that block. Either the option reaches further than the table in this module says, or the store and this runner disagree. The pass stops here rather than writing features nobody can place.
+=== probe-A1-caught exit 1 at 2026-12-01T13:28:05-03:00 ===

@@ -1,0 +1,75 @@
+{
+ "by_duration": {
+  "15": {
+   "boundaries_crossed": 4,
+   "peak_gib": 5.389549255371094,
+   "phase_that_sets_the_peak": "xeus",
+   "phases": {
+    "phoneticxeus": {
+     "attention_forwards_at_start": 57,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.349224090576172,
+     "hwm_kb": 5609068,
+     "instances_patched_by_the_option_at_start": 922,
+     "instances_patched_by_the_option_in_this_phase": 212,
+     "rss_before_gib": 2.6296615600585938,
+     "rss_before_kb": 2757400
+    },
+    "xeus": {
+     "attention_forwards_at_start": 38,
+     "attention_forwards_in_this_phase": 19,
+     "hwm_gib": 5.389549255371094,
+     "hwm_kb": 5651352,
+     "instances_patched_by_the_option_at_start": 567,
+     "instances_patched_by_the_option_in_this_phase": 210,
+     "rss_before_gib": 2.629405975341797,
+     "rss_before_kb": 2757132
+    },
+    "xlsr": {
+     "attention_forwards_at_start": 57,
+     "attention_forwards_in_this_phase": 0,
+     "hwm_gib": 3.917816162109375,
+     "hwm_kb": 4108128,
+     "instances_patched_by_the_option_at_start": 777,
+     "instances_patched_by_the_option_in_this_phase": 145,
+     "rss_before_gib": 2.758514404296875,
+     "rss_before_kb": 2892512
+    }
+   }
+  }
+ },
+ "e1": {
+  "attention_forwards": 76,
+  "e1_active": true,
+  "retained_after_e1": 0
+ },
+ "e1_installed": true,
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "instances_patched_by_the_end": 1134,
+ "instances_patched_in_total": 567,
+ "option": "A3",
+ "option_record": {
+  "engine": "fbgemm",
+  "engine_pinned_from": "x86",
+  "layers_replaced": 1134,
+  "modules_converted": 6
+ },
+ "phase_order": [
+  "xeus",
+  "xlsr",
+  "phoneticxeus"
+ ],
+ "replicates_per_duration": 1,
+ "schema_version": "x2-phase-peaks-v1",
+ "threads": 4,
+ "trim_at_every_boundary": false,
+ "warmup_seconds_discarded": 44.12388519800152
+}

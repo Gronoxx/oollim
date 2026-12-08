@@ -1,0 +1,457 @@
+{
+ "schema_version": "x2-sdpa-comparison-v1",
+ "what_this_reads": "the A0 baseline store against the release attention store, to settle whether the release runtime reached the PhoneticXeus block. This is not the primary comparison: the baseline here is A0 and not this module's A1 patch",
+ "baseline": "<repo>/work/X4/train-features/features.npz",
+ "release": "<repo>/work/x2-products/a1rel-train-2026-12-04/features-A1.npz",
+ "recordings": 2500,
+ "alpha": 1.0,
+ "release_acceptance_threshold": 0.0001,
+ "release_own_points": [
+  {
+   "seconds": 8.21,
+   "largest_difference": 6.62e-07
+  },
+  {
+   "seconds": 120.0,
+   "largest_difference": 1.31e-05
+  }
+ ],
+ "by_block": {
+  "xeus": {
+   "columns": 2048,
+   "difference": {
+    "n": 2500,
+    "max": 7.62939453125e-06,
+    "mean": 2.1229766309261322e-06,
+    "median": 1.9073486328125e-06,
+    "p90": 3.814697265625e-06,
+    "p99": 5.7220458984375e-06,
+    "zero_rows": 0
+   },
+   "against_duration": {
+    "bands": [
+     {
+      "from_seconds": 0,
+      "to_seconds": 2,
+      "recordings": 12,
+      "max": 3.814697265625e-06,
+      "median": 1.9073486328125e-06
+     },
+     {
+      "from_seconds": 2,
+      "to_seconds": 3,
+      "recordings": 633,
+      "max": 7.62939453125e-06,
+      "median": 1.9073486328125e-06
+     },
+     {
+      "from_seconds": 3,
+      "to_seconds": 4,
+      "recordings": 971,
+      "max": 7.62939453125e-06,
+      "median": 1.9073486328125e-06
+     },
+     {
+      "from_seconds": 4,
+      "to_seconds": 5,
+      "recordings": 429,
+      "max": 7.62939453125e-06,
+      "median": 1.9073486328125e-06
+     },
+     {
+      "from_seconds": 5,
+      "to_seconds": 10,
+      "recordings": 388,
+      "max": 7.62939453125e-06,
+      "median": 1.9073486328125e-06
+     },
+     {
+      "from_seconds": 10,
+      "to_seconds": null,
+      "recordings": 67,
+      "max": 3.814697265625e-06,
+      "median": 1.9073486328125e-06
+     }
+    ],
+    "spearman_difference_against_duration": -0.09077432029411331
+   }
+  },
+  "xlsr": {
+   "columns": 2048,
+   "difference": {
+    "n": 2500,
+    "max": 0.0,
+    "mean": 0.0,
+    "median": 0.0,
+    "p90": 0.0,
+    "p99": 0.0,
+    "zero_rows": 2500
+   },
+   "against_duration": {
+    "bands": [
+     {
+      "from_seconds": 0,
+      "to_seconds": 2,
+      "recordings": 12,
+      "max": 0.0,
+      "median": 0.0
+     },
+     {
+      "from_seconds": 2,
+      "to_seconds": 3,
+      "recordings": 633,
+      "max": 0.0,
+      "median": 0.0
+     },
+     {
+      "from_seconds": 3,
+      "to_seconds": 4,
+      "recordings": 971,
+      "max": 0.0,
+      "median": 0.0
+     },
+     {
+      "from_seconds": 4,
+      "to_seconds": 5,
+      "recordings": 429,
+      "max": 0.0,
+      "median": 0.0
+     },
+     {
+      "from_seconds": 5,
+      "to_seconds": 10,
+      "recordings": 388,
+      "max": 0.0,
+      "median": 0.0
+     },
+     {
+      "from_seconds": 10,
+      "to_seconds": null,
+      "recordings": 67,
+      "max": 0.0,
+      "median": 0.0
+     }
+    ],
+    "spearman_difference_against_duration": null
+   }
+  },
+  "phoneticxeus": {
+   "columns": 2048,
+   "difference": {
+    "n": 2500,
+    "max": 3.516674041748047e-06,
+    "mean": 3.8249492645263673e-07,
+    "median": 2.514570951461792e-07,
+    "p90": 7.152557373046875e-07,
+    "p99": 1.5497207641601562e-06,
+    "zero_rows": 0
+   },
+   "against_duration": {
+    "bands": [
+     {
+      "from_seconds": 0,
+      "to_seconds": 2,
+      "recordings": 12,
+      "max": 1.7452985048294067e-06,
+      "median": 3.427267074584961e-07
+     },
+     {
+      "from_seconds": 2,
+      "to_seconds": 3,
+      "recordings": 633,
+      "max": 3.4570693969726562e-06,
+      "median": 2.682209014892578e-07
+     },
+     {
+      "from_seconds": 3,
+      "to_seconds": 4,
+      "recordings": 971,
+      "max": 3.516674041748047e-06,
+      "median": 2.682209014892578e-07
+     },
+     {
+      "from_seconds": 4,
+      "to_seconds": 5,
+      "recordings": 429,
+      "max": 2.816319465637207e-06,
+      "median": 2.980232238769531e-07
+     },
+     {
+      "from_seconds": 5,
+      "to_seconds": 10,
+      "recordings": 388,
+      "max": 1.9669532775878906e-06,
+      "median": 2.384185791015625e-07
+     },
+     {
+      "from_seconds": 10,
+      "to_seconds": null,
+      "recordings": 67,
+      "max": 1.3113021850585938e-06,
+      "median": 2.384185791015625e-07
+     }
+    ],
+    "spearman_difference_against_duration": -0.05378015329600332
+   }
+  },
+  "ipa": {
+   "columns": 17,
+   "difference": {
+    "n": 2500,
+    "max": 2.6279025607589546e-05,
+    "mean": 6.730713637654373e-07,
+    "median": 3.5762786865234375e-07,
+    "p90": 1.4671912556218914e-06,
+    "p99": 5.161061006122569e-06,
+    "zero_rows": 14
+   },
+   "against_duration": {
+    "bands": [
+     {
+      "from_seconds": 0,
+      "to_seconds": 2,
+      "recordings": 12,
+      "max": 9.155273437144729e-06,
+      "median": 1.141519257785717e-06
+     },
+     {
+      "from_seconds": 2,
+      "to_seconds": 3,
+      "recordings": 633,
+      "max": 2.384185791015625e-05,
+      "median": 3.8146972647368216e-07
+     },
+     {
+      "from_seconds": 3,
+      "to_seconds": 4,
+      "recordings": 971,
+      "max": 1.9073486328125e-05,
+      "median": 3.1789143895011307e-07
+     },
+     {
+      "from_seconds": 4,
+      "to_seconds": 5,
+      "recordings": 429,
+      "max": 2.6279025607589546e-05,
+      "median": 3.4679066041043427e-07
+     },
+     {
+      "from_seconds": 5,
+      "to_seconds": 10,
+      "recordings": 388,
+      "max": 1.4263650645496284e-05,
+      "median": 4.623875473619421e-07
+     },
+     {
+      "from_seconds": 10,
+      "to_seconds": null,
+      "recordings": 67,
+      "max": 2.543131510712726e-06,
+      "median": 5.449567521687015e-07
+     }
+    ],
+    "spearman_difference_against_duration": -0.01643276439104587
+   }
+  }
+ },
+ "control": {
+  "block": "xlsr",
+  "largest": 0.0,
+  "why": "neither path touches this model, so the protocol names it the control and a non-zero reading means the comparison or a pass is wrong"
+ },
+ "by_construct": {
+  "accuracy": {
+   "blocks_fitted": [
+    "xeus",
+    "phoneticxeus",
+    "ipa"
+   ],
+   "difference": {
+    "n": 2500,
+    "max": 6.207387039935952e-06,
+    "mean": 3.2169423229699846e-07,
+    "median": 2.3153959372024246e-07,
+    "p90": 6.504972211551773e-07,
+    "p99": 1.6089415885112092e-06,
+    "zero_rows": 0
+   },
+   "over_release_threshold": 0,
+   "largest_as_fraction_of_release_threshold": 0.06207387039935952,
+   "against_duration": {
+    "bands": [
+     {
+      "from_seconds": 0,
+      "to_seconds": 2,
+      "recordings": 12,
+      "max": 4.417398900002922e-06,
+      "median": 5.749409597299859e-07
+     },
+     {
+      "from_seconds": 2,
+      "to_seconds": 3,
+      "recordings": 633,
+      "max": 4.3831622882350985e-06,
+      "median": 2.3732899201434066e-07
+     },
+     {
+      "from_seconds": 3,
+      "to_seconds": 4,
+      "recordings": 971,
+      "max": 6.207387039935952e-06,
+      "median": 2.4027967349127266e-07
+     },
+     {
+      "from_seconds": 4,
+      "to_seconds": 5,
+      "recordings": 429,
+      "max": 5.041290467744375e-06,
+      "median": 2.2098283558591447e-07
+     },
+     {
+      "from_seconds": 5,
+      "to_seconds": 10,
+      "recordings": 388,
+      "max": 4.52295638275757e-06,
+      "median": 2.1790351611983283e-07
+     },
+     {
+      "from_seconds": 10,
+      "to_seconds": null,
+      "recordings": 67,
+      "max": 1.0065768769607075e-06,
+      "median": 2.2442901403962878e-07
+     }
+    ],
+    "spearman_difference_against_duration": -0.0468266723225403
+   }
+  },
+  "fluency": {
+   "blocks_fitted": [
+    "xeus",
+    "xlsr"
+   ],
+   "difference": {
+    "n": 2500,
+    "max": 8.891629592611139e-07,
+    "mean": 1.0109444583079607e-07,
+    "median": 8.228304615442994e-08,
+    "p90": 2.125794564378225e-07,
+    "p99": 3.621212895676957e-07,
+    "zero_rows": 0
+   },
+   "over_release_threshold": 0,
+   "largest_as_fraction_of_release_threshold": 0.008891629592611139,
+   "against_duration": {
+    "bands": [
+     {
+      "from_seconds": 0,
+      "to_seconds": 2,
+      "recordings": 12,
+      "max": 3.145231461942899e-07,
+      "median": 1.1828939072699995e-07
+     },
+     {
+      "from_seconds": 2,
+      "to_seconds": 3,
+      "recordings": 633,
+      "max": 4.564976778809182e-07,
+      "median": 8.520254901611679e-08
+     },
+     {
+      "from_seconds": 3,
+      "to_seconds": 4,
+      "recordings": 971,
+      "max": 8.891629592611139e-07,
+      "median": 8.847431764991143e-08
+     },
+     {
+      "from_seconds": 4,
+      "to_seconds": 5,
+      "recordings": 429,
+      "max": 4.2579993575486696e-07,
+      "median": 7.735656026852666e-08
+     },
+     {
+      "from_seconds": 5,
+      "to_seconds": 10,
+      "recordings": 388,
+      "max": 3.4881279908915985e-07,
+      "median": 7.022637493747652e-08
+     },
+     {
+      "from_seconds": 10,
+      "to_seconds": null,
+      "recordings": 67,
+      "max": 3.566178605751702e-07,
+      "median": 5.0099719040019863e-08
+     }
+    ],
+    "spearman_difference_against_duration": -0.06893983348706345
+   }
+  },
+  "prosody": {
+   "blocks_fitted": [
+    "xeus",
+    "xlsr"
+   ],
+   "difference": {
+    "n": 2500,
+    "max": 9.61279237543522e-07,
+    "mean": 1.0303163230247492e-07,
+    "median": 8.511200944028019e-08,
+    "p90": 2.1073676537142205e-07,
+    "p99": 3.5936610434106176e-07,
+    "zero_rows": 0
+   },
+   "over_release_threshold": 0,
+   "largest_as_fraction_of_release_threshold": 0.00961279237543522,
+   "against_duration": {
+    "bands": [
+     {
+      "from_seconds": 0,
+      "to_seconds": 2,
+      "recordings": 12,
+      "max": 2.2590017767498694e-07,
+      "median": 1.2967944851283164e-07
+     },
+     {
+      "from_seconds": 2,
+      "to_seconds": 3,
+      "recordings": 633,
+      "max": 5.705396706190413e-07,
+      "median": 9.418265989324937e-08
+     },
+     {
+      "from_seconds": 3,
+      "to_seconds": 4,
+      "recordings": 971,
+      "max": 9.61279237543522e-07,
+      "median": 8.606012791290141e-08
+     },
+     {
+      "from_seconds": 4,
+      "to_seconds": 5,
+      "recordings": 429,
+      "max": 5.145237569337269e-07,
+      "median": 7.785928524128849e-08
+     },
+     {
+      "from_seconds": 5,
+      "to_seconds": 10,
+      "recordings": 388,
+      "max": 5.506614009220812e-07,
+      "median": 7.780300226301051e-08
+     },
+     {
+      "from_seconds": 10,
+      "to_seconds": null,
+      "recordings": 67,
+      "max": 3.685575391543239e-07,
+      "median": 5.888670973064336e-08
+     }
+    ],
+    "spearman_difference_against_duration": -0.09969771485213456
+   }
+  }
+ }
+}

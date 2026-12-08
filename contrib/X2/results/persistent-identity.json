@@ -1,0 +1,102 @@
+{
+ "by_block": {
+  "ipa": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 17
+  },
+  "phoneticxeus": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  },
+  "xeus": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  },
+  "xlsr": {
+   "max_abs_difference": 0.0,
+   "recordings_that_differ": 0,
+   "width": 2048
+  }
+ },
+ "environment": {
+  "cuda_available": true,
+  "interop_threads": 4,
+  "memory_cap": "not set by this process",
+  "omp_num_threads": null,
+  "python": "3.11.15",
+  "threads": 4,
+  "torch": "2.11.0+cu130"
+ },
+ "identical": true,
+ "machine_after": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 6.033832550048828,
+  "memory_available_kb": 6326932,
+  "memory_available_without_us_gib": 11.709423065185547,
+  "memory_available_without_us_kb": 12278220,
+  "own_rss_gib": 5.675590515136719,
+  "own_rss_kb": 5951288,
+  "swap_in_use_kb": 2526012,
+  "swap_in_use_mib": 2466.80859375
+ },
+ "machine_before": {
+  "foreign_processes_above_1_gib": [],
+  "memory_available_gib": 11.73941421508789,
+  "memory_available_kb": 12309668,
+  "memory_available_without_us_gib": 12.29779052734375,
+  "memory_available_without_us_kb": 12895168,
+  "own_rss_gib": 0.5583763122558594,
+  "own_rss_kb": 585500,
+  "swap_in_use_kb": 1554128,
+  "swap_in_use_mib": 1517.703125
+ },
+ "note": "Identity only. Both paths ran on a shared machine, so neither time here is a measurement of either path, and the peak is not the peak of a pass: the release path ran first in the same process and left its own high-water mark behind.",
+ "one_bit_probe_detected": true,
+ "persistent_record": {
+  "builds_avoided": 38,
+  "builds_done": 2,
+  "encoders_held": {},
+  "held_at_the_end": {
+   "encoders": 2,
+   "phonetic": 1
+  },
+  "phonetic_builds_avoided": 19,
+  "phonetic_builds_done": 1,
+  "weights_held_gib": 5.470000000000001
+ },
+ "recording_ids": [
+  "000030012",
+  "000050003",
+  "001040022",
+  "001200146",
+  "009810029",
+  "010120008",
+  "011560192",
+  "013360001",
+  "015010004",
+  "021680007",
+  "022520226",
+  "024500006",
+  "029370015",
+  "030830001",
+  "050290126",
+  "054140003",
+  "080020001",
+  "081530002",
+  "096100011",
+  "096140002"
+ ],
+ "recordings": 20,
+ "recordings_that_differ": [],
+ "schema_version": "x2-persistent-identity-v1",
+ "seconds_for_both_paths": 701.7824905810003,
+ "timings_are_not_a_measurement": true,
+ "weights_gib": {
+  "phoneticxeus": 2.14,
+  "xeus": 2.15,
+  "xlsr": 1.18
+ }
+}
