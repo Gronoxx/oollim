@@ -1,0 +1,24 @@
+######## X20 public part, with the bootstrap intervals the protocol asks for ########
+start 2026-12-04T02:36:31-03:00
+No choice is made on the reserved partition in this run: the heads are
+frozen, nothing is selected, and this run only completes the prescribed
+analysis by adding the intervals the protocol requires. The 21 fits and the 147
+values already computed carry the same inputs, the same penalties and the
+same seed as the earlier run. This log does not show a bitwise comparison and
+no program in the module performs one, so that is a statement about the
+configuration and not a verified identity.
+
+accuracy  penalties 10 10 10 10 10 10 10
+fluency   penalties 10 10 10 10 10 10 10
+prosody   penalties 10 10 10 10 10 10 10
+accuracy  test rows written for 7 heads
+fluency   test rows written for 7 heads
+prosody   test rows written for 7 heads
+
+written: <repo>/work/x20-products/public-intervals/raters.json  fits 21  test rows 147
+
+real	0m51,410s
+user	3m53,719s
+sys	0m1,846s
+
+end 2026-12-04T02:37:22-03:00

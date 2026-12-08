@@ -1,0 +1,17 @@
+######## X20 public part, the training analysis ########
+start 2026-12-04T02:31:31-03:00
+MemAvailable 19.79 GiB
+load average: 1.20 2.56 1.48
+the reserved partition is NOT read in this run, deliberately
+
+accuracy  penalties 10 10 10 10 10 10 10
+fluency   penalties 10 10 10 10 10 10 10
+prosody   penalties 10 10 10 10 10 10 10
+
+written: <repo>/work/x20-products/train-only/raters.json  fits 21  test rows 0
+
+real	0m12,454s
+user	2m12,073s
+sys	0m1,361s
+
+end 2026-12-04T02:31:44-03:00
