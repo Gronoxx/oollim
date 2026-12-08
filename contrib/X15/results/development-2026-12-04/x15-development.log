@@ -1,0 +1,37 @@
+######## X15, development reading, P1 fitted on the 2,000 training utterances ########
+start 2026-12-04T08:14:18-03:00
+self-check
+  a recording outside the split table is refused, and the table is read from the manifest rather than assumed
+  the evaluation set is required to share no recording and no speaker with the fit set, and a set compared with itself is refused
+  the ridge recovers a per-phone linear rule out of fold at 1.0000 and a shuffled label at -0.0786, penalty 0.001
+  the labelled count is of the same split as the scored one, 2 and 1 on the fit side and 1 and 1 on the check side, so a phone with a label and no score is counted where it is
+  every draw holds whole speakers, 20 draws over 30 speakers
+self-check ok
+
+P0 phone level pearson 0.3129
+P1 phone level pearson 0.4015  mse 0.2163  columns 108  penalty 0.001
+P1 on the fit set, out of fold by speaker: pearson 0.3712  mse 0.1276 over 34258 phones
+P0 word level pearson 0.2852 over 3220 words
+P1 word level pearson 0.3814 over 3220 words
+  affricates               72 phones  P0 +0.2382  P1 +0.2297
+  fricatives             1756 phones  P0 +0.4431  P1 +0.4812
+  liquids and glides     1068 phones  P0 +0.4638  P1 +0.4942
+  nasals                 1089 phones  P0 +0.6508  P1 +0.6554
+  stops                  1968 phones  P0 +0.2350  P1 +0.2223
+  vowels                 3308 phones  P0 +0.2148  P1 +0.2895
+
+written: <repo>/work/x15-products/development/segment_evaluation.json  partition development  phones 9261  speakers 25  phone classes 6
+end 2026-12-04T08:14:26-03:00
+
+
+######## Corrected at 22:52 on 6 December 2026 ########
+The header of this log says P1 was fitted on the 2,000 training utterances.
+The fit split holds 2,000 and the scoring pass could score 1979 of them, so
+1979 is what the fit read, and the reading reported below was over 499
+development utterances of the 500 that split holds, because the pass could
+not score one of them either.
+
+Nothing the program printed was touched and no figure moved: the evaluation
+record beside this log carries fit_utterances, evaluation_utterances and the
+skipped count of each side, and re-running the evaluation to add those fields
+changed no other field of it.
