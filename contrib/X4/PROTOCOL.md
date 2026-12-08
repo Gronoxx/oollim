@@ -407,3 +407,18 @@ against 8 to 14 s after the ceiling was raised, and the input and output
 pressure of the host showed half of the time with every task stalled. No feature
 changes, because the identity of every utterance against the release vector is
 checked per row and the ceiling is not an input of the extraction contract.
+
+C11. Note of 5 December 2026: where the figures of this file are recorded.
+
+A sweep read every figure of this file against the records this module carries
+and found that most of them are in none of them. No figure of the evaluation is
+affected: the ones concerned are extraction costs, sizes and tolerances stated
+in prose, and what they jointly amount to is that **this file's cost figures
+rest on records kept outside the repository**.
+
+D3 gave the time a call spends hashing as 16.24 s of 27.09 s. No file of this
+module records either number, so both are withdrawn, together with the claim
+that hashing is about 60 per cent of a call. The other cost figures of this
+file, sizes, peaks and durations, come from the extraction's run logs, which
+are not in the repository. They were measured on one host, and no figure of
+the evaluation depends on them.
